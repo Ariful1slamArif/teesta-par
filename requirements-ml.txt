@@ -1,0 +1,6 @@
+# only for training and testing the water model
+torch
+onnx
+onnxscript
+onnxruntime
+pillow
