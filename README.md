@@ -22,7 +22,9 @@ Checked against Sentinel-2 optical images for 2026:
 
 Losses under 0.5 ha are not shown. Nothing has been checked on the ground. Building counts are estimates from maps made before the erosion. More in [docs/PHASE1.md](docs/PHASE1.md).
 
-Not done yet: a trained model, a backtest against news reports, and automatic updates. The data is refreshed by hand for now.
+**Trained model: not live.** A small U-Net finds more water in a single radar image than the simple method (F1 0.86 against 0.71 on 1,511 test tiles). Those tiles were labelled automatically from Sentinel-2 and not checked by hand, and on Sentinel-1D, the satellite in use now, the model marks more false water (precision 0.90 against 0.95). So the simple method stays. Details in [docs/PHASE3.md](docs/PHASE3.md).
+
+Not done yet: test tiles corrected by hand, a backtest against news reports, and automatic updates. The data is refreshed by hand for now.
 
 ## Run it
 

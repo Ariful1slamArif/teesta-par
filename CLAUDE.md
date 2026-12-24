@@ -52,6 +52,7 @@ Water model (Phase 3), `pip install -r requirements-ml.txt`:
 - `python -m teesta.ml.data` builds the tiles; `python -m teesta.ml.label make` writes the correction page; `label take FILE` stores Ariful's corrections
 - `python -m teesta.ml.pack` makes the zip for `notebooks/train_water_model.ipynb` (this PC has no GPU); put the returned files in `data/cache/ml/models/`
 - `python -m teesta.ml.test` compares with the simple method. The go-live rule is in `teesta/ml/score.py`, fixed before training: do not change it after seeing results. Never tune on test tiles.
+- Status: model trained (`data/model/`), tested against automatic labels only (`--automatic`), NOT live. Ariful chose on 24 Dec 2026 not to correct the tiles by hand. Never call these labels hand-corrected. Before any switch, compare on multi-pass medians, as the site uses.
 
 ## Facts checked (24 Dec 2026)
 - Phase 0 reads Sentinel-1 RTC and Sentinel-2 L2A from Microsoft Planetary Computer, which needs no account. Earth Engine is not set up yet.
