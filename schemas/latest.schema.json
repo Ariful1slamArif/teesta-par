@@ -1,0 +1,183 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "schema": {
+   "const": 1
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "method": {
+   "type": "string"
+  },
+  "latest_image": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "previous_image": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "satellite": {
+   "enum": [
+    "S1A",
+    "S1B",
+    "S1C",
+    "S1D"
+   ]
+  },
+  "track": {
+   "const": 114
+  },
+  "season": {
+   "type": "integer",
+   "minimum": 2018,
+   "maximum": 2100
+  },
+  "season_confirmed": {
+   "type": "boolean",
+   "description": "true once images after the river dropped are included"
+  },
+  "image_problem": {
+   "enum": [
+    null,
+    "rough_water"
+   ]
+  },
+  "stale_after_days": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "unions": {
+   "type": "object",
+   "properties": {
+    "confirmed": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "watch": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "cannot_tell": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "no_change_seen": {
+     "type": "integer",
+     "minimum": 0
+    }
+   },
+   "required": [
+    "confirmed",
+    "watch",
+    "cannot_tell",
+    "no_change_seen"
+   ],
+   "additionalProperties": false
+  },
+  "confirmed": {
+   "$ref": "#/$defs/totals"
+  },
+  "watch": {
+   "$ref": "#/$defs/totals"
+  },
+  "smallest_area_ha": {
+   "type": "number",
+   "minimum": 0
+  },
+  "pixel_m": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "thresholds_db": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "number",
+    "minimum": -25,
+    "maximum": -5
+   },
+   "description": "Water threshold per season or pass; outside -25 to -5 dB is a failed threshold"
+  },
+  "source": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "schema",
+  "generated_at",
+  "method",
+  "latest_image",
+  "previous_image",
+  "satellite",
+  "track",
+  "season",
+  "season_confirmed",
+  "image_problem",
+  "stale_after_days",
+  "unions",
+  "confirmed",
+  "watch",
+  "smallest_area_ha",
+  "pixel_m",
+  "thresholds_db",
+  "source"
+ ],
+ "additionalProperties": false,
+ "title": "Newest image and river-wide state",
+ "$defs": {
+  "totals": {
+   "type": "object",
+   "properties": {
+    "patches": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "area_ha": {
+     "type": "number",
+     "minimum": 0
+    },
+    "long_standing_ha": {
+     "type": "number",
+     "minimum": 0
+    },
+    "sandbar_ha": {
+     "type": "number",
+     "minimum": 0
+    },
+    "unknown_ground_ha": {
+     "type": "number",
+     "minimum": 0
+    },
+    "bank_retreat_ha": {
+     "type": "number",
+     "minimum": 0
+    },
+    "new_channel_ha": {
+     "type": "number",
+     "minimum": 0
+    },
+    "deepest_retreat_m": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 0
+    }
+   },
+   "required": [
+    "patches",
+    "area_ha",
+    "long_standing_ha",
+    "sandbar_ha",
+    "unknown_ground_ha",
+    "bank_retreat_ha",
+    "new_channel_ha",
+    "deepest_retreat_m"
+   ],
+   "additionalProperties": false,
+   "description": "Areas in hectares. long_standing = never water in the record; sandbar = was water in an earlier year; unknown = record too short."
+  }
+ }
+}

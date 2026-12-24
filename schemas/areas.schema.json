@@ -1,0 +1,118 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "type": {
+   "const": "FeatureCollection"
+  },
+  "features": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "const": "Feature"
+     },
+     "geometry": {
+      "type": "object",
+      "properties": {
+       "type": {
+        "enum": [
+         "Polygon",
+         "MultiPolygon"
+        ]
+       }
+      },
+      "required": [
+       "type",
+       "coordinates"
+      ]
+     },
+     "properties": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "union": {
+        "type": "string",
+        "pattern": "^[a-z-]+$"
+       },
+       "season": {
+        "type": "integer",
+        "minimum": 2018,
+        "maximum": 2100
+       },
+       "status": {
+        "enum": [
+         "confirmed",
+         "watch"
+        ]
+       },
+       "kind": {
+        "enum": [
+         "bank_retreat",
+         "new_channel"
+        ]
+       },
+       "ground": {
+        "enum": [
+         "long_standing",
+         "sandbar",
+         "unknown"
+        ]
+       },
+       "area_ha": {
+        "type": "number",
+        "minimum": 0.5
+       },
+       "depth_m": {
+        "type": [
+         "integer",
+         "null"
+        ],
+        "minimum": 0,
+        "description": "Distance from the old channel edge; only for bank_retreat"
+       },
+       "under_water_since": {
+        "anyOf": [
+         {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       }
+      },
+      "required": [
+       "id",
+       "union",
+       "season",
+       "status",
+       "kind",
+       "ground",
+       "area_ha",
+       "depth_m",
+       "under_water_since"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "required": [
+     "type",
+     "geometry",
+     "properties"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "type",
+  "features"
+ ],
+ "additionalProperties": false,
+ "title": "Changed areas in one season"
+}
