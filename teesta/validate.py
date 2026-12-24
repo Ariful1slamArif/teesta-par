@@ -36,6 +36,10 @@ def check(folder, previous=None):
     need(len(ids) == len(unions), "duplicate union id")
     need(latest["latest_image"] == d["unions.json"]["latest_image"], "files disagree on the latest image")
     need(latest["previous_image"] < latest["latest_image"], "image dates are out of order")
+    if latest["latest_image"][5:7] >= "04":
+        need(latest["compared_image"] == latest["latest_image"], "new loss was not looked for in the newest image")
+        need(all(u["latest_image_usable"] == (u["flooded_share"] <= C.FLOOD_SHARE and latest["image_problem"] is None) for u in unions), "a flooded union is not marked, or a clear one is")
+    else: need(latest["compared_image"] < latest["latest_image"] and latest["watch"]["patches"] == 0, "new loss was looked for in the rice season")
     for s, n in latest["unions"].items(): need(n == sum(u["state"] == s for u in unions), f"count of {s} unions is wrong")
     for name in files:
         if not name.startswith("areas"): continue
@@ -57,7 +61,12 @@ def check(folder, previous=None):
     if len(past) >= 3:
         need(latest["confirmed"]["area_ha"] + latest["watch"]["area_ha"] <= 3 * max(past), "impossible jump: over 3 times the worst past year")
     if previous and (Path(previous) / "latest.json").exists():
-        need(read(Path(previous) / "latest.json")["latest_image"] <= latest["latest_image"], "newest image is older than the one already live")
+        old = read(Path(previous) / "latest.json"); need(old["latest_image"] <= latest["latest_image"], "newest image is older than the one already live")
+        before = {s["season"]: s for s in read(Path(previous) / "history.json")["seasons"]}; now = {s["season"]: s for s in history}
+        if old["method"] == latest["method"]:
+            need(before.keys() <= now.keys(), "a finished season disappeared")
+            for y in before:        # the same images must give the same loss
+                a, b = before[y], now[y]; need(a["images"] != b["images"] or abs(a["river"]["area_ha"] - b["river"]["area_ha"]) <= max(1, .01 * a["river"]["area_ha"]), f"loss in {y} changed although its images did not")
     return latest
 
 

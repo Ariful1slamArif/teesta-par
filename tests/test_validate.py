@@ -14,7 +14,7 @@ def good():
     u = dict(id="test-a", name_en="A", name_bn="ক", upazila_en="B", upazila_bn="খ", district_en="C", district_bn="গ", center=[89, 25],
              bbox=[89, 25, 89.1, 25.1], state="confirmed", latest_image_usable=True, flooded_share=0.0, confirmed=ONE, watch=ZERO, buildings_nearby=None)
     season = lambda y, t: dict(season=y, images=[f"{y}-11-10", f"{y}-11-22"], satellites=["S1A"], river=t, unions={"test-a": t})
-    return json.loads(json.dumps({"latest.json": dict(schema=1, generated_at="x", method="m", latest_image="2026-12-16", previous_image="2026-12-04", satellite="S1D",
+    return json.loads(json.dumps({"latest.json": dict(schema=1, generated_at="x", method="m", latest_image="2026-12-16", previous_image="2026-12-04", compared_image="2026-12-16", satellite="S1D",
                                 track=114, season=2026, season_confirmed=True, image_problem=None, stale_after_days=15,
                                 unions=dict(confirmed=1, watch=0, cannot_tell=0, no_change_seen=0), confirmed=ONE, watch=ZERO,
                                 smallest_area_ha=.5, pixel_m=10, thresholds_db={"dry2026": -13.0}, source="s"),
@@ -36,6 +36,8 @@ def _huge(d):
 
 BAD = {
     "unknown union": lambda d: d["areas.geojson"]["features"][0]["properties"].update(union="nowhere"),
+    "flood not marked": lambda d: d["unions.json"]["unions"][0].update(flooded_share=0.4),
+    "newest image not compared": lambda d: d["latest.json"].update(compared_image="2026-12-04"),
     "invented state": lambda d: d["unions.json"]["unions"][0].update(state="safe"),
     "totals do not match": lambda d: d["latest.json"]["confirmed"].update(area_ha=5.0),
     "failed threshold": lambda d: d["latest.json"]["thresholds_db"].update(dry2026=1.2),

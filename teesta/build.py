@@ -1,5 +1,5 @@
 """Turn radar passes into the site's data files."""
-import argparse, datetime as dt, json, shutil
+import argparse, datetime as dt, hashlib, json, shutil
 import geopandas as gpd, numpy as np
 from rasterio.features import geometry_mask, shapes
 from rasterio.windows import from_bounds
@@ -15,10 +15,10 @@ def full(vec, dtype=None):
 class River:
     """Water masks per season, kept packed so ten years fit in memory."""
     def __init__(self, cat):
-        self.cat, self.w, self.used, self.threshold = cat, {}, {}, {}
+        self.cat, self.w, self.used, self.threshold, self.unreadable = cat, {}, {}, {}, set()
 
     def _add(self, key, dates, core=None):
-        f = C.CACHE / "water" / f"{C.METHOD}_{key}_{len(dates)}_{dates[-1]}.npz"
+        f = C.CACHE / "water" / f"{C.METHOD}_{key}_{len(dates)}_{dates[-1]}{'_core' if core and len(dates) == 1 else ''}.npz"
         if not f.exists():
             q = P.load(dates[0]) if len(dates) == 1 else X.combine([P.load(d) for d in dates])
             w, v, t = X.water(full(q), grid.mask(), self.get(core) if core else None); m = grid.mask()
@@ -38,7 +38,15 @@ class River:
         return key
 
     def single(self, date):
-        if date not in self.w: self._add(date, [date])
+        """One pass. If the river cannot be found in it (strong wind), the mask is empty and `unreadable` holds the date.
+
+        From January to March wet rice fields confuse the search for the river, so it starts from the last known river.
+        """
+        if date not in self.w:
+            core = self.season("post", season_of(date)) if date[5:7] < "04" else None
+            try: self._add(date, [date], core)
+            except ValueError as e:
+                print(date, "cannot be read:", e, flush=True); n = (int(grid.mask().sum()) + 7) // 8; self.w[date] = (np.zeros(n, "uint8"),) * 2; self.used[date] = [date]; self.unreadable.add(date)
         return date
 
     def get(self, key, part=0):
@@ -101,6 +109,17 @@ def from_bounds_transform(win, t):
     return transform(win, t)
 
 
+def year_patches(r, y, post, keep):
+    """Confirmed patches of one season. Finished seasons are remembered, since their images no longer change."""
+    kinds = [r.season(k, q) for q in range(max(C.FIRST_YEAR, y - C.LAND_YEARS), y + 1) for k in ("dry", "post")]
+    rules = [C.METHOD, C.WATER_OFFSET_DB, C.MIN_PATCH_PX, C.CHANNEL_PX, C.TOUCH_PX, C.LAND_YEARS, C.FIRST_YEAR, [r.used[k] for k in kinds if k], (C.CONFIG / "unions.geojson").read_text(encoding="utf8")]
+    f = C.CACHE / "years" / f"{y}_{hashlib.sha256(json.dumps(rules).encode()).hexdigest()[:16]}.json"
+    if keep and f.exists(): return [p | {"geometry": shape(p["geometry"])} for p in json.loads(f.read_text())]
+    b = baseline(r, y); rows = patches(X.confirmed(b[0] & r.get(post, 1), r.get(post), grid.mask()), b[1], y, "confirmed", recent_water(r, y))
+    if keep: f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps([p | {"geometry": mapping(p["geometry"])} for p in rows]))
+    return rows
+
+
 def geojson(rows):
     if not rows: return {"type": "FeatureCollection", "features": []}
     g = gpd.GeoDataFrame(rows, crs=C.CRS); g["geometry"] = g.simplify(8).buffer(0); g = g.to_crs(4326)
@@ -122,8 +141,9 @@ def totals(rows):
 def under_water_since(r, rows, dates):
     """For each patch, the first pass from which at least half of it stays under water."""
     t, _, _ = grid.frame(); share = {p["id"]: [] for p in rows}
+    dates = [d for d in dates if r.single(d) not in r.unreadable]       # an image that cannot be read says nothing
     for d in dates:
-        w = r.get(r.single(d))
+        w = r.get(d)
         for p in rows:
             win = from_bounds(*p["geometry"].bounds, t).round_offsets().round_lengths()
             inside = ~geometry_mask([p["geometry"]], (int(win.height), int(win.width)), from_bounds_transform(win, t))
@@ -150,9 +170,9 @@ def run(today=None, out=C.OUT, download=True):
 
     history, by_year = [], {}
     for y in range(C.FIRST_YEAR + 1, now + 1):
-        b, post = baseline(r, y), r.season("post", y)
-        if b is None or post is None: continue
-        rows = patches(X.confirmed(b[0] & r.get(post, 1), r.get(post), m), b[1], y, "confirmed", recent_water(r, y))
+        post = r.season("post", y)
+        if post is None or None in (r.season("dry", y - 1), r.season("dry", y), r.season("post", y - 1)): continue
+        rows = year_patches(r, y, post, keep=y < now)
         by_year[y] = rows
         history.append(dict(season=y, images=r.used[post], satellites=sorted({cat[d]["satellite"] for d in r.used[post]}),
                             river=totals(rows), unions={u: totals([p for p in rows if p["union"] == u]) for u in sorted({p["union"] for p in rows})}))
@@ -163,17 +183,19 @@ def run(today=None, out=C.OUT, download=True):
     stable, old, valid = b
     a, z = r.get(r.single(before)), r.get(r.single(last)); valid_now = r.get(last, 1) & r.get(before, 1)
     dry = X.channel(r.get(r.season("dry", now)), m).sum()
-    rough = float(X.channel(z, m).sum()) / float(dry) < C.ROUGH_SHARE
+    # From January to March wet rice fields look like water, so new loss is not looked for and results stay as of December.
+    comparing = last[5:7] >= "04"
+    rough = comparing and (bool(r.unreadable) or float(X.channel(z, m).sum()) / float(dry) < C.ROUGH_SHARE)      # both images are needed to compare
     already = np.zeros(m.shape, bool)
     if now in by_year:
         post = r.season("post", now); already = X.confirmed(stable & r.get(post, 1), r.get(post), m)
-    w = patches(X.watch(stable & valid_now, [a, z], m, already), old, now, "watch", recent_water(r, now))
+    w = [] if not comparing else patches(X.watch(stable & valid_now, [a, z], m, already), old, now, "watch", recent_water(r, now))
     ids, U, unions = grid.union_ids(), grid.unions(), []
     LL = U.to_crs(4326)
     share = np.bincount(ids[stable & z], minlength=len(U) + 1) / np.maximum(1, np.bincount(ids[stable], minlength=len(U) + 1))
     houses = buildings.near(already, X.channel(r.get(r.season("post", now)), m) if now in by_year else z, ids, len(U))
     for i, u in enumerate(U.itertuples()):
-        blind = rough or share[i + 1] > C.FLOOD_SHARE
+        blind = comparing and (rough or share[i + 1] > C.FLOOD_SHARE)
         if blind: w = [p for p in w if p["union"] != u.id]
         mine = [p for p in done if p["union"] == u.id]; looking = [p for p in w if p["union"] == u.id]
         state = "confirmed" if mine else "cannot_tell" if blind else "watch" if looking else "no_change_seen"
@@ -187,7 +209,7 @@ def run(today=None, out=C.OUT, download=True):
     under_water_since(r, done, season_passes); under_water_since(r, w, season_passes)
     states = [u["state"] for u in unions]
     latest = dict(schema=1, generated_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), method=C.METHOD,
-                  latest_image=last, previous_image=before, satellite=cat[last]["satellite"], track=C.ORBIT, season=now,
+                  latest_image=last, previous_image=before, compared_image=last if comparing else r.used[r.season("post", now)][-1], satellite=cat[last]["satellite"], track=C.ORBIT, season=now,
                   season_confirmed=now in by_year, image_problem="rough_water" if rough else None, stale_after_days=C.STALE_DAYS,
                   unions={s: states.count(s) for s in ("confirmed", "watch", "cannot_tell", "no_change_seen")},
                   confirmed=totals(done), watch=totals(w), smallest_area_ha=C.MIN_PATCH_PX / 100, pixel_m=C.RES,

@@ -50,10 +50,11 @@ def catalogue(start, end):
     url, out = f"{API}/stac/v1/search", {}
     while url:
         for attempt in range(4):
-            r = requests.post(url, json=body, timeout=90)
-            if r.ok: break
-            time.sleep(3 * (attempt + 1))
-        r.raise_for_status(); d = r.json()
+            try: r = requests.post(url, json=body, timeout=90); r.raise_for_status(); break
+            except requests.RequestException:
+                if attempt == 3: raise
+                time.sleep(5 * (attempt + 1))
+        d = r.json()
         for i in d["features"]:
             p = i["properties"]
             if p["sat:relative_orbit"] != C.ORBIT or "vv" not in i["assets"]: continue
@@ -168,5 +169,5 @@ def wanted(cat, first, last, monsoon_years=()):
 def saved_catalogue(end, refresh=True):
     f = C.CACHE / "catalogue.json"
     if refresh or not f.exists():
-        c = catalogue(f"{C.FIRST_YEAR}-01-01", end); f.write_text(json.dumps(c))
+        c = catalogue(f"{C.FIRST_YEAR}-01-01", end); f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(c))
     return json.loads(f.read_text())
