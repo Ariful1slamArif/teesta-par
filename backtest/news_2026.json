@@ -1,0 +1,223 @@
+{
+ "unions": [
+  {
+   "unions": [
+    "rajarhat-nazimkhan"
+   ],
+   "place": "Palashpur",
+   "lost_on": "2026-05-02",
+   "what": "land and homesteads, no count",
+   "source": {
+    "outlet": "Bangladesh Post / UNB",
+    "url": "https://bangladeshpost.net/posts/kurigram-residents-face-fresh-displacement-as-teesta-devours-land-169080",
+    "published": "2026-05-02"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "rajarhat-bidyananda"
+   ],
+   "place": "Ramhari",
+   "lost_on": "2026-06-19",
+   "what": "at least 25 homesteads in a week",
+   "source": {
+    "outlet": "Protifolon",
+    "url": "https://www.protifolon.com/all-bangladesh/news/118549/",
+    "published": "2026-06-26"
+   },
+   "later": [
+    {
+     "place": "Char Bidyananda and Taiyab Khan",
+     "lost_on": "2026-07-15",
+     "what": "20 houses in 2 days",
+     "source": {
+      "outlet": "Daily Karatoa",
+      "url": "https://www.dailykaratoa.com/article-print/176603",
+      "published": "2026-07-17"
+     }
+    }
+   ]
+  },
+  {
+   "unions": [
+    "sundarganj-kapasia"
+   ],
+   "place": "Bhorer Pakhi",
+   "lost_on": "2026-07-16",
+   "what": "about 100 families, then 83 more in early September",
+   "source": {
+    "outlet": "Ajker Patrika",
+    "url": "https://www.ajkerpatrika.com/bangladesh/gaibandha/ajpje3pgnx1uv",
+    "published": "2026-09-05"
+   },
+   "later": [
+    {
+     "place": "Bhorer Pakhi and Singijani",
+     "lost_on": "2026-09-02",
+     "what": "83 families in 72 hours",
+     "source": {
+      "outlet": "BSS",
+      "url": "https://www.bssnews.net/district/421042",
+      "published": "2026-09-04"
+     }
+    }
+   ]
+  },
+  {
+   "unions": [
+    "gangachara-nohali"
+   ],
+   "place": "Kacharipara",
+   "lost_on": "2026-07-18",
+   "what": "at least 8 homesteads in a few days",
+   "source": {
+    "outlet": "Amar Desh",
+    "url": "https://www.dailyamardesh.com/bangladesh/rangpur/amddj6jj984hx",
+    "published": "2026-07-21"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "ulipur-thetroy"
+   ],
+   "place": "Hokdanga",
+   "lost_on": "2026-09-02",
+   "what": "about 8 acres and part of a homestead in a week",
+   "source": {
+    "outlet": "Desh Rupantor",
+    "url": "https://www.deshrupantor.com/719033/",
+    "published": "2026-09-09"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "dimla-tepa-kharibari"
+   ],
+   "place": "Char Kharibari",
+   "lost_on": "2026-09-09",
+   "what": "families displaced, no house count",
+   "source": {
+    "outlet": "Ittefaq / UNB",
+    "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+    "published": "2026-09-16"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "lalmonirhat-sadar-khuniagachh"
+   ],
+   "place": "Khuniagachh union",
+   "lost_on": "2026-09-09",
+   "what": "erosion almost daily, no count",
+   "source": {
+    "outlet": "Ittefaq / UNB",
+    "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+    "published": "2026-09-16"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "gangachara-lakshmitari"
+   ],
+   "place": "Joyram Ojha, Challishsal char",
+   "lost_on": "2026-09-15",
+   "what": "1 house, then 18 to 27 homes in a week of October",
+   "source": {
+    "outlet": "Juger Alo",
+    "url": "https://djugeralo.com/tista-river/",
+    "published": "2026-09-19"
+   },
+   "later": [
+    {
+     "place": "Challishsal char",
+     "lost_on": "2026-10-14",
+     "what": "18 or 27 homes (reports differ), 50 acres",
+     "source": {
+      "outlet": "Rupali Bangladesh",
+      "url": "https://www.rupalibangladesh.com/ajkerpatrika/news/174848",
+      "published": "2026-10-22"
+     }
+    }
+   ]
+  },
+  {
+   "unions": [
+    "ulipur-daldalia"
+   ],
+   "place": "South Daldalia and Hindupara",
+   "lost_on": "2026-09-30",
+   "what": "at least 20 houses, 50 acres",
+   "source": {
+    "outlet": "Hindus News",
+    "url": "https://hindus-news.com/post/5370/",
+    "published": "2026-10-03"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "hatibandha-daoabari"
+   ],
+   "place": "Dauabari",
+   "lost_on": "2026-10-15",
+   "what": "homes and farmland, no separate count",
+   "source": {
+    "outlet": "Rupali Bangladesh",
+    "url": "https://www.rupalibangladesh.com/ajkerpatrika/news/174848",
+    "published": "2026-10-22"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "lalmonirhat-sadar-rajpur"
+   ],
+   "place": "Madhuram",
+   "lost_on": "2026-12-11",
+   "what": "at least 3 homes; day of loss not given, a week before publication is assumed",
+   "source": {
+    "outlet": "Samakal",
+    "url": "https://samakal.com/whole-country/article/388933/",
+    "published": "2026-12-18"
+   },
+   "later": []
+  }
+ ],
+ "upazilas": [
+  {
+   "unions": [
+    "kaunia-kaunia-bala-para",
+    "kaunia-tepa-madhupur"
+   ],
+   "place": "Kaunia upazila",
+   "lost_on": "2026-09-09",
+   "what": "part of 53 houses in three upazilas",
+   "source": {
+    "outlet": "Ittefaq / UNB",
+    "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+    "published": "2026-09-16"
+   },
+   "later": []
+  },
+  {
+   "unions": [
+    "pirgachha-chhaola",
+    "pirgachha-tambulpur"
+   ],
+   "place": "Pirgachha upazila",
+   "lost_on": "2026-09-09",
+   "what": "part of 53 houses in three upazilas",
+   "source": {
+    "outlet": "Ittefaq / UNB",
+    "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+    "published": "2026-09-16"
+   },
+   "later": []
+  }
+ ]
+}
