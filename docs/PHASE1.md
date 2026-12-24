@@ -26,6 +26,6 @@ Watch = the same in the last two passes before that. Cannot tell = over 20% of a
 - "Under water since" is the first pass after which a patch stays under water. During high water that is flood, not proof of the erosion date.
 - Kapasia is covered only near the confluence, not along the Jamuna.
 - No change is seen in the two riverside unions of Pirgachha, where the news reported houses lost.
-- `buildings_nearby` is empty until Open Buildings data is added.
+- `buildings_nearby` counts mapped buildings within 200 m of confirmed loss and outside the river (Overture Maps, December 2026). Nobody has checked these counts on the ground.
 - Flood (20%) and rough-water (60%) limits are first guesses, to be tuned on 2024-2025 in Phase 4.
 - A full rebuild takes about 8 minutes on the owner's PC with images already downloaded.

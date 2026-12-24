@@ -4,7 +4,7 @@ import geopandas as gpd, numpy as np
 from rasterio.features import geometry_mask, shapes
 from rasterio.windows import from_bounds
 from shapely.geometry import mapping, shape
-from . import change as X, config as C, edges, grid, passes as P, validate
+from . import buildings, change as X, config as C, edges, grid, passes as P, validate
 
 
 def full(vec, dtype=None):
@@ -171,6 +171,7 @@ def run(today=None, out=C.OUT, download=True):
     ids, U, unions = grid.union_ids(), grid.unions(), []
     LL = U.to_crs(4326)
     share = np.bincount(ids[stable & z], minlength=len(U) + 1) / np.maximum(1, np.bincount(ids[stable], minlength=len(U) + 1))
+    houses = buildings.near(already, X.channel(r.get(r.season("post", now)), m) if now in by_year else z, ids, len(U))
     for i, u in enumerate(U.itertuples()):
         blind = rough or share[i + 1] > C.FLOOD_SHARE
         if blind: w = [p for p in w if p["union"] != u.id]
@@ -181,7 +182,7 @@ def run(today=None, out=C.OUT, download=True):
                            district_en=u.district_en, district_bn=u.district_bn, center=[round(c.x, 4), round(c.y, 4)],
                            bbox=[round(v, 4) for v in g.bounds], state=state, latest_image_usable=not blind,
                            flooded_share=round(float(share[i + 1]), 3), confirmed=totals(mine), watch=totals(looking),
-                           buildings_nearby=None))
+                           buildings_nearby=int(houses[i + 1]) if mine else None))
     season_passes = [d for d in have if season_of(d) == now and d >= f"{now}-{C.MONSOON[0]}"]
     under_water_since(r, done, season_passes); under_water_since(r, w, season_passes)
     states = [u["state"] for u in unions]

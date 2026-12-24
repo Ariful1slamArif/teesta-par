@@ -1,3 +1,5 @@
 pytest
 matplotlib
 psutil
+duckdb
+pmtiles
