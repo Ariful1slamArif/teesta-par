@@ -80,6 +80,7 @@ def take(file):
         if g["id"] not in picked or len(y) != D.TILE ** 2 or not np.isin(y, (0, 1, D.IGNORE)).all(): raise SystemExit(f"tile {g['id']} is not valid")
         if g["checked"]: keep.append(picked[g["id"]] | dict(label=g["label"], changed=g["changed"])); moved.append(g["changed"])
     if len(keep) < 40: raise SystemExit(f"only {len(keep)} tiles are marked done; at least 40 are needed")
+    if not any(moved): raise SystemExit("no pixel was changed: these are still the automatic labels, not hand-corrected ones")
     DONE.write_text(json.dumps(keep)); print(f"{len(keep)} tiles saved; {np.mean(moved) / D.TILE ** 2:.1%} of pixels were changed by hand")
 
 
