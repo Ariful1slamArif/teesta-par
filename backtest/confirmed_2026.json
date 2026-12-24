@@ -1,0 +1,114 @@
+{
+ "all": {
+  "patches": 329,
+  "area_ha": 1445,
+  "water_now": {
+   "patches": 329,
+   "area_share": 0.976
+  },
+  "new_water": {
+   "patches": 282,
+   "area_share": 0.83
+  },
+  "strict": {
+   "patches": 197,
+   "area_share": 0.663
+  }
+ },
+ "reported_unions": {
+  "patches": 142,
+  "area_ha": 717,
+  "water_now": {
+   "patches": 142,
+   "area_share": 0.969
+  },
+  "new_water": {
+   "patches": 118,
+   "area_share": 0.83
+  },
+  "strict": {
+   "patches": 84,
+   "area_share": 0.669
+  }
+ },
+ "other_unions": {
+  "patches": 187,
+  "area_ha": 728,
+  "water_now": {
+   "patches": 187,
+   "area_share": 0.983
+  },
+  "new_water": {
+   "patches": 164,
+   "area_share": 0.83
+  },
+  "strict": {
+   "patches": 113,
+   "area_share": 0.658
+  }
+ },
+ "over_2_ha": {
+  "patches": 173,
+  "area_ha": 1289,
+  "water_now": {
+   "patches": 173,
+   "area_share": 0.978
+  },
+  "new_water": {
+   "patches": 165,
+   "area_share": 0.847
+  },
+  "strict": {
+   "patches": 125,
+   "area_share": 0.69
+  }
+ },
+ "under_2_ha": {
+  "patches": 156,
+  "area_ha": 156,
+  "water_now": {
+   "patches": 156,
+   "area_share": 0.96
+  },
+  "new_water": {
+   "patches": 117,
+   "area_share": 0.689
+  },
+  "strict": {
+   "patches": 72,
+   "area_share": 0.444
+  }
+ },
+ "older_land": {
+  "patches": 179,
+  "area_ha": 993,
+  "water_now": {
+   "patches": 179,
+   "area_share": 0.977
+  },
+  "new_water": {
+   "patches": 159,
+   "area_share": 0.837
+  },
+  "strict": {
+   "patches": 117,
+   "area_share": 0.682
+  }
+ },
+ "sandbar": {
+  "patches": 150,
+  "area_ha": 452,
+  "water_now": {
+   "patches": 150,
+   "area_share": 0.974
+  },
+  "new_water": {
+   "patches": 123,
+   "area_share": 0.812
+  },
+  "strict": {
+   "patches": 80,
+   "area_share": 0.624
+  }
+ }
+}

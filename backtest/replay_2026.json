@@ -1,0 +1,9001 @@
+{
+"settings": {
+"offset": 2.5,
+"flood": 0.2,
+"rough": 0.6,
+"passes": 2
+},
+"days": [
+{
+"date": "2026-04-01",
+"satellite": "S1A",
+"river_against_dry": 2.04,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.013,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "no_change_seen",
+"flooded": 0.041,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "no_change_seen",
+"flooded": 0.101,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "no_change_seen",
+"flooded": 0.046,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "no_change_seen",
+"flooded": 0.116,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "no_change_seen",
+"flooded": 0.073,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khoga-kharibari": {
+"state": "no_change_seen",
+"flooded": 0.063,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.056,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "no_change_seen",
+"flooded": 0.05,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "no_change_seen",
+"flooded": 0.065,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "no_change_seen",
+"flooded": 0.046,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-lakshmitari": {
+"state": "no_change_seen",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "no_change_seen",
+"flooded": 0.031,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-daoabari": {
+"state": "no_change_seen",
+"flooded": 0.065,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "no_change_seen",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-patika-para": {
+"state": "no_change_seen",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "no_change_seen",
+"flooded": 0.034,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "no_change_seen",
+"flooded": 0.076,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "no_change_seen",
+"flooded": 0.03,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-kaimari": {
+"state": "no_change_seen",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "no_change_seen",
+"flooded": 0.013,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-bhotemari": {
+"state": "no_change_seen",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "no_change_seen",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "no_change_seen",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "no_change_seen",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "no_change_seen",
+"flooded": 0.025,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "no_change_seen",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "no_change_seen",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "no_change_seen",
+"flooded": 0.022,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-nazimkhan": {
+"state": "no_change_seen",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "no_change_seen",
+"flooded": 0.028,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.045,
+"confirmed_ha": 0.0,
+"watch_ha": 1.0,
+"known_ha": 1.0,
+"backed_ha": 0.1
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.1,
+"confirmed_ha": 0.0,
+"watch_ha": 0.8,
+"known_ha": 0.8,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.046,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "no_change_seen",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-daldalia": {
+"state": "no_change_seen",
+"flooded": 0.029,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-gunaigachh": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "no_change_seen",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+}
+}
+},
+{
+"date": "2026-04-13",
+"satellite": "S1A",
+"river_against_dry": 1.5,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "no_change_seen",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "watch",
+"flooded": 0.142,
+"confirmed_ha": 0.0,
+"watch_ha": 0.8,
+"known_ha": 0.8,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 7.1,
+"known_ha": 7.1,
+"backed_ha": 0.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 5.3,
+"known_ha": 5.3,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 2.6,
+"known_ha": 2.6,
+"backed_ha": 0.0
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 2.1,
+"known_ha": 2.1,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 4.1,
+"known_ha": 4.1,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.018,
+"confirmed_ha": 0.0,
+"watch_ha": 2.2,
+"known_ha": 2.2,
+"backed_ha": 0.4
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "no_change_seen",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "no_change_seen",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 1.8,
+"known_ha": 1.8,
+"backed_ha": 0.0
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.011,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "no_change_seen",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-daoabari": {
+"state": "no_change_seen",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "no_change_seen",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 2.3,
+"known_ha": 2.3,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 2.1,
+"known_ha": 2.1,
+"backed_ha": 0.0
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.034,
+"confirmed_ha": 0.0,
+"watch_ha": 2.3,
+"known_ha": 2.3,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-kaimari": {
+"state": "no_change_seen",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.2
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "no_change_seen",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 1.4,
+"known_ha": 1.4,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "no_change_seen",
+"flooded": 0.029,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 1.3,
+"known_ha": 1.3,
+"backed_ha": 0.0
+},
+"rajarhat-nazimkhan": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 10.8,
+"known_ha": 10.8,
+"backed_ha": 0.2
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 6.4,
+"known_ha": 6.4,
+"backed_ha": 0.0
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.092,
+"confirmed_ha": 0.0,
+"watch_ha": 8.3,
+"known_ha": 8.3,
+"backed_ha": 1.4
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "no_change_seen",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-daldalia": {
+"state": "no_change_seen",
+"flooded": 0.013,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-gunaigachh": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 4.1,
+"known_ha": 4.1,
+"backed_ha": 0.3
+}
+}
+},
+{
+"date": "2026-04-25",
+"satellite": "S1A",
+"river_against_dry": 2.09,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "no_change_seen",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "watch",
+"flooded": 0.127,
+"confirmed_ha": 0.0,
+"watch_ha": 1.4,
+"known_ha": 1.4,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 11.8,
+"known_ha": 11.8,
+"backed_ha": 0.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.067,
+"confirmed_ha": 0.0,
+"watch_ha": 6.3,
+"known_ha": 6.3,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 2.5,
+"known_ha": 2.5,
+"backed_ha": 0.0
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.094,
+"confirmed_ha": 0.0,
+"watch_ha": 3.6,
+"known_ha": 3.6,
+"backed_ha": 0.5
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.8,
+"known_ha": 0.8,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.082,
+"confirmed_ha": 0.0,
+"watch_ha": 15.0,
+"known_ha": 15.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 3.6,
+"known_ha": 3.6,
+"backed_ha": 1.0
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.031,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "no_change_seen",
+"flooded": 0.048,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "no_change_seen",
+"flooded": 0.037,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 2.3,
+"known_ha": 2.3,
+"backed_ha": 0.2
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.034,
+"confirmed_ha": 0.0,
+"watch_ha": 0.5,
+"known_ha": 0.5,
+"backed_ha": 0.0
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 1.7,
+"known_ha": 1.7,
+"backed_ha": 0.1
+},
+"hatibandha-goddimari": {
+"state": "no_change_seen",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.03,
+"confirmed_ha": 0.0,
+"watch_ha": 2.9,
+"known_ha": 2.9,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 2.9,
+"known_ha": 2.9,
+"backed_ha": 0.0
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.011,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.048,
+"confirmed_ha": 0.0,
+"watch_ha": 2.8,
+"known_ha": 2.8,
+"backed_ha": 0.2
+},
+"jaldhaka-daoabari": {
+"state": "no_change_seen",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.051,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "no_change_seen",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.013,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.2
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "no_change_seen",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.022,
+"confirmed_ha": 0.0,
+"watch_ha": 1.8,
+"known_ha": 1.8,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "no_change_seen",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 1.3,
+"known_ha": 1.3,
+"backed_ha": 0.0
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.02,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.025,
+"confirmed_ha": 0.0,
+"watch_ha": 1.4,
+"known_ha": 1.4,
+"backed_ha": 0.0
+},
+"rajarhat-nazimkhan": {
+"state": "no_change_seen",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 13.0,
+"known_ha": 13.0,
+"backed_ha": 0.2
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 9.8,
+"known_ha": 9.8,
+"backed_ha": 0.0
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.099,
+"confirmed_ha": 0.0,
+"watch_ha": 9.8,
+"known_ha": 9.8,
+"backed_ha": 1.2
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.039,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.04,
+"confirmed_ha": 0.0,
+"watch_ha": 2.4,
+"known_ha": 2.4,
+"backed_ha": 0.0
+},
+"ulipur-daldalia": {
+"state": "no_change_seen",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-gunaigachh": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 4.6,
+"known_ha": 4.6,
+"backed_ha": 0.4
+}
+}
+},
+{
+"date": "2026-05-07",
+"satellite": "S1A",
+"river_against_dry": 2.65,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 7.4,
+"known_ha": 7.4,
+"backed_ha": 0.8
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "watch",
+"flooded": 0.159,
+"confirmed_ha": 0.0,
+"watch_ha": 0.8,
+"known_ha": 0.8,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 13.2,
+"known_ha": 13.2,
+"backed_ha": 0.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.107,
+"confirmed_ha": 0.0,
+"watch_ha": 18.5,
+"known_ha": 18.5,
+"backed_ha": 2.2
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.068,
+"confirmed_ha": 0.0,
+"watch_ha": 9.7,
+"known_ha": 9.7,
+"backed_ha": 0.2
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.127,
+"confirmed_ha": 0.0,
+"watch_ha": 17.5,
+"known_ha": 17.5,
+"backed_ha": 1.5
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.018,
+"confirmed_ha": 0.0,
+"watch_ha": 1.3,
+"known_ha": 1.3,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.12,
+"confirmed_ha": 0.0,
+"watch_ha": 37.4,
+"known_ha": 37.4,
+"backed_ha": 0.4
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.089,
+"confirmed_ha": 0.0,
+"watch_ha": 24.7,
+"known_ha": 24.7,
+"backed_ha": 3.2
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.097,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.045,
+"confirmed_ha": 0.0,
+"watch_ha": 1.4,
+"known_ha": 1.4,
+"backed_ha": 0.0
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 7.1,
+"known_ha": 7.1,
+"backed_ha": 0.3
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.041,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 4.6,
+"known_ha": 4.6,
+"backed_ha": 0.2
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.099,
+"confirmed_ha": 0.0,
+"watch_ha": 3.6,
+"known_ha": 3.6,
+"backed_ha": 0.9
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 5.3,
+"known_ha": 5.3,
+"backed_ha": 0.0
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.065,
+"confirmed_ha": 0.0,
+"watch_ha": 3.6,
+"known_ha": 3.6,
+"backed_ha": 0.2
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.04,
+"confirmed_ha": 0.0,
+"watch_ha": 3.8,
+"known_ha": 3.8,
+"backed_ha": 0.0
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.022,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 5.6,
+"known_ha": 5.6,
+"backed_ha": 0.1
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.025,
+"confirmed_ha": 0.0,
+"watch_ha": 0.7,
+"known_ha": 0.7,
+"backed_ha": 0.0
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.113,
+"confirmed_ha": 0.0,
+"watch_ha": 2.6,
+"known_ha": 2.6,
+"backed_ha": 0.4
+},
+"jaldhaka-saulmari": {
+"state": "no_change_seen",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.038,
+"confirmed_ha": 0.0,
+"watch_ha": 0.9,
+"known_ha": 0.9,
+"backed_ha": 0.4
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 2.2,
+"known_ha": 2.2,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.037,
+"confirmed_ha": 0.0,
+"watch_ha": 2.1,
+"known_ha": 2.1,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 2.7,
+"known_ha": 2.7,
+"backed_ha": 0.5
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.063,
+"confirmed_ha": 0.0,
+"watch_ha": 3.9,
+"known_ha": 3.9,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.069,
+"confirmed_ha": 0.0,
+"watch_ha": 12.4,
+"known_ha": 12.4,
+"backed_ha": 0.9
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 3.4,
+"known_ha": 3.4,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.096,
+"confirmed_ha": 0.0,
+"watch_ha": 11.3,
+"known_ha": 11.3,
+"backed_ha": 0.7
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.038,
+"confirmed_ha": 0.0,
+"watch_ha": 3.5,
+"known_ha": 3.5,
+"backed_ha": 0.0
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.035,
+"confirmed_ha": 0.0,
+"watch_ha": 11.2,
+"known_ha": 11.2,
+"backed_ha": 0.2
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 24.8,
+"known_ha": 24.8,
+"backed_ha": 0.5
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.094,
+"confirmed_ha": 0.0,
+"watch_ha": 5.2,
+"known_ha": 5.2,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 2.2,
+"known_ha": 2.2,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 14.8,
+"known_ha": 14.8,
+"backed_ha": 0.5
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.072,
+"confirmed_ha": 0.0,
+"watch_ha": 7.0,
+"known_ha": 7.0,
+"backed_ha": 0.3
+},
+"ulipur-gunaigachh": {
+"state": "no_change_seen",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.09,
+"confirmed_ha": 0.0,
+"watch_ha": 41.7,
+"known_ha": 41.7,
+"backed_ha": 1.5
+}
+}
+},
+{
+"date": "2026-05-31",
+"satellite": "S1A",
+"river_against_dry": 2.56,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.067,
+"confirmed_ha": 0.0,
+"watch_ha": 39.0,
+"known_ha": 39.0,
+"backed_ha": 1.3
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.254,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.079,
+"confirmed_ha": 0.0,
+"watch_ha": 31.7,
+"known_ha": 31.7,
+"backed_ha": 0.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.076,
+"confirmed_ha": 0.0,
+"watch_ha": 52.6,
+"known_ha": 52.6,
+"backed_ha": 2.3
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.048,
+"confirmed_ha": 0.0,
+"watch_ha": 37.6,
+"known_ha": 37.6,
+"backed_ha": 1.1
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.089,
+"confirmed_ha": 0.0,
+"watch_ha": 15.4,
+"known_ha": 15.4,
+"backed_ha": 0.9
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 1.9,
+"known_ha": 1.9,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.086,
+"confirmed_ha": 0.0,
+"watch_ha": 39.2,
+"known_ha": 39.2,
+"backed_ha": 0.9
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 52.3,
+"known_ha": 52.3,
+"backed_ha": 4.1
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 1.6,
+"known_ha": 1.6,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.086,
+"confirmed_ha": 0.0,
+"watch_ha": 16.9,
+"known_ha": 16.9,
+"backed_ha": 0.1
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 29.3,
+"known_ha": 29.3,
+"backed_ha": 0.1
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.065,
+"confirmed_ha": 0.0,
+"watch_ha": 49.2,
+"known_ha": 49.2,
+"backed_ha": 0.8
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 35.3,
+"known_ha": 35.3,
+"backed_ha": 0.9
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.104,
+"confirmed_ha": 0.0,
+"watch_ha": 55.9,
+"known_ha": 55.9,
+"backed_ha": 1.3
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 19.0,
+"known_ha": 19.0,
+"backed_ha": 1.1
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 16.1,
+"known_ha": 16.1,
+"backed_ha": 1.4
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 6.2,
+"known_ha": 6.2,
+"backed_ha": 0.2
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.013,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 15.7,
+"known_ha": 15.7,
+"backed_ha": 0.4
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.013,
+"confirmed_ha": 0.0,
+"watch_ha": 4.2,
+"known_ha": 4.2,
+"backed_ha": 0.0
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.117,
+"confirmed_ha": 0.0,
+"watch_ha": 26.6,
+"known_ha": 26.6,
+"backed_ha": 1.5
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 2.3,
+"known_ha": 2.3,
+"backed_ha": 0.0
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.052,
+"confirmed_ha": 0.0,
+"watch_ha": 7.5,
+"known_ha": 7.5,
+"backed_ha": 0.5
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.034,
+"confirmed_ha": 0.0,
+"watch_ha": 16.1,
+"known_ha": 16.1,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 18.9,
+"known_ha": 18.9,
+"backed_ha": 0.1
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.07,
+"confirmed_ha": 0.0,
+"watch_ha": 17.6,
+"known_ha": 17.6,
+"backed_ha": 1.5
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 29.3,
+"known_ha": 29.3,
+"backed_ha": 0.5
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.073,
+"confirmed_ha": 0.0,
+"watch_ha": 54.5,
+"known_ha": 54.5,
+"backed_ha": 2.7
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 10.0,
+"known_ha": 10.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.097,
+"confirmed_ha": 0.0,
+"watch_ha": 61.8,
+"known_ha": 61.8,
+"backed_ha": 2.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 20.5,
+"known_ha": 20.5,
+"backed_ha": 0.0
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 3.3,
+"known_ha": 3.3,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.062,
+"confirmed_ha": 0.0,
+"watch_ha": 20.3,
+"known_ha": 20.3,
+"backed_ha": 0.2
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.091,
+"confirmed_ha": 0.0,
+"watch_ha": 47.4,
+"known_ha": 47.4,
+"backed_ha": 1.8
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.178,
+"confirmed_ha": 0.0,
+"watch_ha": 10.8,
+"known_ha": 10.8,
+"backed_ha": 0.6
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.02,
+"confirmed_ha": 0.0,
+"watch_ha": 4.5,
+"known_ha": 4.5,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.051,
+"confirmed_ha": 0.0,
+"watch_ha": 40.0,
+"known_ha": 40.0,
+"backed_ha": 3.0
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.072,
+"confirmed_ha": 0.0,
+"watch_ha": 35.3,
+"known_ha": 35.3,
+"backed_ha": 3.8
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 13.4,
+"known_ha": 13.4,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.07,
+"confirmed_ha": 0.0,
+"watch_ha": 87.8,
+"known_ha": 87.8,
+"backed_ha": 4.6
+}
+}
+},
+{
+"date": "2026-06-12",
+"satellite": "S1A",
+"river_against_dry": 3.61,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.153,
+"confirmed_ha": 0.0,
+"watch_ha": 68.4,
+"known_ha": 68.4,
+"backed_ha": 3.6
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.23,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.069,
+"confirmed_ha": 0.0,
+"watch_ha": 36.5,
+"known_ha": 36.5,
+"backed_ha": 0.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.197,
+"confirmed_ha": 0.0,
+"watch_ha": 82.2,
+"known_ha": 82.2,
+"backed_ha": 5.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.128,
+"confirmed_ha": 0.0,
+"watch_ha": 40.6,
+"known_ha": 40.6,
+"backed_ha": 1.0
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.155,
+"confirmed_ha": 0.0,
+"watch_ha": 23.1,
+"known_ha": 23.1,
+"backed_ha": 2.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 1.8,
+"known_ha": 1.8,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.144,
+"confirmed_ha": 0.0,
+"watch_ha": 53.2,
+"known_ha": 53.2,
+"backed_ha": 1.3
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.123,
+"confirmed_ha": 0.0,
+"watch_ha": 68.1,
+"known_ha": 68.1,
+"backed_ha": 11.4
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.057,
+"confirmed_ha": 0.0,
+"watch_ha": 1.0,
+"known_ha": 1.0,
+"backed_ha": 0.2
+},
+"gangachara-gajaghanta": {
+"state": "cannot_tell",
+"flooded": 0.221,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "watch",
+"flooded": 0.011,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.128,
+"confirmed_ha": 0.0,
+"watch_ha": 57.3,
+"known_ha": 57.3,
+"backed_ha": 0.5
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.149,
+"confirmed_ha": 0.0,
+"watch_ha": 87.2,
+"known_ha": 87.2,
+"backed_ha": 4.8
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.081,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.154,
+"confirmed_ha": 0.0,
+"watch_ha": 73.2,
+"known_ha": 73.2,
+"backed_ha": 3.1
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.268,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.14,
+"confirmed_ha": 0.0,
+"watch_ha": 30.7,
+"known_ha": 30.7,
+"backed_ha": 3.2
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.213,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 14.4,
+"known_ha": 14.4,
+"backed_ha": 2.5
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.096,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.159,
+"confirmed_ha": 0.0,
+"watch_ha": 29.7,
+"known_ha": 29.7,
+"backed_ha": 1.3
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 6.2,
+"known_ha": 6.2,
+"backed_ha": 0.0
+},
+"jaldhaka-kaimari": {
+"state": "cannot_tell",
+"flooded": 0.239,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.048,
+"confirmed_ha": 0.0,
+"watch_ha": 6.6,
+"known_ha": 6.6,
+"backed_ha": 0.0
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.138,
+"confirmed_ha": 0.0,
+"watch_ha": 31.1,
+"known_ha": 31.1,
+"backed_ha": 1.9
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 24.8,
+"known_ha": 24.8,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.078,
+"confirmed_ha": 0.0,
+"watch_ha": 26.1,
+"known_ha": 26.1,
+"backed_ha": 0.5
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.114,
+"confirmed_ha": 0.0,
+"watch_ha": 44.6,
+"known_ha": 44.6,
+"backed_ha": 3.2
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.12,
+"confirmed_ha": 0.0,
+"watch_ha": 57.1,
+"known_ha": 57.1,
+"backed_ha": 2.4
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.141,
+"confirmed_ha": 0.0,
+"watch_ha": 91.0,
+"known_ha": 91.0,
+"backed_ha": 4.4
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 12.0,
+"known_ha": 12.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 1.3,
+"known_ha": 1.3,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.166,
+"confirmed_ha": 0.0,
+"watch_ha": 97.4,
+"known_ha": 97.4,
+"backed_ha": 4.3
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.086,
+"confirmed_ha": 0.0,
+"watch_ha": 30.3,
+"known_ha": 30.3,
+"backed_ha": 0.5
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 1.3,
+"known_ha": 1.3,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.062,
+"confirmed_ha": 0.0,
+"watch_ha": 55.0,
+"known_ha": 55.0,
+"backed_ha": 2.1
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.117,
+"confirmed_ha": 0.0,
+"watch_ha": 122.0,
+"known_ha": 122.0,
+"backed_ha": 5.4
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.026,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.139,
+"confirmed_ha": 0.0,
+"watch_ha": 23.9,
+"known_ha": 23.9,
+"backed_ha": 2.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.031,
+"confirmed_ha": 0.0,
+"watch_ha": 3.0,
+"known_ha": 3.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.072,
+"confirmed_ha": 0.0,
+"watch_ha": 54.6,
+"known_ha": 54.6,
+"backed_ha": 4.6
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.079,
+"confirmed_ha": 0.0,
+"watch_ha": 25.4,
+"known_ha": 25.4,
+"backed_ha": 3.2
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.035,
+"confirmed_ha": 0.0,
+"watch_ha": 16.2,
+"known_ha": 16.2,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.108,
+"confirmed_ha": 0.0,
+"watch_ha": 65.2,
+"known_ha": 65.2,
+"backed_ha": 3.8
+}
+}
+},
+{
+"date": "2026-06-24",
+"satellite": "S1A",
+"river_against_dry": 5.02,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "cannot_tell",
+"flooded": 0.247,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.063,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.324,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.13,
+"confirmed_ha": 0.0,
+"watch_ha": 37.5,
+"known_ha": 37.5,
+"backed_ha": 0.6
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.063,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.401,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "cannot_tell",
+"flooded": 0.202,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khoga-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.287,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.077,
+"confirmed_ha": 0.0,
+"watch_ha": 3.3,
+"known_ha": 3.3,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "cannot_tell",
+"flooded": 0.254,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.243,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.072,
+"confirmed_ha": 0.0,
+"watch_ha": 30.6,
+"known_ha": 30.6,
+"backed_ha": 3.3
+},
+"gangachara-gajaghanta": {
+"state": "cannot_tell",
+"flooded": 0.296,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 1.0,
+"known_ha": 1.0,
+"backed_ha": 0.2
+},
+"gangachara-kolkanda": {
+"state": "cannot_tell",
+"flooded": 0.219,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-lakshmitari": {
+"state": "cannot_tell",
+"flooded": 0.208,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.143,
+"confirmed_ha": 0.0,
+"watch_ha": 34.0,
+"known_ha": 34.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "cannot_tell",
+"flooded": 0.225,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.363,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "cannot_tell",
+"flooded": 0.307,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.336,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.172,
+"confirmed_ha": 0.0,
+"watch_ha": 29.3,
+"known_ha": 29.3,
+"backed_ha": 5.5
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.177,
+"confirmed_ha": 0.0,
+"watch_ha": 73.2,
+"known_ha": 73.2,
+"backed_ha": 0.1
+},
+"hatibandha-sindurna": {
+"state": "cannot_tell",
+"flooded": 0.305,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.125,
+"confirmed_ha": 0.0,
+"watch_ha": 29.1,
+"known_ha": 29.1,
+"backed_ha": 6.1
+},
+"jaldhaka-kaimari": {
+"state": "cannot_tell",
+"flooded": 0.286,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.123,
+"confirmed_ha": 0.0,
+"watch_ha": 31.0,
+"known_ha": 31.0,
+"backed_ha": 3.5
+},
+"kaliganj-bhotemari": {
+"state": "cannot_tell",
+"flooded": 0.213,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.055,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.046,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.097,
+"confirmed_ha": 0.0,
+"watch_ha": 52.4,
+"known_ha": 52.4,
+"backed_ha": 0.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.136,
+"confirmed_ha": 0.0,
+"watch_ha": 56.4,
+"known_ha": 56.4,
+"backed_ha": 2.1
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.163,
+"confirmed_ha": 0.0,
+"watch_ha": 85.2,
+"known_ha": 85.2,
+"backed_ha": 5.2
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.05,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "cannot_tell",
+"flooded": 0.201,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "cannot_tell",
+"flooded": 0.242,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.106,
+"confirmed_ha": 0.0,
+"watch_ha": 47.7,
+"known_ha": 47.7,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.084,
+"confirmed_ha": 0.0,
+"watch_ha": 3.4,
+"known_ha": 3.4,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "cannot_tell",
+"flooded": 0.295,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.164,
+"confirmed_ha": 0.0,
+"watch_ha": 64.2,
+"known_ha": 64.2,
+"backed_ha": 2.0
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.04,
+"confirmed_ha": 0.0,
+"watch_ha": 2.9,
+"known_ha": 2.9,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.126,
+"confirmed_ha": 0.0,
+"watch_ha": 36.0,
+"known_ha": 36.0,
+"backed_ha": 1.2
+},
+"sundarganj-haripur": {
+"state": "cannot_tell",
+"flooded": 0.268,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.119,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.34,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.06,
+"confirmed_ha": 0.0,
+"watch_ha": 5.6,
+"known_ha": 5.6,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.147,
+"confirmed_ha": 0.0,
+"watch_ha": 91.2,
+"known_ha": 91.2,
+"backed_ha": 6.6
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.195,
+"confirmed_ha": 0.0,
+"watch_ha": 40.1,
+"known_ha": 40.1,
+"backed_ha": 4.8
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 27.2,
+"known_ha": 27.2,
+"backed_ha": 0.6
+},
+"ulipur-thetroy": {
+"state": "cannot_tell",
+"flooded": 0.243,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+}
+}
+},
+{
+"date": "2026-07-01",
+"satellite": "S1D",
+"river_against_dry": 4.35,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.179,
+"confirmed_ha": 0.0,
+"watch_ha": 192.5,
+"known_ha": 192.5,
+"backed_ha": 16.9
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.328,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.168,
+"confirmed_ha": 0.0,
+"watch_ha": 69.4,
+"known_ha": 69.4,
+"backed_ha": 5.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.057,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.319,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.151,
+"confirmed_ha": 0.0,
+"watch_ha": 117.9,
+"known_ha": 117.9,
+"backed_ha": 21.5
+},
+"dimla-khoga-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.227,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.031,
+"confirmed_ha": 0.0,
+"watch_ha": 7.1,
+"known_ha": 7.1,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "cannot_tell",
+"flooded": 0.201,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.183,
+"confirmed_ha": 0.0,
+"watch_ha": 364.2,
+"known_ha": 364.2,
+"backed_ha": 58.2
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.052,
+"confirmed_ha": 0.0,
+"watch_ha": 11.1,
+"known_ha": 11.1,
+"backed_ha": 0.6
+},
+"gangachara-gajaghanta": {
+"state": "cannot_tell",
+"flooded": 0.22,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.15,
+"confirmed_ha": 0.0,
+"watch_ha": 207.9,
+"known_ha": 207.9,
+"backed_ha": 3.5
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.158,
+"confirmed_ha": 0.0,
+"watch_ha": 196.1,
+"known_ha": 196.1,
+"backed_ha": 21.0
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.105,
+"confirmed_ha": 0.0,
+"watch_ha": 35.6,
+"known_ha": 35.6,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.18,
+"confirmed_ha": 0.0,
+"watch_ha": 229.8,
+"known_ha": 229.8,
+"backed_ha": 32.7
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.296,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.153,
+"confirmed_ha": 0.0,
+"watch_ha": 180.5,
+"known_ha": 180.5,
+"backed_ha": 25.6
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.234,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.095,
+"confirmed_ha": 0.0,
+"watch_ha": 9.7,
+"known_ha": 9.7,
+"backed_ha": 0.5
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.136,
+"confirmed_ha": 0.0,
+"watch_ha": 124.9,
+"known_ha": 124.9,
+"backed_ha": 0.2
+},
+"hatibandha-sindurna": {
+"state": "cannot_tell",
+"flooded": 0.216,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.079,
+"confirmed_ha": 0.0,
+"watch_ha": 52.1,
+"known_ha": 52.1,
+"backed_ha": 6.5
+},
+"jaldhaka-kaimari": {
+"state": "cannot_tell",
+"flooded": 0.277,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.084,
+"confirmed_ha": 0.0,
+"watch_ha": 32.7,
+"known_ha": 32.7,
+"backed_ha": 3.3
+},
+"kaliganj-bhotemari": {
+"state": "cannot_tell",
+"flooded": 0.23,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.046,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.065,
+"confirmed_ha": 0.0,
+"watch_ha": 50.3,
+"known_ha": 50.3,
+"backed_ha": 0.1
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.107,
+"confirmed_ha": 0.0,
+"watch_ha": 78.8,
+"known_ha": 78.8,
+"backed_ha": 0.2
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.122,
+"confirmed_ha": 0.0,
+"watch_ha": 83.0,
+"known_ha": 83.0,
+"backed_ha": 5.5
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.037,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.145,
+"confirmed_ha": 0.0,
+"watch_ha": 159.3,
+"known_ha": 159.3,
+"backed_ha": 12.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.192,
+"confirmed_ha": 0.0,
+"watch_ha": 294.1,
+"known_ha": 294.1,
+"backed_ha": 22.0
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.095,
+"confirmed_ha": 0.0,
+"watch_ha": 110.2,
+"known_ha": 110.2,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.073,
+"confirmed_ha": 0.0,
+"watch_ha": 11.5,
+"known_ha": 11.5,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "cannot_tell",
+"flooded": 0.239,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.119,
+"confirmed_ha": 0.0,
+"watch_ha": 96.1,
+"known_ha": 96.1,
+"backed_ha": 5.3
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.031,
+"confirmed_ha": 0.0,
+"watch_ha": 4.2,
+"known_ha": 4.2,
+"backed_ha": 0.1
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.172,
+"confirmed_ha": 0.0,
+"watch_ha": 68.1,
+"known_ha": 68.1,
+"backed_ha": 2.4
+},
+"sundarganj-haripur": {
+"state": "cannot_tell",
+"flooded": 0.304,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kanchibari": {
+"state": "watch",
+"flooded": 0.129,
+"confirmed_ha": 0.0,
+"watch_ha": 5.5,
+"known_ha": 5.5,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.403,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.175,
+"confirmed_ha": 0.0,
+"watch_ha": 195.7,
+"known_ha": 195.7,
+"backed_ha": 15.9
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.153,
+"confirmed_ha": 0.0,
+"watch_ha": 105.3,
+"known_ha": 105.3,
+"backed_ha": 10.6
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.052,
+"confirmed_ha": 0.0,
+"watch_ha": 29.9,
+"known_ha": 29.9,
+"backed_ha": 0.6
+},
+"ulipur-thetroy": {
+"state": "cannot_tell",
+"flooded": 0.202,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+}
+}
+},
+{
+"date": "2026-07-13",
+"satellite": "S1D",
+"river_against_dry": 3.97,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.011,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.16,
+"confirmed_ha": 0.0,
+"watch_ha": 151.9,
+"known_ha": 151.9,
+"backed_ha": 15.1
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.26,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.101,
+"confirmed_ha": 0.0,
+"watch_ha": 60.6,
+"known_ha": 60.6,
+"backed_ha": 7.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.307,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.153,
+"confirmed_ha": 0.0,
+"watch_ha": 90.8,
+"known_ha": 90.8,
+"backed_ha": 12.3
+},
+"dimla-khoga-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.278,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.103,
+"confirmed_ha": 0.0,
+"watch_ha": 6.9,
+"known_ha": 6.9,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "cannot_tell",
+"flooded": 0.252,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.166,
+"confirmed_ha": 0.0,
+"watch_ha": 151.9,
+"known_ha": 151.9,
+"backed_ha": 21.1
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.078,
+"confirmed_ha": 0.0,
+"watch_ha": 13.5,
+"known_ha": 13.5,
+"backed_ha": 1.2
+},
+"gangachara-gajaghanta": {
+"state": "cannot_tell",
+"flooded": 0.257,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.198,
+"confirmed_ha": 0.0,
+"watch_ha": 187.5,
+"known_ha": 187.5,
+"backed_ha": 4.4
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.182,
+"confirmed_ha": 0.0,
+"watch_ha": 182.9,
+"known_ha": 182.9,
+"backed_ha": 22.2
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.118,
+"confirmed_ha": 0.0,
+"watch_ha": 31.5,
+"known_ha": 31.5,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.186,
+"confirmed_ha": 0.0,
+"watch_ha": 228.4,
+"known_ha": 228.4,
+"backed_ha": 32.0
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.328,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.169,
+"confirmed_ha": 0.0,
+"watch_ha": 61.8,
+"known_ha": 61.8,
+"backed_ha": 11.8
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.206,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.147,
+"confirmed_ha": 0.0,
+"watch_ha": 7.1,
+"known_ha": 7.1,
+"backed_ha": 1.9
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.111,
+"confirmed_ha": 0.0,
+"watch_ha": 71.4,
+"known_ha": 71.4,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.188,
+"confirmed_ha": 0.0,
+"watch_ha": 116.8,
+"known_ha": 116.8,
+"backed_ha": 6.4
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.087,
+"confirmed_ha": 0.0,
+"watch_ha": 43.9,
+"known_ha": 43.9,
+"backed_ha": 5.4
+},
+"jaldhaka-kaimari": {
+"state": "cannot_tell",
+"flooded": 0.238,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.094,
+"confirmed_ha": 0.0,
+"watch_ha": 59.4,
+"known_ha": 59.4,
+"backed_ha": 11.4
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.188,
+"confirmed_ha": 0.0,
+"watch_ha": 213.3,
+"known_ha": 213.3,
+"backed_ha": 21.5
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.038,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.09,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 51.7,
+"known_ha": 51.7,
+"backed_ha": 0.9
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.106,
+"confirmed_ha": 0.0,
+"watch_ha": 82.4,
+"known_ha": 82.4,
+"backed_ha": 4.2
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.113,
+"confirmed_ha": 0.0,
+"watch_ha": 85.3,
+"known_ha": 85.3,
+"backed_ha": 5.3
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.022,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.132,
+"confirmed_ha": 0.0,
+"watch_ha": 145.2,
+"known_ha": 145.2,
+"backed_ha": 12.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.183,
+"confirmed_ha": 0.0,
+"watch_ha": 268.3,
+"known_ha": 268.3,
+"backed_ha": 24.7
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 64.8,
+"known_ha": 64.8,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.045,
+"confirmed_ha": 0.0,
+"watch_ha": 5.8,
+"known_ha": 5.8,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "cannot_tell",
+"flooded": 0.231,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.103,
+"confirmed_ha": 0.0,
+"watch_ha": 69.7,
+"known_ha": 69.7,
+"backed_ha": 4.4
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 5.4,
+"known_ha": 5.4,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.079,
+"confirmed_ha": 0.0,
+"watch_ha": 40.6,
+"known_ha": 40.6,
+"backed_ha": 1.7
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.192,
+"confirmed_ha": 0.0,
+"watch_ha": 377.5,
+"known_ha": 377.5,
+"backed_ha": 35.6
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.248,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.039,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.124,
+"confirmed_ha": 0.0,
+"watch_ha": 187.6,
+"known_ha": 187.6,
+"backed_ha": 20.0
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.156,
+"confirmed_ha": 0.0,
+"watch_ha": 91.2,
+"known_ha": 91.2,
+"backed_ha": 9.7
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.045,
+"confirmed_ha": 0.0,
+"watch_ha": 31.0,
+"known_ha": 31.0,
+"backed_ha": 0.2
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.17,
+"confirmed_ha": 0.0,
+"watch_ha": 309.0,
+"known_ha": 309.0,
+"backed_ha": 38.2
+}
+}
+},
+{
+"date": "2026-07-25",
+"satellite": "S1D",
+"river_against_dry": 3.46,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.118,
+"confirmed_ha": 0.0,
+"watch_ha": 117.6,
+"known_ha": 117.6,
+"backed_ha": 21.7
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.34,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.166,
+"confirmed_ha": 0.0,
+"watch_ha": 64.2,
+"known_ha": 64.2,
+"backed_ha": 7.6
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.223,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.137,
+"confirmed_ha": 0.0,
+"watch_ha": 84.6,
+"known_ha": 84.6,
+"backed_ha": 12.1
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.16,
+"confirmed_ha": 0.0,
+"watch_ha": 44.4,
+"known_ha": 44.4,
+"backed_ha": 7.3
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 3.8,
+"known_ha": 3.8,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.172,
+"confirmed_ha": 0.0,
+"watch_ha": 78.4,
+"known_ha": 78.4,
+"backed_ha": 1.6
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.144,
+"confirmed_ha": 0.0,
+"watch_ha": 106.6,
+"known_ha": 106.6,
+"backed_ha": 17.7
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.041,
+"confirmed_ha": 0.0,
+"watch_ha": 4.6,
+"known_ha": 4.6,
+"backed_ha": 0.8
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.194,
+"confirmed_ha": 0.0,
+"watch_ha": 100.0,
+"known_ha": 100.0,
+"backed_ha": 5.7
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.131,
+"confirmed_ha": 0.0,
+"watch_ha": 175.7,
+"known_ha": 175.7,
+"backed_ha": 13.0
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.134,
+"confirmed_ha": 0.0,
+"watch_ha": 200.4,
+"known_ha": 200.4,
+"backed_ha": 26.3
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.089,
+"confirmed_ha": 0.0,
+"watch_ha": 27.7,
+"known_ha": 27.7,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.147,
+"confirmed_ha": 0.0,
+"watch_ha": 181.7,
+"known_ha": 181.7,
+"backed_ha": 32.4
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.156,
+"confirmed_ha": 0.0,
+"watch_ha": 145.0,
+"known_ha": 145.0,
+"backed_ha": 10.4
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.123,
+"confirmed_ha": 0.0,
+"watch_ha": 61.5,
+"known_ha": 61.5,
+"backed_ha": 9.0
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.127,
+"confirmed_ha": 0.0,
+"watch_ha": 66.8,
+"known_ha": 66.8,
+"backed_ha": 8.1
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.084,
+"confirmed_ha": 0.0,
+"watch_ha": 6.4,
+"known_ha": 6.4,
+"backed_ha": 1.4
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.073,
+"confirmed_ha": 0.0,
+"watch_ha": 24.3,
+"known_ha": 24.3,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.173,
+"confirmed_ha": 0.0,
+"watch_ha": 80.1,
+"known_ha": 80.1,
+"backed_ha": 6.7
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 20.3,
+"known_ha": 20.3,
+"backed_ha": 3.9
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.197,
+"confirmed_ha": 0.0,
+"watch_ha": 32.8,
+"known_ha": 32.8,
+"backed_ha": 6.6
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 17.5,
+"known_ha": 17.5,
+"backed_ha": 1.8
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.118,
+"confirmed_ha": 0.0,
+"watch_ha": 112.3,
+"known_ha": 112.3,
+"backed_ha": 17.9
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 53.4,
+"known_ha": 53.4,
+"backed_ha": 4.5
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.081,
+"confirmed_ha": 0.0,
+"watch_ha": 48.7,
+"known_ha": 48.7,
+"backed_ha": 0.1
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.094,
+"confirmed_ha": 0.0,
+"watch_ha": 71.3,
+"known_ha": 71.3,
+"backed_ha": 4.1
+},
+"lalmonirhat-sadar-harati": {
+"state": "watch",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 0.5,
+"known_ha": 0.5,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.115,
+"confirmed_ha": 0.0,
+"watch_ha": 144.1,
+"known_ha": 144.1,
+"backed_ha": 15.4
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.097,
+"confirmed_ha": 0.0,
+"watch_ha": 117.0,
+"known_ha": 117.0,
+"backed_ha": 11.4
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.025,
+"confirmed_ha": 0.0,
+"watch_ha": 11.1,
+"known_ha": 11.1,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.035,
+"confirmed_ha": 0.0,
+"watch_ha": 4.3,
+"known_ha": 4.3,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.164,
+"confirmed_ha": 0.0,
+"watch_ha": 184.2,
+"known_ha": 184.2,
+"backed_ha": 21.8
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.085,
+"confirmed_ha": 0.0,
+"watch_ha": 61.3,
+"known_ha": 61.3,
+"backed_ha": 3.0
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 6.1,
+"known_ha": 6.1,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.158,
+"confirmed_ha": 0.0,
+"watch_ha": 42.2,
+"known_ha": 42.2,
+"backed_ha": 1.6
+},
+"sundarganj-haripur": {
+"state": "cannot_tell",
+"flooded": 0.277,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.094,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.419,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.028,
+"confirmed_ha": 0.0,
+"watch_ha": 10.9,
+"known_ha": 10.9,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.116,
+"confirmed_ha": 0.0,
+"watch_ha": 153.9,
+"known_ha": 153.9,
+"backed_ha": 19.2
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.102,
+"confirmed_ha": 0.0,
+"watch_ha": 64.6,
+"known_ha": 64.6,
+"backed_ha": 7.6
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.025,
+"confirmed_ha": 0.0,
+"watch_ha": 10.9,
+"known_ha": 10.9,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.089,
+"confirmed_ha": 0.0,
+"watch_ha": 95.8,
+"known_ha": 95.8,
+"backed_ha": 15.0
+}
+}
+},
+{
+"date": "2026-08-06",
+"satellite": "S1D",
+"river_against_dry": 4.84,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "cannot_tell",
+"flooded": 0.209,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.38,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.172,
+"confirmed_ha": 0.0,
+"watch_ha": 104.5,
+"known_ha": 104.5,
+"backed_ha": 9.8
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.302,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.187,
+"confirmed_ha": 0.0,
+"watch_ha": 125.3,
+"known_ha": 125.3,
+"backed_ha": 19.3
+},
+"dimla-khoga-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.201,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 4.4,
+"known_ha": 4.4,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "cannot_tell",
+"flooded": 0.201,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.217,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 4.3,
+"known_ha": 4.3,
+"backed_ha": 0.2
+},
+"gangachara-gajaghanta": {
+"state": "cannot_tell",
+"flooded": 0.248,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gangachara": {
+"state": "cannot_tell",
+"flooded": 0.31,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "cannot_tell",
+"flooded": 0.398,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-lakshmitari": {
+"state": "cannot_tell",
+"flooded": 0.263,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.188,
+"confirmed_ha": 0.0,
+"watch_ha": 23.2,
+"known_ha": 23.2,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "cannot_tell",
+"flooded": 0.318,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.409,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "cannot_tell",
+"flooded": 0.262,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.25,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "cannot_tell",
+"flooded": 0.237,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.167,
+"confirmed_ha": 0.0,
+"watch_ha": 32.4,
+"known_ha": 32.4,
+"backed_ha": 0.2
+},
+"hatibandha-sindurna": {
+"state": "cannot_tell",
+"flooded": 0.263,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.118,
+"confirmed_ha": 0.0,
+"watch_ha": 20.1,
+"known_ha": 20.1,
+"backed_ha": 3.6
+},
+"jaldhaka-kaimari": {
+"state": "cannot_tell",
+"flooded": 0.249,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.157,
+"confirmed_ha": 0.0,
+"watch_ha": 19.0,
+"known_ha": 19.0,
+"backed_ha": 2.0
+},
+"kaliganj-bhotemari": {
+"state": "cannot_tell",
+"flooded": 0.32,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.067,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.125,
+"confirmed_ha": 0.0,
+"watch_ha": 42.6,
+"known_ha": 42.6,
+"backed_ha": 1.9
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.181,
+"confirmed_ha": 0.0,
+"watch_ha": 52.0,
+"known_ha": 52.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "cannot_tell",
+"flooded": 0.212,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "cannot_tell",
+"flooded": 0.262,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "cannot_tell",
+"flooded": 0.266,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.129,
+"confirmed_ha": 0.0,
+"watch_ha": 14.4,
+"known_ha": 14.4,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.146,
+"confirmed_ha": 0.0,
+"watch_ha": 4.4,
+"known_ha": 4.4,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "cannot_tell",
+"flooded": 0.265,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.191,
+"confirmed_ha": 0.0,
+"watch_ha": 59.5,
+"known_ha": 59.5,
+"backed_ha": 3.9
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.076,
+"confirmed_ha": 0.0,
+"watch_ha": 2.7,
+"known_ha": 2.7,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.181,
+"confirmed_ha": 0.0,
+"watch_ha": 72.2,
+"known_ha": 72.2,
+"backed_ha": 3.3
+},
+"sundarganj-haripur": {
+"state": "cannot_tell",
+"flooded": 0.322,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kanchibari": {
+"state": "watch",
+"flooded": 0.114,
+"confirmed_ha": 0.0,
+"watch_ha": 2.8,
+"known_ha": 2.8,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.445,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 4.4,
+"known_ha": 4.4,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.191,
+"confirmed_ha": 0.0,
+"watch_ha": 156.4,
+"known_ha": 156.4,
+"backed_ha": 16.8
+},
+"ulipur-daldalia": {
+"state": "cannot_tell",
+"flooded": 0.225,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.125,
+"confirmed_ha": 0.0,
+"watch_ha": 5.7,
+"known_ha": 5.7,
+"backed_ha": 0.3
+},
+"ulipur-thetroy": {
+"state": "cannot_tell",
+"flooded": 0.316,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+}
+}
+},
+{
+"date": "2026-08-18",
+"satellite": "S1D",
+"river_against_dry": 3.54,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.149,
+"confirmed_ha": 0.0,
+"watch_ha": 88.2,
+"known_ha": 88.2,
+"backed_ha": 29.5
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.02,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.317,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.109,
+"confirmed_ha": 0.0,
+"watch_ha": 67.5,
+"known_ha": 67.5,
+"backed_ha": 9.3
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.2,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.136,
+"confirmed_ha": 0.0,
+"watch_ha": 104.7,
+"known_ha": 104.7,
+"backed_ha": 21.2
+},
+"dimla-khoga-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.206,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 2.6,
+"known_ha": 2.6,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.139,
+"confirmed_ha": 0.0,
+"watch_ha": 92.2,
+"known_ha": 92.2,
+"backed_ha": 3.3
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.148,
+"confirmed_ha": 0.0,
+"watch_ha": 185.7,
+"known_ha": 185.7,
+"backed_ha": 37.5
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.194,
+"confirmed_ha": 0.0,
+"watch_ha": 57.5,
+"known_ha": 57.5,
+"backed_ha": 5.2
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.088,
+"confirmed_ha": 0.0,
+"watch_ha": 59.0,
+"known_ha": 59.0,
+"backed_ha": 4.8
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.128,
+"confirmed_ha": 0.0,
+"watch_ha": 133.8,
+"known_ha": 133.8,
+"backed_ha": 23.0
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.089,
+"confirmed_ha": 0.0,
+"watch_ha": 17.0,
+"known_ha": 17.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.089,
+"confirmed_ha": 0.0,
+"watch_ha": 79.1,
+"known_ha": 79.1,
+"backed_ha": 22.0
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.218,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.12,
+"confirmed_ha": 0.0,
+"watch_ha": 100.1,
+"known_ha": 100.1,
+"backed_ha": 15.2
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.183,
+"confirmed_ha": 0.0,
+"watch_ha": 127.6,
+"known_ha": 127.6,
+"backed_ha": 22.9
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.069,
+"confirmed_ha": 0.0,
+"watch_ha": 14.4,
+"known_ha": 14.4,
+"backed_ha": 4.3
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.067,
+"confirmed_ha": 0.0,
+"watch_ha": 38.6,
+"known_ha": 38.6,
+"backed_ha": 0.5
+},
+"hatibandha-sindurna": {
+"state": "cannot_tell",
+"flooded": 0.205,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 22.2,
+"known_ha": 22.2,
+"backed_ha": 4.1
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.187,
+"confirmed_ha": 0.0,
+"watch_ha": 54.9,
+"known_ha": 54.9,
+"backed_ha": 7.8
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.051,
+"confirmed_ha": 0.0,
+"watch_ha": 20.3,
+"known_ha": 20.3,
+"backed_ha": 2.2
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.1,
+"confirmed_ha": 0.0,
+"watch_ha": 72.6,
+"known_ha": 72.6,
+"backed_ha": 16.4
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.078,
+"confirmed_ha": 0.0,
+"watch_ha": 45.6,
+"known_ha": 45.6,
+"backed_ha": 3.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.109,
+"confirmed_ha": 0.0,
+"watch_ha": 62.1,
+"known_ha": 62.1,
+"backed_ha": 0.3
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.107,
+"confirmed_ha": 0.0,
+"watch_ha": 62.5,
+"known_ha": 62.5,
+"backed_ha": 4.1
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.026,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.134,
+"confirmed_ha": 0.0,
+"watch_ha": 134.9,
+"known_ha": 134.9,
+"backed_ha": 15.9
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.149,
+"confirmed_ha": 0.0,
+"watch_ha": 126.2,
+"known_ha": 126.2,
+"backed_ha": 10.7
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.039,
+"confirmed_ha": 0.0,
+"watch_ha": 36.4,
+"known_ha": 36.4,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.047,
+"confirmed_ha": 0.0,
+"watch_ha": 4.5,
+"known_ha": 4.5,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "cannot_tell",
+"flooded": 0.225,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.105,
+"confirmed_ha": 0.0,
+"watch_ha": 63.4,
+"known_ha": 63.4,
+"backed_ha": 7.9
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.034,
+"confirmed_ha": 0.0,
+"watch_ha": 2.0,
+"known_ha": 2.0,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.098,
+"confirmed_ha": 0.0,
+"watch_ha": 46.7,
+"known_ha": 46.7,
+"backed_ha": 2.4
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.184,
+"confirmed_ha": 0.0,
+"watch_ha": 362.0,
+"known_ha": 362.0,
+"backed_ha": 39.4
+},
+"sundarganj-kanchibari": {
+"state": "watch",
+"flooded": 0.069,
+"confirmed_ha": 0.0,
+"watch_ha": 2.4,
+"known_ha": 2.4,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.27,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 12.4,
+"known_ha": 12.4,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.127,
+"confirmed_ha": 0.0,
+"watch_ha": 170.3,
+"known_ha": 170.3,
+"backed_ha": 18.5
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.173,
+"confirmed_ha": 0.0,
+"watch_ha": 140.7,
+"known_ha": 140.7,
+"backed_ha": 19.9
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 23.3,
+"known_ha": 23.3,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.177,
+"confirmed_ha": 0.0,
+"watch_ha": 224.0,
+"known_ha": 224.0,
+"backed_ha": 35.6
+}
+}
+},
+{
+"date": "2026-08-30",
+"satellite": "S1D",
+"river_against_dry": 3.07,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.124,
+"confirmed_ha": 0.0,
+"watch_ha": 132.4,
+"known_ha": 132.4,
+"backed_ha": 43.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.246,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.084,
+"confirmed_ha": 0.0,
+"watch_ha": 53.0,
+"known_ha": 53.0,
+"backed_ha": 5.1
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.156,
+"confirmed_ha": 0.0,
+"watch_ha": 233.6,
+"known_ha": 233.6,
+"backed_ha": 43.7
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.125,
+"confirmed_ha": 0.0,
+"watch_ha": 99.0,
+"known_ha": 99.0,
+"backed_ha": 21.2
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.181,
+"confirmed_ha": 0.0,
+"watch_ha": 85.3,
+"known_ha": 85.3,
+"backed_ha": 25.8
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 2.4,
+"known_ha": 2.4,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.159,
+"confirmed_ha": 0.0,
+"watch_ha": 112.1,
+"known_ha": 112.1,
+"backed_ha": 3.9
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.137,
+"confirmed_ha": 0.0,
+"watch_ha": 205.5,
+"known_ha": 205.5,
+"backed_ha": 45.2
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.163,
+"confirmed_ha": 0.0,
+"watch_ha": 73.2,
+"known_ha": 73.2,
+"backed_ha": 5.8
+},
+"gangachara-gangachara": {
+"state": "watch",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 3.0,
+"known_ha": 3.0,
+"backed_ha": 1.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.101,
+"confirmed_ha": 0.0,
+"watch_ha": 59.5,
+"known_ha": 59.5,
+"backed_ha": 6.7
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.106,
+"confirmed_ha": 0.0,
+"watch_ha": 146.4,
+"known_ha": 146.4,
+"backed_ha": 28.8
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 19.3,
+"known_ha": 19.3,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.087,
+"confirmed_ha": 0.0,
+"watch_ha": 52.8,
+"known_ha": 52.8,
+"backed_ha": 14.3
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.167,
+"confirmed_ha": 0.0,
+"watch_ha": 151.5,
+"known_ha": 151.5,
+"backed_ha": 38.9
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.122,
+"confirmed_ha": 0.0,
+"watch_ha": 120.1,
+"known_ha": 120.1,
+"backed_ha": 16.6
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.14,
+"confirmed_ha": 0.0,
+"watch_ha": 92.2,
+"known_ha": 92.2,
+"backed_ha": 28.2
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.078,
+"confirmed_ha": 0.0,
+"watch_ha": 2.9,
+"known_ha": 2.9,
+"backed_ha": 0.8
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 24.7,
+"known_ha": 24.7,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.172,
+"confirmed_ha": 0.0,
+"watch_ha": 111.8,
+"known_ha": 111.8,
+"backed_ha": 19.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.028,
+"confirmed_ha": 0.0,
+"watch_ha": 19.3,
+"known_ha": 19.3,
+"backed_ha": 7.0
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.115,
+"confirmed_ha": 0.0,
+"watch_ha": 28.2,
+"known_ha": 28.2,
+"backed_ha": 6.2
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 15.4,
+"known_ha": 15.4,
+"backed_ha": 1.8
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.08,
+"confirmed_ha": 0.0,
+"watch_ha": 28.3,
+"known_ha": 28.3,
+"backed_ha": 9.2
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 48.2,
+"known_ha": 48.2,
+"backed_ha": 6.5
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.083,
+"confirmed_ha": 0.0,
+"watch_ha": 50.1,
+"known_ha": 50.1,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.068,
+"confirmed_ha": 0.0,
+"watch_ha": 40.1,
+"known_ha": 40.1,
+"backed_ha": 3.4
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.126,
+"confirmed_ha": 0.0,
+"watch_ha": 160.8,
+"known_ha": 160.8,
+"backed_ha": 34.3
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.117,
+"confirmed_ha": 0.0,
+"watch_ha": 149.2,
+"known_ha": 149.2,
+"backed_ha": 18.3
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 11.6,
+"known_ha": 11.6,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "cannot_tell",
+"flooded": 0.201,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.091,
+"confirmed_ha": 0.0,
+"watch_ha": 78.3,
+"known_ha": 78.3,
+"backed_ha": 14.8
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 2.6,
+"known_ha": 2.6,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.038,
+"confirmed_ha": 0.0,
+"watch_ha": 18.2,
+"known_ha": 18.2,
+"backed_ha": 0.5
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.111,
+"confirmed_ha": 0.0,
+"watch_ha": 144.7,
+"known_ha": 144.7,
+"backed_ha": 29.1
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.187,
+"confirmed_ha": 0.0,
+"watch_ha": 34.1,
+"known_ha": 34.1,
+"backed_ha": 10.8
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 15.4,
+"known_ha": 15.4,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.091,
+"confirmed_ha": 0.0,
+"watch_ha": 130.6,
+"known_ha": 130.6,
+"backed_ha": 22.4
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.139,
+"confirmed_ha": 0.0,
+"watch_ha": 99.8,
+"known_ha": 99.8,
+"backed_ha": 19.2
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 18.9,
+"known_ha": 18.9,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.123,
+"confirmed_ha": 0.0,
+"watch_ha": 185.1,
+"known_ha": 185.1,
+"backed_ha": 38.4
+}
+}
+},
+{
+"date": "2026-09-11",
+"satellite": "S1D",
+"river_against_dry": 3.06,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.073,
+"confirmed_ha": 0.0,
+"watch_ha": 42.7,
+"known_ha": 42.7,
+"backed_ha": 18.9
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.352,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.107,
+"confirmed_ha": 0.0,
+"watch_ha": 57.9,
+"known_ha": 57.9,
+"backed_ha": 7.0
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.194,
+"confirmed_ha": 0.0,
+"watch_ha": 152.7,
+"known_ha": 152.7,
+"backed_ha": 24.2
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.122,
+"confirmed_ha": 0.0,
+"watch_ha": 114.7,
+"known_ha": 114.7,
+"backed_ha": 21.8
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.199,
+"confirmed_ha": 0.0,
+"watch_ha": 71.9,
+"known_ha": 71.9,
+"backed_ha": 22.8
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 3.5,
+"known_ha": 3.5,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.171,
+"confirmed_ha": 0.0,
+"watch_ha": 110.3,
+"known_ha": 110.3,
+"backed_ha": 3.2
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.129,
+"confirmed_ha": 0.0,
+"watch_ha": 140.7,
+"known_ha": 140.7,
+"backed_ha": 38.9
+},
+"gangachara-alam-biditar": {
+"state": "no_change_seen",
+"flooded": 0.028,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.115,
+"confirmed_ha": 0.0,
+"watch_ha": 33.6,
+"known_ha": 33.6,
+"backed_ha": 5.2
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 6.2,
+"known_ha": 6.2,
+"backed_ha": 2.0
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.049,
+"confirmed_ha": 0.0,
+"watch_ha": 24.7,
+"known_ha": 24.7,
+"backed_ha": 8.9
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.038,
+"confirmed_ha": 0.0,
+"watch_ha": 3.9,
+"known_ha": 3.9,
+"backed_ha": 0.6
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.132,
+"confirmed_ha": 0.0,
+"watch_ha": 104.8,
+"known_ha": 104.8,
+"backed_ha": 31.8
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.242,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.087,
+"confirmed_ha": 0.0,
+"watch_ha": 71.2,
+"known_ha": 71.2,
+"backed_ha": 9.5
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.172,
+"confirmed_ha": 0.0,
+"watch_ha": 106.1,
+"known_ha": 106.1,
+"backed_ha": 31.8
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.083,
+"confirmed_ha": 0.0,
+"watch_ha": 12.1,
+"known_ha": 12.1,
+"backed_ha": 4.0
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 16.0,
+"known_ha": 16.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.194,
+"confirmed_ha": 0.0,
+"watch_ha": 141.4,
+"known_ha": 141.4,
+"backed_ha": 31.9
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 17.9,
+"known_ha": 17.9,
+"backed_ha": 6.6
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.191,
+"confirmed_ha": 0.0,
+"watch_ha": 30.6,
+"known_ha": 30.6,
+"backed_ha": 12.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.039,
+"confirmed_ha": 0.0,
+"watch_ha": 20.2,
+"known_ha": 20.2,
+"backed_ha": 2.8
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.125,
+"confirmed_ha": 0.0,
+"watch_ha": 49.9,
+"known_ha": 49.9,
+"backed_ha": 15.6
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.052,
+"confirmed_ha": 0.0,
+"watch_ha": 42.6,
+"known_ha": 42.6,
+"backed_ha": 6.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.085,
+"confirmed_ha": 0.0,
+"watch_ha": 60.3,
+"known_ha": 60.3,
+"backed_ha": 3.6
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.071,
+"confirmed_ha": 0.0,
+"watch_ha": 37.0,
+"known_ha": 37.0,
+"backed_ha": 4.4
+},
+"lalmonirhat-sadar-harati": {
+"state": "watch",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.081,
+"confirmed_ha": 0.0,
+"watch_ha": 57.7,
+"known_ha": 57.7,
+"backed_ha": 18.5
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.105,
+"confirmed_ha": 0.0,
+"watch_ha": 115.1,
+"known_ha": 115.1,
+"backed_ha": 18.2
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 9.2,
+"known_ha": 9.2,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "watch",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.187,
+"confirmed_ha": 0.0,
+"watch_ha": 275.8,
+"known_ha": 275.8,
+"backed_ha": 44.5
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.099,
+"confirmed_ha": 0.0,
+"watch_ha": 89.2,
+"known_ha": 89.2,
+"backed_ha": 16.0
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 3.3,
+"known_ha": 3.3,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 13.8,
+"known_ha": 13.8,
+"backed_ha": 0.6
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.169,
+"confirmed_ha": 0.0,
+"watch_ha": 134.7,
+"known_ha": 134.7,
+"backed_ha": 29.1
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.034,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.285,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 15.4,
+"known_ha": 15.4,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.101,
+"confirmed_ha": 0.0,
+"watch_ha": 102.2,
+"known_ha": 102.2,
+"backed_ha": 19.0
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.133,
+"confirmed_ha": 0.0,
+"watch_ha": 107.7,
+"known_ha": 107.7,
+"backed_ha": 19.1
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 18.0,
+"known_ha": 18.0,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.135,
+"confirmed_ha": 0.0,
+"watch_ha": 161.6,
+"known_ha": 161.6,
+"backed_ha": 36.5
+}
+}
+},
+{
+"date": "2026-09-23",
+"satellite": "S1D",
+"river_against_dry": 3.64,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.105,
+"confirmed_ha": 0.0,
+"watch_ha": 37.5,
+"known_ha": 37.5,
+"backed_ha": 17.8
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "cannot_tell",
+"flooded": 0.301,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.091,
+"confirmed_ha": 0.0,
+"watch_ha": 45.5,
+"known_ha": 45.5,
+"backed_ha": 7.8
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.232,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.163,
+"confirmed_ha": 0.0,
+"watch_ha": 164.1,
+"known_ha": 164.1,
+"backed_ha": 33.4
+},
+"dimla-khoga-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.232,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 3.8,
+"known_ha": 3.8,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.193,
+"confirmed_ha": 0.0,
+"watch_ha": 120.8,
+"known_ha": 120.8,
+"backed_ha": 3.7
+},
+"dimla-tepa-kharibari": {
+"state": "cannot_tell",
+"flooded": 0.221,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 7.4,
+"known_ha": 7.4,
+"backed_ha": 0.8
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.179,
+"confirmed_ha": 0.0,
+"watch_ha": 29.9,
+"known_ha": 29.9,
+"backed_ha": 5.1
+},
+"gangachara-gangachara": {
+"state": "no_change_seen",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.145,
+"confirmed_ha": 0.0,
+"watch_ha": 10.7,
+"known_ha": 10.7,
+"backed_ha": 2.3
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.115,
+"confirmed_ha": 0.0,
+"watch_ha": 26.8,
+"known_ha": 26.8,
+"backed_ha": 10.1
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 2.4,
+"known_ha": 2.4,
+"backed_ha": 0.4
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.179,
+"confirmed_ha": 0.0,
+"watch_ha": 119.5,
+"known_ha": 119.5,
+"backed_ha": 21.6
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.32,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.166,
+"confirmed_ha": 0.0,
+"watch_ha": 70.6,
+"known_ha": 70.6,
+"backed_ha": 15.5
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.249,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.115,
+"confirmed_ha": 0.0,
+"watch_ha": 35.1,
+"known_ha": 35.1,
+"backed_ha": 9.1
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.08,
+"confirmed_ha": 0.0,
+"watch_ha": 20.8,
+"known_ha": 20.8,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "cannot_tell",
+"flooded": 0.264,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.071,
+"confirmed_ha": 0.0,
+"watch_ha": 30.4,
+"known_ha": 30.4,
+"backed_ha": 10.2
+},
+"jaldhaka-kaimari": {
+"state": "cannot_tell",
+"flooded": 0.266,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 25.0,
+"known_ha": 25.0,
+"backed_ha": 4.1
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.147,
+"confirmed_ha": 0.0,
+"watch_ha": 186.6,
+"known_ha": 186.6,
+"backed_ha": 61.3
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.004,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.056,
+"confirmed_ha": 0.0,
+"watch_ha": 28.6,
+"known_ha": 28.6,
+"backed_ha": 7.0
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.082,
+"confirmed_ha": 0.0,
+"watch_ha": 67.0,
+"known_ha": 67.0,
+"backed_ha": 2.5
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.108,
+"confirmed_ha": 0.0,
+"watch_ha": 44.3,
+"known_ha": 44.3,
+"backed_ha": 7.1
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.028,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.119,
+"confirmed_ha": 0.0,
+"watch_ha": 51.5,
+"known_ha": 51.5,
+"backed_ha": 18.9
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.152,
+"confirmed_ha": 0.0,
+"watch_ha": 111.4,
+"known_ha": 111.4,
+"backed_ha": 20.7
+},
+"pirgachha-chhaola": {
+"state": "watch",
+"flooded": 0.029,
+"confirmed_ha": 0.0,
+"watch_ha": 4.0,
+"known_ha": 4.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.035,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.179,
+"confirmed_ha": 0.0,
+"watch_ha": 115.3,
+"known_ha": 115.3,
+"backed_ha": 22.6
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.073,
+"confirmed_ha": 0.0,
+"watch_ha": 42.2,
+"known_ha": 42.2,
+"backed_ha": 5.4
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 1.9,
+"known_ha": 1.9,
+"backed_ha": 0.1
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.064,
+"confirmed_ha": 0.0,
+"watch_ha": 17.8,
+"known_ha": 17.8,
+"backed_ha": 1.2
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.155,
+"confirmed_ha": 0.0,
+"watch_ha": 137.6,
+"known_ha": 137.6,
+"backed_ha": 18.6
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.05,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "cannot_tell",
+"flooded": 0.314,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.05,
+"confirmed_ha": 0.0,
+"watch_ha": 4.6,
+"known_ha": 4.6,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.076,
+"confirmed_ha": 0.0,
+"watch_ha": 40.0,
+"known_ha": 40.0,
+"backed_ha": 9.0
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.128,
+"confirmed_ha": 0.0,
+"watch_ha": 53.0,
+"known_ha": 53.0,
+"backed_ha": 10.5
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 7.4,
+"known_ha": 7.4,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.112,
+"confirmed_ha": 0.0,
+"watch_ha": 141.5,
+"known_ha": 141.5,
+"backed_ha": 36.1
+}
+}
+},
+{
+"date": "2026-10-05",
+"satellite": "S1D",
+"river_against_dry": 2.84,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.105,
+"confirmed_ha": 0.0,
+"watch_ha": 83.5,
+"known_ha": 83.5,
+"backed_ha": 37.8
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "watch",
+"flooded": 0.151,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.046,
+"confirmed_ha": 0.0,
+"watch_ha": 6.4,
+"known_ha": 6.4,
+"backed_ha": 1.1
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "cannot_tell",
+"flooded": 0.224,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.113,
+"confirmed_ha": 0.0,
+"watch_ha": 156.0,
+"known_ha": 156.0,
+"backed_ha": 36.8
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.146,
+"confirmed_ha": 0.0,
+"watch_ha": 81.0,
+"known_ha": 81.0,
+"backed_ha": 24.5
+},
+"dimla-paschim-chhatnai": {
+"state": "watch",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 2.8,
+"known_ha": 2.8,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.138,
+"confirmed_ha": 0.0,
+"watch_ha": 120.6,
+"known_ha": 120.6,
+"backed_ha": 4.5
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.145,
+"confirmed_ha": 0.0,
+"watch_ha": 222.5,
+"known_ha": 222.5,
+"backed_ha": 59.4
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 7.4,
+"known_ha": 7.4,
+"backed_ha": 3.2
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.139,
+"confirmed_ha": 0.0,
+"watch_ha": 48.5,
+"known_ha": 48.5,
+"backed_ha": 8.4
+},
+"gangachara-gangachara": {
+"state": "watch",
+"flooded": 0.018,
+"confirmed_ha": 0.0,
+"watch_ha": 8.5,
+"known_ha": 8.5,
+"backed_ha": 5.0
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.101,
+"confirmed_ha": 0.0,
+"watch_ha": 146.0,
+"known_ha": 146.0,
+"backed_ha": 40.5
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.094,
+"confirmed_ha": 0.0,
+"watch_ha": 103.8,
+"known_ha": 103.8,
+"backed_ha": 30.5
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.037,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.131,
+"confirmed_ha": 0.0,
+"watch_ha": 163.8,
+"known_ha": 163.8,
+"backed_ha": 52.3
+},
+"hatibandha-daoabari": {
+"state": "cannot_tell",
+"flooded": 0.254,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.09,
+"confirmed_ha": 0.0,
+"watch_ha": 90.5,
+"known_ha": 90.5,
+"backed_ha": 32.7
+},
+"hatibandha-patika-para": {
+"state": "cannot_tell",
+"flooded": 0.21,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.088,
+"confirmed_ha": 0.0,
+"watch_ha": 38.0,
+"known_ha": 38.0,
+"backed_ha": 11.9
+},
+"hatibandha-shingimari": {
+"state": "watch",
+"flooded": 0.051,
+"confirmed_ha": 0.0,
+"watch_ha": 22.0,
+"known_ha": 22.0,
+"backed_ha": 0.9
+},
+"hatibandha-sindurna": {
+"state": "cannot_tell",
+"flooded": 0.249,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 25.8,
+"known_ha": 25.8,
+"backed_ha": 8.7
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.136,
+"confirmed_ha": 0.0,
+"watch_ha": 50.5,
+"known_ha": 50.5,
+"backed_ha": 20.3
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.038,
+"confirmed_ha": 0.0,
+"watch_ha": 21.9,
+"known_ha": 21.9,
+"backed_ha": 4.2
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.119,
+"confirmed_ha": 0.0,
+"watch_ha": 129.1,
+"known_ha": 129.1,
+"backed_ha": 45.6
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.037,
+"confirmed_ha": 0.0,
+"watch_ha": 12.5,
+"known_ha": 12.5,
+"backed_ha": 4.6
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.062,
+"confirmed_ha": 0.0,
+"watch_ha": 38.1,
+"known_ha": 38.1,
+"backed_ha": 1.6
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 36.2,
+"known_ha": 36.2,
+"backed_ha": 11.1
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.111,
+"confirmed_ha": 0.0,
+"watch_ha": 140.1,
+"known_ha": 140.1,
+"backed_ha": 45.6
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.086,
+"confirmed_ha": 0.0,
+"watch_ha": 97.9,
+"known_ha": 97.9,
+"backed_ha": 23.1
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.146,
+"confirmed_ha": 0.0,
+"watch_ha": 92.8,
+"known_ha": 92.8,
+"backed_ha": 25.3
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.056,
+"confirmed_ha": 0.0,
+"watch_ha": 20.6,
+"known_ha": 20.6,
+"backed_ha": 5.2
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 0.7,
+"known_ha": 0.7,
+"backed_ha": 0.0
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 11.4,
+"known_ha": 11.4,
+"backed_ha": 0.2
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.081,
+"confirmed_ha": 0.0,
+"watch_ha": 62.1,
+"known_ha": 62.1,
+"backed_ha": 24.6
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.136,
+"confirmed_ha": 0.0,
+"watch_ha": 25.2,
+"known_ha": 25.2,
+"backed_ha": 15.0
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.019,
+"confirmed_ha": 0.0,
+"watch_ha": 4.8,
+"known_ha": 4.8,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.066,
+"confirmed_ha": 0.0,
+"watch_ha": 37.7,
+"known_ha": 37.7,
+"backed_ha": 13.6
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.103,
+"confirmed_ha": 0.0,
+"watch_ha": 51.6,
+"known_ha": 51.6,
+"backed_ha": 14.6
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.029,
+"confirmed_ha": 0.0,
+"watch_ha": 5.8,
+"known_ha": 5.8,
+"backed_ha": 0.3
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.108,
+"confirmed_ha": 0.0,
+"watch_ha": 108.1,
+"known_ha": 108.1,
+"backed_ha": 38.9
+}
+}
+},
+{
+"date": "2026-10-17",
+"satellite": "S1D",
+"river_against_dry": 1.94,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.076,
+"confirmed_ha": 0.0,
+"watch_ha": 84.3,
+"known_ha": 84.3,
+"backed_ha": 46.0
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "watch",
+"flooded": 0.153,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.045,
+"confirmed_ha": 0.0,
+"watch_ha": 6.0,
+"known_ha": 6.0,
+"backed_ha": 2.3
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.111,
+"confirmed_ha": 0.0,
+"watch_ha": 174.0,
+"known_ha": 174.0,
+"backed_ha": 72.4
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.069,
+"confirmed_ha": 0.0,
+"watch_ha": 81.6,
+"known_ha": 81.6,
+"backed_ha": 28.6
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.078,
+"confirmed_ha": 0.0,
+"watch_ha": 30.0,
+"known_ha": 30.0,
+"backed_ha": 13.6
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "watch",
+"flooded": 0.036,
+"confirmed_ha": 0.0,
+"watch_ha": 17.1,
+"known_ha": 17.1,
+"backed_ha": 1.2
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.082,
+"confirmed_ha": 0.0,
+"watch_ha": 114.2,
+"known_ha": 114.2,
+"backed_ha": 50.4
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.014,
+"confirmed_ha": 0.0,
+"watch_ha": 5.8,
+"known_ha": 5.8,
+"backed_ha": 3.6
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.097,
+"confirmed_ha": 0.0,
+"watch_ha": 37.2,
+"known_ha": 37.2,
+"backed_ha": 9.4
+},
+"gangachara-gangachara": {
+"state": "watch",
+"flooded": 0.011,
+"confirmed_ha": 0.0,
+"watch_ha": 6.5,
+"known_ha": 6.5,
+"backed_ha": 4.4
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.061,
+"confirmed_ha": 0.0,
+"watch_ha": 78.5,
+"known_ha": 78.5,
+"backed_ha": 38.6
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.072,
+"confirmed_ha": 0.0,
+"watch_ha": 102.1,
+"known_ha": 102.1,
+"backed_ha": 36.7
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.016,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.095,
+"confirmed_ha": 0.0,
+"watch_ha": 171.3,
+"known_ha": 171.3,
+"backed_ha": 73.2
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.117,
+"confirmed_ha": 0.0,
+"watch_ha": 148.4,
+"known_ha": 148.4,
+"backed_ha": 64.5
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.048,
+"confirmed_ha": 0.0,
+"watch_ha": 44.0,
+"known_ha": 44.0,
+"backed_ha": 23.6
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.082,
+"confirmed_ha": 0.0,
+"watch_ha": 83.9,
+"known_ha": 83.9,
+"backed_ha": 34.1
+},
+"hatibandha-saniajan": {
+"state": "watch",
+"flooded": 0.042,
+"confirmed_ha": 0.0,
+"watch_ha": 13.5,
+"known_ha": 13.5,
+"backed_ha": 6.1
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.011,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.106,
+"confirmed_ha": 0.0,
+"watch_ha": 92.0,
+"known_ha": 92.0,
+"backed_ha": 40.2
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 13.4,
+"known_ha": 13.4,
+"backed_ha": 6.0
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.101,
+"confirmed_ha": 0.0,
+"watch_ha": 47.5,
+"known_ha": 47.5,
+"backed_ha": 24.8
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.023,
+"confirmed_ha": 0.0,
+"watch_ha": 11.2,
+"known_ha": 11.2,
+"backed_ha": 3.5
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.087,
+"confirmed_ha": 0.0,
+"watch_ha": 60.0,
+"known_ha": 60.0,
+"backed_ha": 23.2
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 9.3,
+"known_ha": 9.3,
+"backed_ha": 4.8
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.044,
+"confirmed_ha": 0.0,
+"watch_ha": 49.1,
+"known_ha": 49.1,
+"backed_ha": 12.0
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.035,
+"confirmed_ha": 0.0,
+"watch_ha": 21.2,
+"known_ha": 21.2,
+"backed_ha": 10.3
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.07,
+"confirmed_ha": 0.0,
+"watch_ha": 103.4,
+"known_ha": 103.4,
+"backed_ha": 50.4
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.056,
+"confirmed_ha": 0.0,
+"watch_ha": 67.3,
+"known_ha": 67.3,
+"backed_ha": 23.2
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.007,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.106,
+"confirmed_ha": 0.0,
+"watch_ha": 110.3,
+"known_ha": 110.3,
+"backed_ha": 41.5
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.039,
+"confirmed_ha": 0.0,
+"watch_ha": 32.5,
+"known_ha": 32.5,
+"backed_ha": 14.5
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 0.7,
+"known_ha": 0.7,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.031,
+"confirmed_ha": 0.0,
+"watch_ha": 11.3,
+"known_ha": 11.3,
+"backed_ha": 0.9
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 73.7,
+"known_ha": 73.7,
+"backed_ha": 30.4
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.149,
+"confirmed_ha": 0.0,
+"watch_ha": 23.3,
+"known_ha": 23.3,
+"backed_ha": 14.6
+},
+"sundarganj-tarapur": {
+"state": "watch",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 1.1,
+"known_ha": 1.1,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.041,
+"confirmed_ha": 0.0,
+"watch_ha": 57.9,
+"known_ha": 57.9,
+"backed_ha": 29.0
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.074,
+"confirmed_ha": 0.0,
+"watch_ha": 43.6,
+"known_ha": 43.6,
+"backed_ha": 18.9
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 4.6,
+"known_ha": 4.6,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.081,
+"confirmed_ha": 0.0,
+"watch_ha": 126.2,
+"known_ha": 126.2,
+"backed_ha": 52.1
+}
+}
+},
+{
+"date": "2026-11-10",
+"satellite": "S1D",
+"river_against_dry": 1.39,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 52.2,
+"known_ha": 52.2,
+"backed_ha": 32.2
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "watch",
+"flooded": 0.085,
+"confirmed_ha": 0.0,
+"watch_ha": 1.2,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "watch",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 14.1,
+"known_ha": 14.1,
+"backed_ha": 10.8
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "watch",
+"flooded": 0.071,
+"confirmed_ha": 0.0,
+"watch_ha": 98.7,
+"known_ha": 98.7,
+"backed_ha": 52.4
+},
+"dimla-khalisa-chapani": {
+"state": "watch",
+"flooded": 0.051,
+"confirmed_ha": 0.0,
+"watch_ha": 46.8,
+"known_ha": 46.8,
+"backed_ha": 22.0
+},
+"dimla-khoga-kharibari": {
+"state": "watch",
+"flooded": 0.051,
+"confirmed_ha": 0.0,
+"watch_ha": 6.6,
+"known_ha": 6.6,
+"backed_ha": 2.0
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "watch",
+"flooded": 0.059,
+"confirmed_ha": 0.0,
+"watch_ha": 69.2,
+"known_ha": 69.2,
+"backed_ha": 45.8
+},
+"gangachara-alam-biditar": {
+"state": "watch",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 7.0,
+"known_ha": 7.0,
+"backed_ha": 4.7
+},
+"gangachara-gajaghanta": {
+"state": "watch",
+"flooded": 0.063,
+"confirmed_ha": 0.0,
+"watch_ha": 32.9,
+"known_ha": 32.9,
+"backed_ha": 17.9
+},
+"gangachara-gangachara": {
+"state": "watch",
+"flooded": 0.01,
+"confirmed_ha": 0.0,
+"watch_ha": 5.7,
+"known_ha": 5.7,
+"backed_ha": 4.3
+},
+"gangachara-kolkanda": {
+"state": "watch",
+"flooded": 0.043,
+"confirmed_ha": 0.0,
+"watch_ha": 48.0,
+"known_ha": 48.0,
+"backed_ha": 34.3
+},
+"gangachara-lakshmitari": {
+"state": "watch",
+"flooded": 0.05,
+"confirmed_ha": 0.0,
+"watch_ha": 80.2,
+"known_ha": 80.2,
+"backed_ha": 37.5
+},
+"gangachara-marania": {
+"state": "watch",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.6,
+"known_ha": 0.6,
+"backed_ha": 0.6
+},
+"gangachara-nohali": {
+"state": "watch",
+"flooded": 0.062,
+"confirmed_ha": 0.0,
+"watch_ha": 102.2,
+"known_ha": 102.2,
+"backed_ha": 53.9
+},
+"hatibandha-daoabari": {
+"state": "watch",
+"flooded": 0.071,
+"confirmed_ha": 0.0,
+"watch_ha": 90.0,
+"known_ha": 90.0,
+"backed_ha": 57.2
+},
+"hatibandha-goddimari": {
+"state": "watch",
+"flooded": 0.041,
+"confirmed_ha": 0.0,
+"watch_ha": 32.4,
+"known_ha": 32.4,
+"backed_ha": 22.0
+},
+"hatibandha-patika-para": {
+"state": "watch",
+"flooded": 0.054,
+"confirmed_ha": 0.0,
+"watch_ha": 49.3,
+"known_ha": 49.3,
+"backed_ha": 27.6
+},
+"hatibandha-saniajan": {
+"state": "no_change_seen",
+"flooded": 0.027,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "watch",
+"flooded": 0.076,
+"confirmed_ha": 0.0,
+"watch_ha": 59.4,
+"known_ha": 59.4,
+"backed_ha": 42.1
+},
+"jaldhaka-daoabari": {
+"state": "watch",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 8.9,
+"known_ha": 8.9,
+"backed_ha": 5.1
+},
+"jaldhaka-kaimari": {
+"state": "watch",
+"flooded": 0.081,
+"confirmed_ha": 0.0,
+"watch_ha": 39.7,
+"known_ha": 39.7,
+"backed_ha": 24.4
+},
+"jaldhaka-saulmari": {
+"state": "watch",
+"flooded": 0.017,
+"confirmed_ha": 0.0,
+"watch_ha": 3.7,
+"known_ha": 3.7,
+"backed_ha": 1.8
+},
+"kaliganj-bhotemari": {
+"state": "watch",
+"flooded": 0.057,
+"confirmed_ha": 0.0,
+"watch_ha": 42.5,
+"known_ha": 42.5,
+"backed_ha": 22.4
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "watch",
+"flooded": 0.021,
+"confirmed_ha": 0.0,
+"watch_ha": 37.4,
+"known_ha": 37.4,
+"backed_ha": 24.9
+},
+"kaunia-tepa-madhupur": {
+"state": "watch",
+"flooded": 0.024,
+"confirmed_ha": 0.0,
+"watch_ha": 32.1,
+"known_ha": 32.1,
+"backed_ha": 16.4
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "watch",
+"flooded": 0.026,
+"confirmed_ha": 0.0,
+"watch_ha": 19.2,
+"known_ha": 19.2,
+"backed_ha": 10.2
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "watch",
+"flooded": 0.052,
+"confirmed_ha": 0.0,
+"watch_ha": 80.9,
+"known_ha": 80.9,
+"backed_ha": 47.8
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "watch",
+"flooded": 0.045,
+"confirmed_ha": 0.0,
+"watch_ha": 58.8,
+"known_ha": 58.8,
+"backed_ha": 30.2
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "watch",
+"flooded": 0.071,
+"confirmed_ha": 0.0,
+"watch_ha": 76.0,
+"known_ha": 76.0,
+"backed_ha": 41.7
+},
+"rajarhat-gharialdanga": {
+"state": "watch",
+"flooded": 0.033,
+"confirmed_ha": 0.0,
+"watch_ha": 8.0,
+"known_ha": 8.0,
+"backed_ha": 3.4
+},
+"rajarhat-nazimkhan": {
+"state": "watch",
+"flooded": 0.008,
+"confirmed_ha": 0.0,
+"watch_ha": 0.8,
+"known_ha": 0.8,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "watch",
+"flooded": 0.012,
+"confirmed_ha": 0.0,
+"watch_ha": 1.8,
+"known_ha": 1.8,
+"backed_ha": 0.5
+},
+"sundarganj-haripur": {
+"state": "watch",
+"flooded": 0.039,
+"confirmed_ha": 0.0,
+"watch_ha": 41.6,
+"known_ha": 41.6,
+"backed_ha": 26.1
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "watch",
+"flooded": 0.103,
+"confirmed_ha": 0.0,
+"watch_ha": 22.0,
+"known_ha": 22.0,
+"backed_ha": 12.6
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "watch",
+"flooded": 0.032,
+"confirmed_ha": 0.0,
+"watch_ha": 42.8,
+"known_ha": 42.8,
+"backed_ha": 28.0
+},
+"ulipur-daldalia": {
+"state": "watch",
+"flooded": 0.053,
+"confirmed_ha": 0.0,
+"watch_ha": 26.3,
+"known_ha": 26.3,
+"backed_ha": 17.9
+},
+"ulipur-gunaigachh": {
+"state": "watch",
+"flooded": 0.009,
+"confirmed_ha": 0.0,
+"watch_ha": 3.3,
+"known_ha": 3.3,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "watch",
+"flooded": 0.058,
+"confirmed_ha": 0.0,
+"watch_ha": 86.1,
+"known_ha": 86.1,
+"backed_ha": 49.5
+}
+}
+},
+{
+"date": "2026-11-22",
+"satellite": "S1D",
+"river_against_dry": 1.35,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "confirmed",
+"flooded": 0.058,
+"confirmed_ha": 75.6,
+"watch_ha": 0.0,
+"known_ha": 75.6,
+"backed_ha": 48.8
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "confirmed",
+"flooded": 0.062,
+"confirmed_ha": 1.2,
+"watch_ha": 0.0,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "confirmed",
+"flooded": 0.024,
+"confirmed_ha": 14.4,
+"watch_ha": 0.0,
+"known_ha": 14.4,
+"backed_ha": 11.7
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "confirmed",
+"flooded": 0.069,
+"confirmed_ha": 117.5,
+"watch_ha": 0.0,
+"known_ha": 117.5,
+"backed_ha": 65.4
+},
+"dimla-khalisa-chapani": {
+"state": "confirmed",
+"flooded": 0.058,
+"confirmed_ha": 79.6,
+"watch_ha": 0.0,
+"known_ha": 79.6,
+"backed_ha": 42.4
+},
+"dimla-khoga-kharibari": {
+"state": "confirmed",
+"flooded": 0.076,
+"confirmed_ha": 37.3,
+"watch_ha": 0.0,
+"known_ha": 37.3,
+"backed_ha": 23.1
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.015,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "confirmed",
+"flooded": 0.082,
+"confirmed_ha": 148.8,
+"watch_ha": 0.0,
+"known_ha": 148.8,
+"backed_ha": 87.6
+},
+"gangachara-alam-biditar": {
+"state": "confirmed",
+"flooded": 0.009,
+"confirmed_ha": 7.4,
+"watch_ha": 0.0,
+"known_ha": 7.4,
+"backed_ha": 5.2
+},
+"gangachara-gajaghanta": {
+"state": "confirmed",
+"flooded": 0.055,
+"confirmed_ha": 47.0,
+"watch_ha": 0.0,
+"known_ha": 47.0,
+"backed_ha": 26.9
+},
+"gangachara-gangachara": {
+"state": "confirmed",
+"flooded": 0.006,
+"confirmed_ha": 3.2,
+"watch_ha": 0.0,
+"known_ha": 3.2,
+"backed_ha": 1.9
+},
+"gangachara-kolkanda": {
+"state": "confirmed",
+"flooded": 0.034,
+"confirmed_ha": 50.6,
+"watch_ha": 0.0,
+"known_ha": 50.6,
+"backed_ha": 37.6
+},
+"gangachara-lakshmitari": {
+"state": "confirmed",
+"flooded": 0.041,
+"confirmed_ha": 84.6,
+"watch_ha": 0.0,
+"known_ha": 84.6,
+"backed_ha": 40.7
+},
+"gangachara-marania": {
+"state": "confirmed",
+"flooded": 0.005,
+"confirmed_ha": 0.6,
+"watch_ha": 0.0,
+"known_ha": 0.6,
+"backed_ha": 0.6
+},
+"gangachara-nohali": {
+"state": "confirmed",
+"flooded": 0.053,
+"confirmed_ha": 119.2,
+"watch_ha": 0.0,
+"known_ha": 119.2,
+"backed_ha": 66.4
+},
+"hatibandha-daoabari": {
+"state": "confirmed",
+"flooded": 0.063,
+"confirmed_ha": 98.4,
+"watch_ha": 0.0,
+"known_ha": 98.4,
+"backed_ha": 68.5
+},
+"hatibandha-goddimari": {
+"state": "confirmed",
+"flooded": 0.048,
+"confirmed_ha": 48.9,
+"watch_ha": 0.0,
+"known_ha": 48.9,
+"backed_ha": 28.8
+},
+"hatibandha-patika-para": {
+"state": "confirmed",
+"flooded": 0.052,
+"confirmed_ha": 68.5,
+"watch_ha": 0.0,
+"known_ha": 68.5,
+"backed_ha": 44.2
+},
+"hatibandha-saniajan": {
+"state": "confirmed",
+"flooded": 0.045,
+"confirmed_ha": 7.4,
+"watch_ha": 0.0,
+"known_ha": 7.4,
+"backed_ha": 3.6
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "confirmed",
+"flooded": 0.077,
+"confirmed_ha": 83.7,
+"watch_ha": 0.0,
+"known_ha": 83.7,
+"backed_ha": 57.4
+},
+"jaldhaka-daoabari": {
+"state": "confirmed",
+"flooded": 0.017,
+"confirmed_ha": 12.0,
+"watch_ha": 0.0,
+"known_ha": 12.0,
+"backed_ha": 7.6
+},
+"jaldhaka-kaimari": {
+"state": "confirmed",
+"flooded": 0.074,
+"confirmed_ha": 43.4,
+"watch_ha": 0.0,
+"known_ha": 43.4,
+"backed_ha": 27.8
+},
+"jaldhaka-saulmari": {
+"state": "confirmed",
+"flooded": 0.015,
+"confirmed_ha": 2.6,
+"watch_ha": 0.0,
+"known_ha": 2.6,
+"backed_ha": 1.6
+},
+"kaliganj-bhotemari": {
+"state": "confirmed",
+"flooded": 0.046,
+"confirmed_ha": 41.9,
+"watch_ha": 0.0,
+"known_ha": 41.9,
+"backed_ha": 23.7
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "confirmed",
+"flooded": 0.016,
+"confirmed_ha": 41.2,
+"watch_ha": 0.0,
+"known_ha": 41.2,
+"backed_ha": 28.7
+},
+"kaunia-tepa-madhupur": {
+"state": "confirmed",
+"flooded": 0.024,
+"confirmed_ha": 36.1,
+"watch_ha": 0.0,
+"known_ha": 36.1,
+"backed_ha": 19.5
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "confirmed",
+"flooded": 0.027,
+"confirmed_ha": 23.3,
+"watch_ha": 0.0,
+"known_ha": 23.3,
+"backed_ha": 11.6
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "confirmed",
+"flooded": 0.049,
+"confirmed_ha": 84.8,
+"watch_ha": 0.0,
+"known_ha": 84.8,
+"backed_ha": 49.7
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "confirmed",
+"flooded": 0.038,
+"confirmed_ha": 65.2,
+"watch_ha": 0.0,
+"known_ha": 65.2,
+"backed_ha": 38.5
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.005,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "confirmed",
+"flooded": 0.08,
+"confirmed_ha": 90.5,
+"watch_ha": 0.0,
+"known_ha": 90.5,
+"backed_ha": 50.8
+},
+"rajarhat-gharialdanga": {
+"state": "confirmed",
+"flooded": 0.028,
+"confirmed_ha": 12.6,
+"watch_ha": 0.0,
+"known_ha": 12.6,
+"backed_ha": 5.9
+},
+"rajarhat-nazimkhan": {
+"state": "confirmed",
+"flooded": 0.012,
+"confirmed_ha": 2.5,
+"watch_ha": 0.0,
+"known_ha": 2.5,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "confirmed",
+"flooded": 0.017,
+"confirmed_ha": 3.1,
+"watch_ha": 0.0,
+"known_ha": 3.1,
+"backed_ha": 1.0
+},
+"sundarganj-haripur": {
+"state": "confirmed",
+"flooded": 0.038,
+"confirmed_ha": 74.3,
+"watch_ha": 0.0,
+"known_ha": 74.3,
+"backed_ha": 45.3
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "confirmed",
+"flooded": 0.115,
+"confirmed_ha": 28.7,
+"watch_ha": 0.0,
+"known_ha": 28.7,
+"backed_ha": 17.4
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "confirmed",
+"flooded": 0.033,
+"confirmed_ha": 61.4,
+"watch_ha": 0.0,
+"known_ha": 61.4,
+"backed_ha": 41.1
+},
+"ulipur-daldalia": {
+"state": "confirmed",
+"flooded": 0.055,
+"confirmed_ha": 27.8,
+"watch_ha": 0.0,
+"known_ha": 27.8,
+"backed_ha": 17.0
+},
+"ulipur-gunaigachh": {
+"state": "confirmed",
+"flooded": 0.01,
+"confirmed_ha": 4.0,
+"watch_ha": 0.0,
+"known_ha": 4.0,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "confirmed",
+"flooded": 0.062,
+"confirmed_ha": 110.7,
+"watch_ha": 0.0,
+"known_ha": 110.7,
+"backed_ha": 65.9
+}
+}
+},
+{
+"date": "2026-12-04",
+"satellite": "S1D",
+"river_against_dry": 1.11,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "confirmed",
+"flooded": 0.051,
+"confirmed_ha": 88.9,
+"watch_ha": 0.0,
+"known_ha": 88.9,
+"backed_ha": 64.4
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "confirmed",
+"flooded": 0.068,
+"confirmed_ha": 1.1,
+"watch_ha": 0.0,
+"known_ha": 1.1,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "confirmed",
+"flooded": 0.021,
+"confirmed_ha": 14.3,
+"watch_ha": 0.0,
+"known_ha": 14.3,
+"backed_ha": 11.6
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "confirmed",
+"flooded": 0.05,
+"confirmed_ha": 101.8,
+"watch_ha": 0.0,
+"known_ha": 101.8,
+"backed_ha": 66.0
+},
+"dimla-khalisa-chapani": {
+"state": "confirmed",
+"flooded": 0.039,
+"confirmed_ha": 67.6,
+"watch_ha": 0.0,
+"known_ha": 67.6,
+"backed_ha": 38.1
+},
+"dimla-khoga-kharibari": {
+"state": "confirmed",
+"flooded": 0.05,
+"confirmed_ha": 27.9,
+"watch_ha": 0.6,
+"known_ha": 27.9,
+"backed_ha": 16.0
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "confirmed",
+"flooded": 0.05,
+"confirmed_ha": 130.4,
+"watch_ha": 0.0,
+"known_ha": 130.4,
+"backed_ha": 81.6
+},
+"gangachara-alam-biditar": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 7.1,
+"watch_ha": 0.0,
+"known_ha": 7.1,
+"backed_ha": 5.1
+},
+"gangachara-gajaghanta": {
+"state": "confirmed",
+"flooded": 0.053,
+"confirmed_ha": 20.8,
+"watch_ha": 0.0,
+"known_ha": 20.8,
+"backed_ha": 7.8
+},
+"gangachara-gangachara": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 3.1,
+"watch_ha": 0.0,
+"known_ha": 3.1,
+"backed_ha": 1.9
+},
+"gangachara-kolkanda": {
+"state": "confirmed",
+"flooded": 0.031,
+"confirmed_ha": 47.7,
+"watch_ha": 0.0,
+"known_ha": 47.7,
+"backed_ha": 37.8
+},
+"gangachara-lakshmitari": {
+"state": "confirmed",
+"flooded": 0.041,
+"confirmed_ha": 75.6,
+"watch_ha": 0.0,
+"known_ha": 75.6,
+"backed_ha": 38.3
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "confirmed",
+"flooded": 0.045,
+"confirmed_ha": 99.3,
+"watch_ha": 0.0,
+"known_ha": 99.3,
+"backed_ha": 57.9
+},
+"hatibandha-daoabari": {
+"state": "confirmed",
+"flooded": 0.039,
+"confirmed_ha": 85.3,
+"watch_ha": 0.0,
+"known_ha": 85.3,
+"backed_ha": 64.4
+},
+"hatibandha-goddimari": {
+"state": "confirmed",
+"flooded": 0.038,
+"confirmed_ha": 46.6,
+"watch_ha": 0.0,
+"known_ha": 46.6,
+"backed_ha": 28.0
+},
+"hatibandha-patika-para": {
+"state": "confirmed",
+"flooded": 0.033,
+"confirmed_ha": 66.0,
+"watch_ha": 0.0,
+"known_ha": 66.0,
+"backed_ha": 41.7
+},
+"hatibandha-saniajan": {
+"state": "confirmed",
+"flooded": 0.028,
+"confirmed_ha": 10.0,
+"watch_ha": 0.0,
+"known_ha": 10.0,
+"backed_ha": 6.0
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "confirmed",
+"flooded": 0.049,
+"confirmed_ha": 57.6,
+"watch_ha": 0.0,
+"known_ha": 57.6,
+"backed_ha": 39.7
+},
+"jaldhaka-daoabari": {
+"state": "confirmed",
+"flooded": 0.012,
+"confirmed_ha": 11.0,
+"watch_ha": 0.0,
+"known_ha": 11.0,
+"backed_ha": 7.4
+},
+"jaldhaka-kaimari": {
+"state": "confirmed",
+"flooded": 0.069,
+"confirmed_ha": 40.6,
+"watch_ha": 0.0,
+"known_ha": 40.6,
+"backed_ha": 27.0
+},
+"jaldhaka-saulmari": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 1.7,
+"watch_ha": 0.0,
+"known_ha": 1.7,
+"backed_ha": 0.9
+},
+"kaliganj-bhotemari": {
+"state": "confirmed",
+"flooded": 0.038,
+"confirmed_ha": 34.3,
+"watch_ha": 0.0,
+"known_ha": 34.3,
+"backed_ha": 20.2
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "confirmed",
+"flooded": 0.018,
+"confirmed_ha": 40.1,
+"watch_ha": 0.0,
+"known_ha": 40.1,
+"backed_ha": 29.5
+},
+"kaunia-tepa-madhupur": {
+"state": "confirmed",
+"flooded": 0.015,
+"confirmed_ha": 33.3,
+"watch_ha": 0.0,
+"known_ha": 33.3,
+"backed_ha": 19.4
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "confirmed",
+"flooded": 0.022,
+"confirmed_ha": 22.6,
+"watch_ha": 0.0,
+"known_ha": 22.6,
+"backed_ha": 11.5
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "confirmed",
+"flooded": 0.04,
+"confirmed_ha": 77.1,
+"watch_ha": 0.0,
+"known_ha": 77.1,
+"backed_ha": 48.5
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "confirmed",
+"flooded": 0.033,
+"confirmed_ha": 57.1,
+"watch_ha": 0.0,
+"known_ha": 57.1,
+"backed_ha": 37.0
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.002,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "confirmed",
+"flooded": 0.052,
+"confirmed_ha": 75.1,
+"watch_ha": 0.0,
+"known_ha": 75.1,
+"backed_ha": 48.2
+},
+"rajarhat-gharialdanga": {
+"state": "confirmed",
+"flooded": 0.026,
+"confirmed_ha": 9.0,
+"watch_ha": 0.0,
+"known_ha": 9.0,
+"backed_ha": 4.4
+},
+"rajarhat-nazimkhan": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 2.3,
+"watch_ha": 0.0,
+"known_ha": 2.3,
+"backed_ha": 0.2
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "confirmed",
+"flooded": 0.012,
+"confirmed_ha": 1.4,
+"watch_ha": 0.0,
+"known_ha": 1.4,
+"backed_ha": 0.3
+},
+"sundarganj-haripur": {
+"state": "confirmed",
+"flooded": 0.03,
+"confirmed_ha": 62.5,
+"watch_ha": 1.8,
+"known_ha": 62.5,
+"backed_ha": 42.5
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "confirmed",
+"flooded": 0.097,
+"confirmed_ha": 24.2,
+"watch_ha": 0.0,
+"known_ha": 24.2,
+"backed_ha": 15.2
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "confirmed",
+"flooded": 0.027,
+"confirmed_ha": 52.6,
+"watch_ha": 0.0,
+"known_ha": 52.6,
+"backed_ha": 36.5
+},
+"ulipur-daldalia": {
+"state": "confirmed",
+"flooded": 0.043,
+"confirmed_ha": 27.3,
+"watch_ha": 0.0,
+"known_ha": 27.3,
+"backed_ha": 17.8
+},
+"ulipur-gunaigachh": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 3.4,
+"watch_ha": 0.0,
+"known_ha": 3.4,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "confirmed",
+"flooded": 0.042,
+"confirmed_ha": 98.2,
+"watch_ha": 0.0,
+"known_ha": 98.2,
+"backed_ha": 63.8
+}
+}
+},
+{
+"date": "2026-12-16",
+"satellite": "S1D",
+"river_against_dry": 1.04,
+"unions": {
+"aditmari-bhadai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"aditmari-mahishkhocha": {
+"state": "confirmed",
+"flooded": 0.046,
+"confirmed_ha": 60.9,
+"watch_ha": 0.0,
+"known_ha": 60.9,
+"backed_ha": 41.2
+},
+"aditmari-palashi": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"chilmari-chilmari": {
+"state": "confirmed",
+"flooded": 0.068,
+"confirmed_ha": 1.2,
+"watch_ha": 0.0,
+"known_ha": 1.2,
+"backed_ha": 0.0
+},
+"chilmari-ramna": {
+"state": "confirmed",
+"flooded": 0.024,
+"confirmed_ha": 13.9,
+"watch_ha": 0.0,
+"known_ha": 13.9,
+"backed_ha": 11.2
+},
+"dimla-gayabari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-jhunagachh-chapani": {
+"state": "confirmed",
+"flooded": 0.048,
+"confirmed_ha": 83.3,
+"watch_ha": 0.0,
+"known_ha": 83.3,
+"backed_ha": 52.2
+},
+"dimla-khalisa-chapani": {
+"state": "confirmed",
+"flooded": 0.04,
+"confirmed_ha": 57.8,
+"watch_ha": 0.0,
+"known_ha": 57.8,
+"backed_ha": 34.0
+},
+"dimla-khoga-kharibari": {
+"state": "confirmed",
+"flooded": 0.055,
+"confirmed_ha": 28.9,
+"watch_ha": 0.0,
+"known_ha": 28.9,
+"backed_ha": 15.4
+},
+"dimla-paschim-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-purba-chhatnai": {
+"state": "no_change_seen",
+"flooded": 0.006,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"dimla-tepa-kharibari": {
+"state": "confirmed",
+"flooded": 0.053,
+"confirmed_ha": 99.5,
+"watch_ha": 0.0,
+"known_ha": 99.5,
+"backed_ha": 68.6
+},
+"gangachara-alam-biditar": {
+"state": "confirmed",
+"flooded": 0.008,
+"confirmed_ha": 7.0,
+"watch_ha": 0.0,
+"known_ha": 7.0,
+"backed_ha": 5.0
+},
+"gangachara-gajaghanta": {
+"state": "confirmed",
+"flooded": 0.047,
+"confirmed_ha": 38.5,
+"watch_ha": 0.0,
+"known_ha": 38.5,
+"backed_ha": 24.9
+},
+"gangachara-gangachara": {
+"state": "confirmed",
+"flooded": 0.008,
+"confirmed_ha": 3.2,
+"watch_ha": 0.0,
+"known_ha": 3.2,
+"backed_ha": 1.9
+},
+"gangachara-kolkanda": {
+"state": "confirmed",
+"flooded": 0.029,
+"confirmed_ha": 46.7,
+"watch_ha": 0.0,
+"known_ha": 46.7,
+"backed_ha": 37.0
+},
+"gangachara-lakshmitari": {
+"state": "confirmed",
+"flooded": 0.037,
+"confirmed_ha": 69.0,
+"watch_ha": 0.0,
+"known_ha": 69.0,
+"backed_ha": 36.8
+},
+"gangachara-marania": {
+"state": "no_change_seen",
+"flooded": 0.003,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"gangachara-nohali": {
+"state": "confirmed",
+"flooded": 0.045,
+"confirmed_ha": 87.6,
+"watch_ha": 0.0,
+"known_ha": 87.6,
+"backed_ha": 52.2
+},
+"hatibandha-daoabari": {
+"state": "confirmed",
+"flooded": 0.037,
+"confirmed_ha": 74.0,
+"watch_ha": 0.0,
+"known_ha": 74.0,
+"backed_ha": 58.0
+},
+"hatibandha-goddimari": {
+"state": "confirmed",
+"flooded": 0.039,
+"confirmed_ha": 46.0,
+"watch_ha": 0.0,
+"known_ha": 46.0,
+"backed_ha": 27.3
+},
+"hatibandha-patika-para": {
+"state": "confirmed",
+"flooded": 0.031,
+"confirmed_ha": 52.4,
+"watch_ha": 0.0,
+"known_ha": 52.4,
+"backed_ha": 35.7
+},
+"hatibandha-saniajan": {
+"state": "confirmed",
+"flooded": 0.028,
+"confirmed_ha": 8.2,
+"watch_ha": 0.0,
+"known_ha": 8.2,
+"backed_ha": 5.4
+},
+"hatibandha-shingimari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"hatibandha-sindurna": {
+"state": "confirmed",
+"flooded": 0.049,
+"confirmed_ha": 60.5,
+"watch_ha": 0.0,
+"known_ha": 60.5,
+"backed_ha": 46.2
+},
+"jaldhaka-daoabari": {
+"state": "confirmed",
+"flooded": 0.013,
+"confirmed_ha": 9.3,
+"watch_ha": 0.0,
+"known_ha": 9.3,
+"backed_ha": 6.7
+},
+"jaldhaka-kaimari": {
+"state": "confirmed",
+"flooded": 0.068,
+"confirmed_ha": 39.2,
+"watch_ha": 0.0,
+"known_ha": 39.2,
+"backed_ha": 26.8
+},
+"jaldhaka-saulmari": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 1.0,
+"watch_ha": 0.0,
+"known_ha": 1.0,
+"backed_ha": 0.5
+},
+"kaliganj-bhotemari": {
+"state": "confirmed",
+"flooded": 0.042,
+"confirmed_ha": 39.3,
+"watch_ha": 0.0,
+"known_ha": 39.3,
+"backed_ha": 22.4
+},
+"kaliganj-kakina": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaliganj-tushbhandar": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"kaunia-kaunia-bala-para": {
+"state": "confirmed",
+"flooded": 0.017,
+"confirmed_ha": 38.8,
+"watch_ha": 0.0,
+"known_ha": 38.8,
+"backed_ha": 29.2
+},
+"kaunia-tepa-madhupur": {
+"state": "confirmed",
+"flooded": 0.013,
+"confirmed_ha": 26.6,
+"watch_ha": 0.0,
+"known_ha": 26.6,
+"backed_ha": 18.6
+},
+"lalmonirhat-sadar-gokunda": {
+"state": "confirmed",
+"flooded": 0.019,
+"confirmed_ha": 18.9,
+"watch_ha": 0.0,
+"known_ha": 18.9,
+"backed_ha": 11.0
+},
+"lalmonirhat-sadar-harati": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"lalmonirhat-sadar-khuniagachh": {
+"state": "confirmed",
+"flooded": 0.034,
+"confirmed_ha": 68.3,
+"watch_ha": 0.0,
+"known_ha": 68.3,
+"backed_ha": 46.0
+},
+"lalmonirhat-sadar-rajpur": {
+"state": "confirmed",
+"flooded": 0.028,
+"confirmed_ha": 52.6,
+"watch_ha": 0.0,
+"known_ha": 52.6,
+"backed_ha": 35.6
+},
+"pirgachha-chhaola": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"pirgachha-tambulpur": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"rajarhat-bidyananda": {
+"state": "confirmed",
+"flooded": 0.044,
+"confirmed_ha": 68.7,
+"watch_ha": 0.0,
+"known_ha": 68.7,
+"backed_ha": 46.4
+},
+"rajarhat-gharialdanga": {
+"state": "confirmed",
+"flooded": 0.021,
+"confirmed_ha": 7.0,
+"watch_ha": 0.0,
+"known_ha": 7.0,
+"backed_ha": 3.2
+},
+"rajarhat-nazimkhan": {
+"state": "confirmed",
+"flooded": 0.006,
+"confirmed_ha": 2.1,
+"watch_ha": 0.0,
+"known_ha": 2.1,
+"backed_ha": 0.1
+},
+"sundarganj-belka": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-chandipur": {
+"state": "confirmed",
+"flooded": 0.016,
+"confirmed_ha": 0.8,
+"watch_ha": 0.0,
+"known_ha": 0.8,
+"backed_ha": 0.0
+},
+"sundarganj-haripur": {
+"state": "confirmed",
+"flooded": 0.028,
+"confirmed_ha": 48.1,
+"watch_ha": 2.1,
+"known_ha": 48.1,
+"backed_ha": 33.2
+},
+"sundarganj-kanchibari": {
+"state": "no_change_seen",
+"flooded": 0.0,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"sundarganj-kapasia": {
+"state": "confirmed",
+"flooded": 0.1,
+"confirmed_ha": 25.7,
+"watch_ha": 0.0,
+"known_ha": 25.7,
+"backed_ha": 16.0
+},
+"sundarganj-tarapur": {
+"state": "no_change_seen",
+"flooded": 0.001,
+"confirmed_ha": 0.0,
+"watch_ha": 0.0,
+"known_ha": 0.0,
+"backed_ha": 0.0
+},
+"ulipur-bazra": {
+"state": "confirmed",
+"flooded": 0.025,
+"confirmed_ha": 53.5,
+"watch_ha": 0.0,
+"known_ha": 53.5,
+"backed_ha": 38.2
+},
+"ulipur-daldalia": {
+"state": "confirmed",
+"flooded": 0.036,
+"confirmed_ha": 24.3,
+"watch_ha": 0.0,
+"known_ha": 24.3,
+"backed_ha": 16.8
+},
+"ulipur-gunaigachh": {
+"state": "confirmed",
+"flooded": 0.007,
+"confirmed_ha": 3.1,
+"watch_ha": 0.0,
+"known_ha": 3.1,
+"backed_ha": 0.0
+},
+"ulipur-thetroy": {
+"state": "confirmed",
+"flooded": 0.038,
+"confirmed_ha": 81.1,
+"watch_ha": 0.0,
+"known_ha": 81.1,
+"backed_ha": 57.3
+}
+}
+}
+],
+"sentinel2_new_river_ha": {
+"aditmari-bhadai": 0.0,
+"aditmari-mahishkhocha": 80.6,
+"aditmari-palashi": 0.0,
+"chilmari-chilmari": 2.4,
+"chilmari-ramna": 18.6,
+"dimla-gayabari": 0.0,
+"dimla-jhunagachh-chapani": 101.9,
+"dimla-khalisa-chapani": 66.2,
+"dimla-khoga-kharibari": 49.6,
+"dimla-paschim-chhatnai": 0.0,
+"dimla-purba-chhatnai": 6.5,
+"dimla-tepa-kharibari": 138.1,
+"gangachara-alam-biditar": 3.7,
+"gangachara-gajaghanta": 27.2,
+"gangachara-gangachara": 5.6,
+"gangachara-kolkanda": 64.2,
+"gangachara-lakshmitari": 62.6,
+"gangachara-marania": 1.5,
+"gangachara-nohali": 105.5,
+"hatibandha-daoabari": 90.6,
+"hatibandha-goddimari": 54.6,
+"hatibandha-patika-para": 59.1,
+"hatibandha-saniajan": 15.0,
+"hatibandha-shingimari": 0.9,
+"hatibandha-sindurna": 86.4,
+"jaldhaka-daoabari": 13.8,
+"jaldhaka-kaimari": 34.4,
+"jaldhaka-saulmari": 13.4,
+"kaliganj-bhotemari": 36.7,
+"kaliganj-kakina": 0.0,
+"kaliganj-tushbhandar": 0.0,
+"kaunia-kaunia-bala-para": 21.7,
+"kaunia-tepa-madhupur": 17.2,
+"lalmonirhat-sadar-gokunda": 13.3,
+"lalmonirhat-sadar-harati": 0.0,
+"lalmonirhat-sadar-khuniagachh": 59.8,
+"lalmonirhat-sadar-rajpur": 62.1,
+"pirgachha-chhaola": 0.0,
+"pirgachha-tambulpur": 0.0,
+"rajarhat-bidyananda": 73.8,
+"rajarhat-gharialdanga": 25.6,
+"rajarhat-nazimkhan": 0.2,
+"sundarganj-belka": 0.0,
+"sundarganj-chandipur": 25.7,
+"sundarganj-haripur": 105.2,
+"sundarganj-kanchibari": 0.0,
+"sundarganj-kapasia": 46.9,
+"sundarganj-tarapur": 0.0,
+"ulipur-bazra": 55.3,
+"ulipur-daldalia": 48.9,
+"ulipur-gunaigachh": 1.1,
+"ulipur-thetroy": 89.5
+},
+"never_marked_ha": {
+"aditmari-bhadai": 0.0,
+"aditmari-mahishkhocha": 11.4,
+"aditmari-palashi": 0.0,
+"chilmari-chilmari": 2.4,
+"chilmari-ramna": 6.4,
+"dimla-gayabari": 0.0,
+"dimla-jhunagachh-chapani": 15.2,
+"dimla-khalisa-chapani": 14.0,
+"dimla-khoga-kharibari": 13.6,
+"dimla-paschim-chhatnai": 0.0,
+"dimla-purba-chhatnai": 1.1,
+"dimla-tepa-kharibari": 35.8,
+"gangachara-alam-biditar": 0.4,
+"gangachara-gajaghanta": 5.5,
+"gangachara-gangachara": 1.6,
+"gangachara-kolkanda": 9.8,
+"gangachara-lakshmitari": 11.9,
+"gangachara-marania": 0.9,
+"gangachara-nohali": 14.3,
+"hatibandha-daoabari": 10.9,
+"hatibandha-goddimari": 19.1,
+"hatibandha-patika-para": 10.0,
+"hatibandha-saniajan": 3.6,
+"hatibandha-shingimari": 0.3,
+"hatibandha-sindurna": 22.0,
+"jaldhaka-daoabari": 3.1,
+"jaldhaka-kaimari": 3.5,
+"jaldhaka-saulmari": 3.6,
+"kaliganj-bhotemari": 2.4,
+"kaliganj-kakina": 0.0,
+"kaliganj-tushbhandar": 0.0,
+"kaunia-kaunia-bala-para": 3.9,
+"kaunia-tepa-madhupur": 2.2,
+"lalmonirhat-sadar-gokunda": 0.9,
+"lalmonirhat-sadar-harati": 0.0,
+"lalmonirhat-sadar-khuniagachh": 4.5,
+"lalmonirhat-sadar-rajpur": 16.0,
+"pirgachha-chhaola": 0.0,
+"pirgachha-tambulpur": 0.0,
+"rajarhat-bidyananda": 21.0,
+"rajarhat-gharialdanga": 4.9,
+"rajarhat-nazimkhan": 0.0,
+"sundarganj-belka": 0.0,
+"sundarganj-chandipur": 19.2,
+"sundarganj-haripur": 43.7,
+"sundarganj-kanchibari": 0.0,
+"sundarganj-kapasia": 28.3,
+"sundarganj-tarapur": 0.0,
+"ulipur-bazra": 15.8,
+"ulipur-daldalia": 15.9,
+"ulipur-gunaigachh": 0.2,
+"ulipur-thetroy": 19.9
+}
+}

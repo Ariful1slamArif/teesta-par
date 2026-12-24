@@ -1,0 +1,397 @@
+{
+ "season": 2026,
+ "passes": 21,
+ "first_pass": "2026-04-01",
+ "last_pass": "2026-12-16",
+ "method": "river-level-vv-2",
+ "reported": [
+  {
+   "place": "Palashpur",
+   "unions": [
+    "rajarhat-nazimkhan"
+   ],
+   "lost_on": "2026-05-02",
+   "published": "2026-05-02",
+   "outlet": "Bangladesh Post / UNB",
+   "url": "https://bangladeshpost.net/posts/kurigram-residents-face-fresh-displacement-as-teesta-devours-land-169080",
+   "what": "land and homesteads, no count",
+   "found": true,
+   "already_marked": false,
+   "first_marked": "2026-05-07",
+   "days_after_loss": 5,
+   "days_after_news": 5,
+   "marked_on_news_day": false,
+   "state_on_news_day": "no_change_seen",
+   "chance": 0.48,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Ramhari",
+   "unions": [
+    "rajarhat-bidyananda"
+   ],
+   "lost_on": "2026-06-19",
+   "published": "2026-06-26",
+   "outlet": "Protifolon",
+   "url": "https://www.protifolon.com/all-bangladesh/news/118549/",
+   "what": "at least 25 homesteads in a week",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-04-25",
+   "days_after_loss": -55,
+   "days_after_news": -62,
+   "marked_on_news_day": false,
+   "state_on_news_day": "cannot_tell",
+   "chance": 0.4,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Bhorer Pakhi",
+   "unions": [
+    "sundarganj-kapasia"
+   ],
+   "lost_on": "2026-07-16",
+   "published": "2026-09-05",
+   "outlet": "Ajker Patrika",
+   "url": "https://www.ajkerpatrika.com/bangladesh/gaibandha/ajpje3pgnx1uv",
+   "what": "about 100 families, then 83 more in early September",
+   "found": true,
+   "already_marked": false,
+   "first_marked": "2026-08-30",
+   "days_after_loss": 45,
+   "days_after_news": -6,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.79,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Kacharipara",
+   "unions": [
+    "gangachara-nohali"
+   ],
+   "lost_on": "2026-07-18",
+   "published": "2026-07-21",
+   "outlet": "Amar Desh",
+   "url": "https://www.dailyamardesh.com/bangladesh/rangpur/amddj6jj984hx",
+   "what": "at least 8 homesteads in a few days",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-07-01",
+   "days_after_loss": -17,
+   "days_after_news": -20,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.63,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Hokdanga",
+   "unions": [
+    "ulipur-thetroy"
+   ],
+   "lost_on": "2026-09-02",
+   "published": "2026-09-09",
+   "outlet": "Desh Rupantor",
+   "url": "https://www.deshrupantor.com/719033/",
+   "what": "about 8 acres and part of a homestead in a week",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-08-18",
+   "days_after_loss": -15,
+   "days_after_news": -22,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.79,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Char Kharibari",
+   "unions": [
+    "dimla-tepa-kharibari"
+   ],
+   "lost_on": "2026-09-09",
+   "published": "2026-09-16",
+   "outlet": "Ittefaq / UNB",
+   "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+   "what": "families displaced, no house count",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-08-18",
+   "days_after_loss": -22,
+   "days_after_news": -29,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.77,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Khuniagachh union",
+   "unions": [
+    "lalmonirhat-sadar-khuniagachh"
+   ],
+   "lost_on": "2026-09-09",
+   "published": "2026-09-16",
+   "outlet": "Ittefaq / UNB",
+   "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+   "what": "erosion almost daily, no count",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-08-18",
+   "days_after_loss": -22,
+   "days_after_news": -29,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.77,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Joyram Ojha, Challishsal char",
+   "unions": [
+    "gangachara-lakshmitari"
+   ],
+   "lost_on": "2026-09-15",
+   "published": "2026-09-19",
+   "outlet": "Juger Alo",
+   "url": "https://djugeralo.com/tista-river/",
+   "what": "1 house, then 18 to 27 homes in a week of October",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-08-18",
+   "days_after_loss": -28,
+   "days_after_news": -32,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.77,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "South Daldalia and Hindupara",
+   "unions": [
+    "ulipur-daldalia"
+   ],
+   "lost_on": "2026-09-30",
+   "published": "2026-10-03",
+   "outlet": "Hindus News",
+   "url": "https://hindus-news.com/post/5370/",
+   "what": "at least 20 houses, 50 acres",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-08-18",
+   "days_after_loss": -43,
+   "days_after_news": -46,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.63,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Dauabari",
+   "unions": [
+    "hatibandha-daoabari"
+   ],
+   "lost_on": "2026-10-15",
+   "published": "2026-10-22",
+   "outlet": "Rupali Bangladesh",
+   "url": "https://www.rupalibangladesh.com/ajkerpatrika/news/174848",
+   "what": "homes and farmland, no separate count",
+   "found": true,
+   "already_marked": false,
+   "first_marked": "2026-10-17",
+   "days_after_loss": 2,
+   "days_after_news": -5,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.75,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Madhuram",
+   "unions": [
+    "lalmonirhat-sadar-rajpur"
+   ],
+   "lost_on": "2026-12-11",
+   "published": "2026-12-18",
+   "outlet": "Samakal",
+   "url": "https://samakal.com/whole-country/article/388933/",
+   "what": "at least 3 homes; day of loss not given, a week before publication is assumed",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-08-18",
+   "days_after_loss": -115,
+   "days_after_news": -122,
+   "marked_on_news_day": true,
+   "state_on_news_day": "confirmed",
+   "chance": 0.71,
+   "confirmed_at_end": true
+  }
+ ],
+ "reported_upazilas": [
+  {
+   "place": "Kaunia upazila",
+   "unions": [
+    "kaunia-kaunia-bala-para",
+    "kaunia-tepa-madhupur"
+   ],
+   "lost_on": "2026-09-09",
+   "published": "2026-09-16",
+   "outlet": "Ittefaq / UNB",
+   "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+   "what": "part of 53 houses in three upazilas",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-05-07",
+   "days_after_loss": -125,
+   "days_after_news": -132,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.77,
+   "confirmed_at_end": true
+  },
+  {
+   "place": "Pirgachha upazila",
+   "unions": [
+    "pirgachha-chhaola",
+    "pirgachha-tambulpur"
+   ],
+   "lost_on": "2026-09-09",
+   "published": "2026-09-16",
+   "outlet": "Ittefaq / UNB",
+   "url": "https://en.ittefaq.com.bd/18135/several-hundred-families-homeless-in-teesta",
+   "what": "part of 53 houses in three upazilas",
+   "found": true,
+   "already_marked": true,
+   "first_marked": "2026-05-07",
+   "days_after_loss": -125,
+   "days_after_news": -132,
+   "marked_on_news_day": true,
+   "state_on_news_day": "watch",
+   "chance": 0.77,
+   "confirmed_at_end": false
+  }
+ ],
+ "found": 11,
+ "of": 11,
+ "marked_on_news_day": 9,
+ "expected_by_chance": 7.5,
+ "marked_each_pass": [
+  {
+   "date": "2026-04-01",
+   "marked": 2,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-04-13",
+   "marked": 19,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-04-25",
+   "marked": 25,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-05-07",
+   "marked": 37,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-05-31",
+   "marked": 41,
+   "cannot_tell": 1
+  },
+  {
+   "date": "2026-06-12",
+   "marked": 37,
+   "cannot_tell": 5
+  },
+  {
+   "date": "2026-06-24",
+   "marked": 21,
+   "cannot_tell": 23
+  },
+  {
+   "date": "2026-07-01",
+   "marked": 29,
+   "cannot_tell": 14
+  },
+  {
+   "date": "2026-07-13",
+   "marked": 33,
+   "cannot_tell": 10
+  },
+  {
+   "date": "2026-07-25",
+   "marked": 40,
+   "cannot_tell": 4
+  },
+  {
+   "date": "2026-08-06",
+   "marked": 19,
+   "cannot_tell": 26
+  },
+  {
+   "date": "2026-08-18",
+   "marked": 36,
+   "cannot_tell": 7
+  },
+  {
+   "date": "2026-08-30",
+   "marked": 41,
+   "cannot_tell": 2
+  },
+  {
+   "date": "2026-09-11",
+   "marked": 40,
+   "cannot_tell": 3
+  },
+  {
+   "date": "2026-09-23",
+   "marked": 33,
+   "cannot_tell": 9
+  },
+  {
+   "date": "2026-10-05",
+   "marked": 37,
+   "cannot_tell": 4
+  },
+  {
+   "date": "2026-10-17",
+   "marked": 39,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-11-10",
+   "marked": 37,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-11-22",
+   "marked": 38,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-12-04",
+   "marked": 37,
+   "cannot_tell": 0
+  },
+  {
+   "date": "2026-12-16",
+   "marked": 37,
+   "cannot_tell": 0
+  }
+ ],
+ "confirmed_unions": 37,
+ "unions": 52,
+ "confirmed_without_news": 24,
+ "of_these_backed_by_sentinel2": 20,
+ "not_backed": [
+  "chilmari-chilmari",
+  "rajarhat-gharialdanga",
+  "sundarganj-chandipur",
+  "ulipur-gunaigachh"
+ ],
+ "watch_area_that_became_river": 0.179,
+ "confirmed_area_backed": 0.664,
+ "share_of_new_river_ever_marked": 0.765
+}
