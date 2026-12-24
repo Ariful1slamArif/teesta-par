@@ -11,23 +11,23 @@ const crop = { wide: { x: 3240, y: 560 }, tall: { x: 1610, y: 1100 } } as const;
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <defs>
       <pattern id="satin" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 4.500H9" stroke="#FF7A8A" stroke-width="6.2" /></pattern>
-      <mask id="sew" maskUnits="userSpaceOnUse" x="-60" y="-60" width="4120" height="2520">
-        <path class="needle" pathLength="1" d="M-60-60L700 450L1700 420L2250 950L2750 1380L3250 1600L3800 2400" />
-      </mask>
+      <path id="edge-now" class="now" d={now.d.join("")} />
       <g id="stretch">
         <g class="past">{past.map((l) => <path d={l.d.join("")} />)}</g>
         <path class="lost" d={lost} fill-rule="evenodd" />
-        <g mask="url(#sew)"><path class="now" d={now.d.join("")} /></g>
       </g>
     </defs>
   </svg>
   <div class="cloth" role="img" aria-label={h.fill(t.mapAlt, { from, to, year })}>
     {(["wide", "tall"] as const).map((v) => (
-      <svg class={v} viewBox={VIEW[v].join(" ")} aria-hidden="true" focusable="false">
+      <div class={v}>
+      <svg viewBox={VIEW[v].join(" ")} aria-hidden="true" focusable="false">
         <use href="#stretch" />
         {labels.filter((l) => v === "wide" || (l.x > VIEW.tall[0] + 150 && l.x < VIEW.tall[0] + VIEW.tall[2] - 150)).map((l) => <text class="name" x={l.x} y={l.y} text-anchor="middle">{h.name(l.u)}</text>)}
         <g class="scale" transform={`translate(${crop[v].x} ${crop[v].y})`}><path d="M0 0H500" /><text class="name" x="250" y="-22" text-anchor="middle">{t.scale}</text></g>
       </svg>
+      <svg class="fresh" viewBox={VIEW[v].join(" ")} aria-hidden="true" focusable="false"><use href="#edge-now" /></svg>
+      </div>
     ))}
   </div>
   <figcaption>

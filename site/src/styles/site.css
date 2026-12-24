@@ -37,16 +37,17 @@ main :focus-visible { outline-color: var(--deep); }
 .cloth svg { display: block; width: 100%; height: auto; }
 .cloth .wide { display: none; }
 .cloth { background: repeating-linear-gradient(90deg, var(--thread) 0 8px, transparent 8px 14px) bottom / 100% 1.5px no-repeat; }
-.past path, .now, .needle, .key path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.past path, .now, .key path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 .past path { stroke: var(--thread); stroke-width: 1.1; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; opacity: .8; }
 .now { stroke: #fff; stroke-width: 3; stroke-dasharray: 8 6.5; vector-effect: non-scaling-stroke; }
 .lost { fill: url(#satin); stroke: var(--alta); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
 .name { fill: #fff; font: 400 48px var(--text); paint-order: stroke; stroke: var(--neel); stroke-width: 14px; stroke-linejoin: round; }
 .scale path { stroke: #fff; stroke-width: 2; fill: none; vector-effect: non-scaling-stroke; }
-.needle { stroke: #fff; stroke-width: 1000; stroke-linecap: butt; stroke-dasharray: 1 1; stroke-dashoffset: 0; }
+/* This year's edge is its own layer, so the opening animation does not redraw the whole river. */
+.cloth .wide, .cloth .tall { position: relative; } .fresh { position: absolute; inset: 0; }
 @media (prefers-reduced-motion: no-preference) {
-  .needle { animation: sew 3.2s cubic-bezier(.3, .3, .5, 1) both; }
-  @keyframes sew { from { stroke-dashoffset: 1; } }
+  .fresh { animation: sew 3.2s cubic-bezier(.3, .3, .5, 1) both; }
+  @keyframes sew { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 }
 figcaption { padding: .5rem var(--edge) 0; font-size: .95rem; line-height: 1.45; }
 .key { display: flex; flex-wrap: wrap; gap: .15rem 1.6rem; }
@@ -70,6 +71,9 @@ figcaption { padding: .5rem var(--edge) 0; font-size: .95rem; line-height: 1.45;
 .found a { display: flex; flex-wrap: wrap; gap: 0 .7rem; align-items: baseline; background: var(--cotton); color: var(--ink); padding: .6rem .9rem; margin-top: 3px; text-decoration: none; min-height: 48px; }
 .found a:hover b { text-decoration: underline; text-underline-offset: .25em; }
 .small { font-size: .95rem; }
+
+/* Slow phones: lay out what is below the first screen only when it is near. */
+main > section, main > .pair, footer { content-visibility: auto; contain-intrinsic-size: auto 600px; }
 
 /* cotton pages */
 section { padding: 2.4rem var(--edge) 0; }
@@ -105,6 +109,55 @@ details .places { margin-top: 0; border-top: 0; }
 footer { padding: 1.4rem var(--edge) 2.4rem; }
 footer p { max-width: 46rem; font-size: .95rem; }
 
+/* links, buttons and pages */
+main p a, main .links a, footer a { text-underline-offset: .3em; text-decoration-thickness: 1px; display: inline-block; padding: .4rem 0; }
+.stitched { font: 700 1rem/1.3 var(--head); border: 2px dashed currentColor; padding: .8rem 1rem !important; text-decoration: none; }
+.stitched:hover { background: var(--neel); color: #fff; }
+.acts { display: flex; flex-wrap: wrap; gap: .7rem 1.2rem; align-items: center; margin-top: 1rem; }
+.read h2 { font-size: 1.3rem; margin-top: 1.8rem; }
+.links { margin: .5rem 0 1rem; }
+footer nav ul { display: flex; flex-wrap: wrap; gap: 0 1.8rem; border-top: 2px dashed var(--thread); padding: .8rem 0; }
+footer [aria-current] { text-decoration: none; }
+
+.place { padding-bottom: 2.4rem; }
+.place > section, .about { padding: 1rem var(--edge) 0; }
+.state { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; }
+.state b { font-size: 1.3rem; }
+.place .mark { margin: 0; stroke: #fff; } .place .mark.confirmed { stroke: var(--alta); } .place .mark.watch { stroke: var(--marigold); }
+.pairview { margin: 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.two svg { display: block; width: 100%; height: auto; border: 2px dashed var(--thread); }
+.two p { margin: .3rem 0 0; }
+.water { fill: var(--deep); }
+.was { fill: none; stroke: var(--thread); stroke-width: 1.1; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.was.strong { stroke-width: 2; stroke: #fff; }
+.two .now { stroke-width: 2.4; stroke-dasharray: 6 5; }
+.border { fill: none; stroke: var(--thread); stroke-width: 1.3; stroke-dasharray: .1 5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.pairview figcaption { padding: .8rem 0 0; }
+.past-years { border-collapse: collapse; }
+.past-years th, .past-years td { text-align: left; padding: .3rem 1.4rem .3rem 0; vertical-align: middle; }
+.past-years thead th { font: 400 .95rem/1.3 var(--text); }
+.past-years td { white-space: nowrap; }
+.past-years .sew { width: 100%; max-width: 22rem; padding-right: 0; } .past-years svg { display: block; width: 100%; max-width: 22rem; min-width: 5rem; }
+
+.maphead { padding: 1rem var(--edge) 0; } .maphead h1 { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.3rem); } .maphead p { margin: .3rem 0 0; }
+.mapbox { padding-bottom: 1.6rem; display: flex; flex-direction: column; } .tools { display: contents; } .mapbox .map { order: 1; } .mapbox .mapkey { order: 2; } .mapbox .mapdate { order: 3; }
+.bar { position: absolute; left: 1rem; bottom: .8rem; z-index: 2; color: #fff; border-bottom: 2px solid #fff; text-align: center; font-size: .95rem; line-height: 1.3; text-shadow: 0 0 3px #1F2F70, 0 0 3px #1F2F70; } .mapbox .key, .mapdate { padding: .7rem var(--edge) 0; max-width: none; }
+.slider { display: flex; align-items: center; gap: .7rem; padding: .7rem var(--edge); } .slider[hidden] { display: none; }
+.slider label { white-space: nowrap; } .slider output { font: 700 1.35rem/1 var(--head); }
+.slider input { flex: 1; min-width: 0; max-width: 34rem; height: 44px; accent-color: #fff; }
+.slider button { width: 44px; height: 44px; flex: none; background: none; border: 2px dashed #fff; color: #fff; padding: 0; display: grid; place-items: center; cursor: pointer; }
+.slider button path { stroke: #fff; stroke-width: 3; fill: none; stroke-linecap: round; } .slider button:disabled { opacity: .4; cursor: default; }
+.map { height: min(66vh, 44rem); background: var(--neel); border-block: 2px dashed var(--thread); position: relative; }
+#mapsay { position: absolute; inset: 1rem auto auto var(--edge); z-index: 3; background: var(--neel); padding: .3rem .6rem; }
+.map .label { font: 400 .95rem/1.2 var(--text); color: #fff; text-shadow: 0 0 3px #1F2F70, 0 0 3px #1F2F70, 0 0 3px #1F2F70, 0 0 3px #1F2F70; pointer-events: none; display: none; white-space: nowrap; } .map.named .label { display: block; }
+.k-watch { stroke: var(--marigold); stroke-width: 2.4; }
+.map .maplibregl-popup-content { color: var(--ink); background: var(--cotton); border-radius: 0; box-shadow: none; border: 2px dashed var(--neel); font: 400 1rem/1.5 var(--text); padding: .7rem 2.4rem .7rem .9rem; }
+.map .maplibregl-popup-content > div > * { display: block; } .map .maplibregl-popup-close-button { width: 40px; height: 40px; font-size: 1.4rem; }
+.map .maplibregl-ctrl-group { border-radius: 0; box-shadow: none; } .map .maplibregl-ctrl-group button { width: 44px; height: 44px; }
+.map .maplibregl-ctrl-attrib { font-family: var(--text); }
+.sums { columns: 15rem; } .sums li { break-inside: avoid; display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; max-width: 22rem; } .sums a { padding: .4rem 0; }
+
 @media (max-width: 599px) {
   .years, .years tbody { display: block; }
   .years thead, .years caption { display: block; }
@@ -134,4 +187,11 @@ footer p { max-width: 46rem; font-size: .95rem; }
   [lang="en"] .hero h1 { font-size: clamp(1.9rem, 3.4vw, 3rem); }
   .pair { display: grid; grid-template-columns: 1.1fr 1fr; }
   .pair > section + section { padding-left: 0; }
+}
+@media (min-width: 900px) {
+  .mapbox { display: grid; grid-template-columns: minmax(20rem, 1fr) minmax(0, 2fr); grid-template-rows: auto 1fr; padding-bottom: 2.4rem; }
+  .mapbox .map { grid-column: 2; grid-row: 1 / 3; height: min(82vh, 48rem); border: 2px dashed var(--thread); border-right: 0; }
+  .tools { display: block; } .mapbox .key { flex-direction: column; } .maphead, .slider, .mapbox .key, .mapdate { padding-right: 1.5rem; }
+  .place { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .place > section { padding-left: 0; }
 }

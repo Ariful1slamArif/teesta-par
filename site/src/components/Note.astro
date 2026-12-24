@@ -1,0 +1,9 @@
+---
+import Base from "../layouts/Base.astro";
+import { helpers } from "../lib/data";
+const { kind } = Astro.props as { kind: "offline" | "lost" };
+const both = (["bn", "en"] as const).map((l) => helpers(l));
+---
+<Base lang="bn" title={`${both[0].t[`${kind}Title`]}: ${both[0].t.siteName}`} description={both[0].t.description} hidden>
+  <section class="read">{both.map(({ t, link }, i) => <div lang={t.lang}>{i ? <h2>{t[`${kind}Title`]}</h2> : <h1>{t[`${kind}Title`]}</h1>}<p>{t[`${kind}Body`]}</p><p><a href={link()}>{t.home}</a></p></div>)}</section>
+</Base>

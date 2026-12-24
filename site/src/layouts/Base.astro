@@ -2,8 +2,9 @@
 import "../styles/site.css";
 import Logo from "../components/Logo.astro";
 import { helpers, latest, type Lang } from "../lib/data";
-const { lang, title, description, path = "" } = Astro.props as { lang: Lang; title: string; description: string; path?: string };
+const { lang, title, description, path = "", image = `share/${lang}/home.png`, hidden = false } = Astro.props as { lang: Lang; title: string; description: string; path?: string; image?: string; hidden?: boolean };
 const h = helpers(lang), { t } = h, other = helpers(lang === "bn" ? "en" : "bn");
+const pages = [["map/", t.navMap], ["how/", t.navHow], ["accuracy/", t.navAcc], ["help/", t.navHelp]];
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 ---
 <!doctype html>
@@ -14,8 +15,15 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#1F2F70" />
+    {hidden ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(h.link(path), Astro.site)} />}
+    <meta property="og:type" content="website" /><meta property="og:site_name" content={t.siteName} /><meta property="og:title" content={title} /><meta property="og:description" content={description} />
+    <meta property="og:url" content={new URL(h.link(path), Astro.site)} /><meta property="og:image" content={new URL(`${base}/${image}`, Astro.site)} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href={`${base}/manifest.webmanifest`} />
+    <link rel="apple-touch-icon" href={`${base}/icon-192.png`} />
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     <link rel="preload" href={`${base}/fonts/${lang === "bn" ? "anek-bn" : "anek-en"}.woff2`} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={`${base}/fonts/${lang === "bn" ? "hind-bn" : "hind-en"}.woff2`} as="font" type="font/woff2" crossorigin />
     <link rel="alternate" hreflang="bn" href={new URL(helpers("bn").link(path), Astro.site)} />
     <link rel="alternate" hreflang="en" href={new URL(helpers("en").link(path), Astro.site)} />
   </head>
@@ -30,10 +38,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     <div class="stale" id="stale" role="alert" hidden data-last={latest.latest_image} data-days={latest.stale_after_days}><p>{h.fill(t.stale, { date: h.date(latest.latest_image) })}</p></div>
     <main id="main"><slot /></main>
     <footer>
+      <nav aria-label={t.navLabel}><ul>{pages.map(([p, name]) => <li><a href={h.link(p)} aria-current={path === p ? "page" : undefined}>{name}</a></li>)}</ul></nav>
       <p>{h.fill(t.latestImage, { date: h.date(latest.latest_image) })}</p>
       <p>{t.notOfficial}</p>
       <p>{t.source}</p>
     </footer>
     <script is:inline>(function(){var s=document.getElementById("stale");if(Date.now()-Date.parse(s.dataset.last)>s.dataset.days*864e5)s.hidden=false})()</script>
+    <script is:inline define:vars={{ sw: `${base}/sw.js` }}>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register(sw)})</script>
   </body>
 </html>

@@ -13,7 +13,7 @@ const read = (f: string) => JSON.parse(fs.readFileSync(path.join(root, f), "utf8
 export interface Totals { patches: number; area_ha: number; long_standing_ha: number; sandbar_ha: number; deepest_retreat_m: number | null }
 export interface Union {
   id: string; name_en: string; name_bn: string; upazila_en: string; upazila_bn: string; district_en: string; district_bn: string;
-  center: [number, number]; state: keyof Text["states"]; confirmed: Totals; watch: Totals;
+  center: [number, number]; state: keyof Text["states"]; confirmed: Totals; watch: Totals; buildings_nearby: number | null;
 }
 interface Area { geometry: any; properties: { union: string; status: string; ground: string; area_ha: number; under_water_since: string | null } }
 
@@ -23,6 +23,33 @@ export const seasons: { season: number; river: Totals; unions: Record<string, To
 export const areas: Area[] = read("out/areas.geojson").features;
 export const edges: { properties: { year: number }; geometry: { coordinates: number[][][] } }[] = read("out/edges.geojson").features;
 export const accuracy = read("accuracy.json");
+
+/** The area we look at. Outside it we know nothing, so its border must never be drawn as a river edge. */
+export const corridor: number[][][] = JSON.parse(fs.readFileSync(path.join(root, "..", "config", "corridor.geojson"), "utf8")).features[0].geometry.coordinates;
+const M = 111000, COS = Math.cos((25.8 * Math.PI) / 180);
+const border = corridor.flatMap((r) => r.slice(1).map((b, i) => [r[i], b]));
+function onBorder([x, y]: number[]): boolean {
+  return border.some(([a, b]) => {
+    const dx = (b[0] - a[0]) * COS, dy = b[1] - a[1], px = (x - a[0]) * COS, py = y - a[1];
+    const t = Math.max(0, Math.min(1, (px * dx + py * dy) / (dx * dx + dy * dy || 1)));
+    return Math.hypot(px - t * dx, py - t * dy) * M < 70;
+  });
+}
+/** A river outline without the pieces that only follow the border of our area. */
+export function openEdge(ring: number[][]): number[][][] {
+  const at = ring.map(onBorder), out: number[][][] = []; let cur: number[][] = [ring[0]];
+  for (let i = 1; i < ring.length; i++) {
+    if (at[i] && at[i - 1]) { if (cur.length > 1) out.push(cur); cur = [ring[i]]; } else cur.push(ring[i]);
+  }
+  if (cur.length > 1) out.push(cur);
+  return out;
+}
+const within = ([x, y]: number[], r: number[][]) => r.reduce((c, a, i) => { const b = r[(i + r.length - 1) % r.length]; return (a[1] > y) !== (b[1] > y) && x < ((b[0] - a[0]) * (y - a[1])) / (b[1] - a[1]) + a[0] ? !c : c; }, false);
+/** River outlines as polygons: each outer ring with its islands. */
+export function riverPolygons(rings: number[][][]): number[][][][] {
+  const holder = rings.map((r, i) => rings.findIndex((o, j) => j !== i && within(r[0], o)));
+  return rings.flatMap((r, i) => (holder[i] < 0 ? [[r, ...rings.filter((_, j) => holder[j] === i)]] : []));
+}
 
 /** Date of the newest patch in a union. */
 export function newest(id: string): string {
@@ -47,6 +74,8 @@ export function helpers(lang: Lang) {
       const v = lang === "bn" ? ha * 7.5 : ha;
       return num(v >= 1000 ? Math.round(v / 100) * 100 : v >= 100 ? Math.round(v / 10) * 10 : v >= 20 ? Math.round(v / 5) * 5 : Math.max(1, Math.round(v)));
     },
+    /** A rough count: two figures at most, so it does not look exact. */
+    about: (n: number) => num(n >= 1000 ? Math.round(n / 100) * 100 : n >= 100 ? Math.round(n / 10) * 10 : n >= 20 ? Math.round(n / 5) * 5 : n),
     fill: (s: string, v: Record<string, string | number> = {}) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? "")),
     name: (u: Union) => u[`name_${lang}`], upazila: (u: Union) => u[`upazila_${lang}`], district: (u: Union) => u[`district_${lang}`],
     link: (p = "") => `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${lang === "en" ? "en/" : ""}${p}`,

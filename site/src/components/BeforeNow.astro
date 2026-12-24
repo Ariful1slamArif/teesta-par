@@ -1,0 +1,32 @@
+---
+import { helpers, latest, type Lang, type Union } from "../lib/data";
+import { bar, view } from "../lib/view";
+const { lang, u, lost } = Astro.props as { lang: Lang; u: Union; lost: string };
+const h = helpers(lang), { t } = h, v = view(u), [x, y, s] = v.box, [len, km] = bar(s), f = s / 170;
+const years = { before: h.year(latest.season - 1), now: h.year(latest.season) };
+---
+<figure class="pairview">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <pattern id="satin2" width={f * 5} height={f * 5} patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d={`M0 ${f * 2.5}H${f * 5}`} stroke="#FF7A8A" stroke-width={f * 3.4} /></pattern>
+  </defs></svg>
+  <div class="two" role="img" aria-label={h.fill(t.viewAlt, { name: h.name(u), ...years, lost })}>
+    {(["before", "now"] as const).map((k) => (
+      <div>
+        <svg viewBox={`${x} ${y} ${s} ${s}`} aria-hidden="true" focusable="false">
+          <path class="border" d={v.border} />
+          <path class="water" d={k === "now" ? v.nowWater : v.beforeWater} fill-rule="evenodd" />
+          {k === "now" && <path class="was" d={v.before} />}
+          {k === "now" && <path d={v.lost} fill="url(#satin2)" stroke="#FF7A8A" stroke-width="1.4" vector-effect="non-scaling-stroke" fill-rule="evenodd" />}
+          <path class={k === "now" ? "now" : "was strong"} d={v[k]} />
+          {k === "before" && <g><path d={`M${x + f * 8} ${y + s - f * 9}h${len}`} stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke" /><text class="name" x={x + f * 8} y={y + s - f * 13} style={`font-size:${f * 12}px;stroke-width:${f * 3}px`}>{h.num(km)} {t.km}</text></g>}
+        </svg>
+        <p>{h.fill(k === "now" ? t.viewNow : t.viewBefore, { year: years[k] })}</p>
+      </div>
+    ))}
+  </div>
+  <figcaption><ul class="key">
+    <li><svg width="44" height="14" aria-hidden="true"><rect x="1" y="1" width="42" height="12" fill="#33489A" /><path class="k-now" d="M3 1H42" /></svg>{t.viewRiver}</li>
+    {u.confirmed.area_ha > 0 && <li><svg width="44" height="12" aria-hidden="true"><path class="k-lost" d="M4 11l5-10M10 11l5-10M16 11l5-10M22 11l5-10M28 11l5-10M34 11l5-10" /></svg>{h.fill(t.viewLost, { year: years.now })}</li>}
+    <li><svg width="44" height="12" aria-hidden="true"><path class="border" d="M2 6H42" /></svg>{t.viewBorder}</li>
+  </ul></figcaption>
+</figure>

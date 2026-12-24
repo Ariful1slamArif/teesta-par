@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import { helpers, unions, type Lang } from "../lib/data";
+import contacts from "../../../data/contacts.json";
+const { lang } = Astro.props as { lang: Lang };
+const h = helpers(lang), { t } = h;
+const districts = [...new Map(unions.map((u) => [u.district_en, h.district(u)]))].sort();
+---
+<Base lang={lang} title={`${t.helpTitle}: ${t.siteName}`} description={t.helpIntro} path="help/">
+  <section class="read">
+    <h1>{t.helpTitle}</h1>
+    <p>{t.helpIntro}</p>
+    <h2>{t.help999}</h2><p>{t.help999b}</p><p><a class="stitched" href="tel:999">{h.fill(t.call, { n: h.year(999) })}</a></p>
+    <h2>{t.help333}</h2><p>{t.help333b}</p><p><a class="stitched" href="tel:333">{h.fill(t.call, { n: h.year(333) })}</a></p>
+    <h2>{t.helpBank}</h2><p>{t.helpBankb}</p>
+    <ul class="links">{districts.map(([en, name]) => { const c = (contacts.districts as any)[en]; return <><li><a href={c.bwdb}>{h.fill(t.helpBwdb, { district: name })}</a></li><li><a href={c.portal}>{h.fill(t.helpPortal, { district: name })}</a></li></>; })}
+      <li><a href={contacts.ffwc}>{t.helpFfwc}</a></li></ul>
+    <p class="small">{t.helpMissing} {h.fill(t.helpChecked, { date: h.date(contacts.checked) })}</p>
+  </section>
+</Base>

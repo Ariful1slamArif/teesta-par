@@ -1,5 +1,5 @@
 /** Turns the real yearly river edges into SVG path data for one stretch of the river. */
-import { areas, edges, unions } from "./data";
+import { areas, edges, openEdge, unions } from "./data";
 
 // One unit = 10 m. Origin = north-west corner of the stretch.
 const WEST = 89.165, NORTH = 25.912, KX = 11132 * Math.cos((25.83 * Math.PI) / 180), KY = 11077;
@@ -43,7 +43,7 @@ export const years = edges.map((e) => e.properties.year);
 export const thisYear = Math.max(...years);
 export const lines = edges.map((e) => {
   const now = e.properties.year === thisYear;
-  return { year: e.properties.year, now, d: e.geometry.coordinates.flatMap(runs).map((r) => path(thin(r, now ? 1.6 : 3))) };
+  return { year: e.properties.year, now, d: e.geometry.coordinates.flatMap(openEdge).flatMap(runs).map((r) => path(thin(r, now ? 1.6 : 3))) };
 });
 export const lost = areas.filter((a) => a.properties.status === "confirmed").flatMap((a) => {
   const polys: number[][][][] = a.geometry.type === "Polygon" ? [a.geometry.coordinates] : a.geometry.coordinates;

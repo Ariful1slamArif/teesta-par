@@ -47,7 +47,12 @@
     "A collapse smaller than about half a hectare does not show in the images. A place can be losing land even if it is not on the list.",
     "In September the news reported houses lost in Pirgachha. Our images did not catch that."
   ],
-  "states": { "confirmed": "Confirmed erosion", "watch": "Watch", "cannot_tell": "Cannot tell", "no_change_seen": "No change seen" },
+  "states": {
+    "confirmed": "Confirmed erosion",
+    "watch": "Watch",
+    "cannot_tell": "Cannot tell",
+    "no_change_seen": "No change seen"
+  },
   "stateLong": {
     "confirmed": "Some land here is still under the river after the monsoon water went down.",
     "watch": "Some land beside the river was under water in two images in a row. This may still be flood.",
@@ -60,5 +65,118 @@
   "placePast": "Earlier years",
   "none": "None seen",
   "bigha": "ha",
-  "source": "Images: Copernicus Sentinel-1. Boundaries: BBS, OCHA, geoBoundaries. Bangla names: Nuhil Mehdy."
+  "source": "Images: Copernicus Sentinel-1. Boundaries: BBS, OCHA, geoBoundaries. Bangla names: Nuhil Mehdy. Buildings: Overture Maps, OpenStreetMap.",
+  "navMap": "Whole river map",
+  "navHow": "How it works",
+  "navAcc": "How accurate",
+  "navHelp": "Who to contact",
+  "navLabel": "Pages",
+  "mapLink": "See it on the map",
+  "lostTotal": "About {n} {unit} went into the river in {year}.",
+  "buildings": "An estimated {n} buildings stand within 200 metres of the new erosion.",
+  "buildingsNone": "The building map shows none within 200 metres of the new erosion. Some buildings may be missing from it.",
+  "buildingsNote": "The count comes from older satellite building maps. Some of these buildings may be gone now.",
+  "viewTitle": "Before and now",
+  "viewBefore": "End of {year}",
+  "viewNow": "End of {year}",
+  "viewAlt": "Two drawings of the river at {name}. The first is from the end of {before}, the second from the end of {now}. {lost}",
+  "viewRiver": "River",
+  "viewBorder": "Union boundary, approximate",
+  "viewLost": "Land lost to the river in {year}",
+  "pastNote": "Land that went into the river in this union in earlier years.",
+  "colLost": "Land lost",
+  "unitWord": "ha",
+  "shareTitle": "Share this page",
+  "shareText": "{name}, {upazila}: {state}. Latest image {date}. A student project, not an official warning.",
+  "shareWa": "Send on WhatsApp",
+  "shareFb": "Post on Facebook",
+  "helpShort": "If the river is close to your home, do not wait for this site. Tell your union parishad or upazila office. In an emergency call 999.",
+  "nearbyTitle": "Other unions in this upazila",
+  "mapTitle": "Map of the whole Teesta",
+  "mapIntro": "Change the year to see where the river's edge was. Tap a red area to see the union.",
+  "mapYear": "Year",
+  "mapPrev": "Year before",
+  "mapNext": "Year after",
+  "mapWait": "Loading the map…",
+  "mapFail": "The map could not open. The same facts are in the list below.",
+  "mapPrevEdge": "Edge the year before",
+  "mapThisEdge": "Edge this year",
+  "mapLost": "Land lost this year",
+  "mapWatch": "Watch",
+  "mapCannot": "Cannot tell, flood water",
+  "mapListTitle": "Where land was lost in {year}",
+  "mapListNote": "About {n} {unit} along the whole river. Figures are estimates.",
+  "mapCredit": "Roads and water: OpenStreetMap",
+  "mapOpen": "Open the union page",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "helpTitle": "Who to contact",
+  "helpIntro": "This site cannot send help. These official numbers and offices can.",
+  "help999": "If life is in danger",
+  "help999b": "National emergency service: police, fire service, ambulance.",
+  "help333": "For government services and help",
+  "help333b": "National helpline for government information and services.",
+  "call": "Call {n}",
+  "helpBank": "If the bank starts to break",
+  "helpBankb": "Tell your union parishad and upazila office. The Water Development Board in your district looks after river banks.",
+  "helpBwdb": "Water Development Board, {district}",
+  "helpPortal": "{district} district government site",
+  "helpChecked": "Numbers checked on official government sites on {date}.",
+  "helpMissing": "We could not find phone numbers for the district offices on official pages, so none are given here.",
+  "helpFfwc": "Flood Forecasting and Warning Centre",
+  "howTitle": "How it works",
+  "accMore": "Read more",
+  "offlineTitle": "This page is not saved on your phone",
+  "offlineBody": "There is no internet right now. You can still open the home page and pages you opened before.",
+  "lostTitle": "Page not found",
+  "lostBody": "The address may be wrong. Try searching from the home page.",
+  "how": [
+    {
+      "h": "Radar images",
+      "p": "The Sentinel-1 satellite takes pictures of the ground with radar. It works through cloud and at night. We use images from one track, one every 12 days."
+    },
+    {
+      "h": "Finding water",
+      "p": "River water looks dark to radar. The computer picks out the river in every image."
+    },
+    {
+      "h": "Comparing with before",
+      "p": "Land that was dry in the last two dry seasons counts as land. If the river is there now, it may be erosion."
+    },
+    {
+      "h": "Flood or erosion",
+      "p": "Flood water goes down, but lost land does not come back. We say confirmed only if the river is still there in the November and December images, after the water has dropped."
+    },
+    {
+      "h": "Older land and sandbars",
+      "p": "Land that was dry in every image of the past 3 years is called older land. If it was under water at some time, we call it sandbar. Sandbars move every year."
+    },
+    {
+      "h": "Counting buildings",
+      "p": "We count buildings within 200 metres of new erosion from open building maps. Nobody has counted them on the ground."
+    }
+  ],
+  "accPage": [
+    {
+      "h": "What matched",
+      "p": "We compared {checked} erosion places from {year} with ordinary pictures from the Sentinel-2 satellite. In {ok} of them the loss was really there."
+    },
+    {
+      "h": "What we miss",
+      "p": "We catch about {share} percent of the river's new area. The rest is missed, mostly narrow strips."
+    },
+    {
+      "h": "Very small losses",
+      "p": "We do not show anything smaller than about half a hectare. One house falling into the river may not appear here."
+    },
+    {
+      "h": "A known miss",
+      "p": "In September the news reported houses lost in Pirgachha. Our images did not catch that."
+    },
+    {
+      "h": "Not checked yet",
+      "p": "Nobody has checked these results on the ground. We have also not yet compared the dates with news reports. When we do, the results will go here, misses included."
+    }
+  ],
+  "km": "km"
 }

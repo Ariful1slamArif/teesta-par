@@ -13,6 +13,7 @@ const known = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_c
       <h1>{t.h1}</h1>
       <p>{h.fill(t.summary, { year, all: h.num(unions.length), n: h.num(latest.unions.confirmed) })}</p>
       <Finder lang={lang} />
+      <p><a href={h.link("map/")}>{t.navMap}</a></p>
       <p class="latest">{h.fill(t.latestImage, { date })}</p>
       <p class="small">{t.notOfficial}</p>
     </div>
@@ -41,6 +42,7 @@ const known = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_c
   <section aria-labelledby="accuracy">
     <h2 id="accuracy">{t.accTitle}</h2>
     <ul class="truth">{t.acc.map((s) => <li>{h.fill(s, known)}</li>)}</ul>
+    <p><a href={h.link("accuracy/")}>{t.accMore}</a></p>
   </section>
   </div>
 </Base>

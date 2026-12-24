@@ -1,0 +1,12 @@
+{
+  "checked": "2026-12-24",
+  "note": "999 and 333 are on the emergency list of every page below. The district offices show no phone number there.",
+  "ffwc": "https://ffwc.gov.bd/",
+  "districts": {
+    "Gaibandha": { "bwdb": "https://bwdb.gaibandha.gov.bd/", "portal": "https://www.gaibandha.gov.bd/" },
+    "Kurigram": { "bwdb": "https://bwdb.kurigram.gov.bd/", "portal": "https://www.kurigram.gov.bd/" },
+    "Lalmonirhat": { "bwdb": "https://bwdb.lalmonirhat.gov.bd/", "portal": "https://www.lalmonirhat.gov.bd/" },
+    "Nilphamari": { "bwdb": "https://bwdb.nilphamari.gov.bd/", "portal": "https://www.nilphamari.gov.bd/" },
+    "Rangpur": { "bwdb": "https://bwdb.rangpur.gov.bd/", "portal": "https://www.rangpur.gov.bd/" }
+  }
+}

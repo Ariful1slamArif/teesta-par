@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import { accuracy, helpers, latest, type Lang } from "../lib/data";
+const { lang, kind } = Astro.props as { lang: Lang; kind: "how" | "accuracy" };
+const h = helpers(lang), { t } = h, title = kind === "how" ? t.howTitle : t.accTitle;
+const v = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed), share: h.num(Math.round(accuracy.share_of_new_river_found * 100)) };
+---
+<Base lang={lang} title={`${title}: ${t.siteName}`} description={t.description} path={`${kind}/`}>
+  <section class="read">
+    <h1>{title}</h1>
+    {(kind === "how" ? t.how : t.accPage).map((s) => <><h2>{s.h}</h2><p>{h.fill(s.p, v)}</p></>)}
+    <p><a href={h.link(kind === "how" ? "accuracy/" : "how/")}>{kind === "how" ? t.accTitle : t.howTitle}</a></p>
+  </section>
+</Base>
