@@ -1,0 +1,24 @@
+---
+import { helpers, seasons, type Lang } from "../lib/data";
+const { lang } = Astro.props as { lang: Lang };
+const h = helpers(lang), { t } = h, UNIT = 100;
+const rows = seasons.filter((s) => s.river.long_standing_ha > 0).reverse();
+const n = (ha: number) => Math.round(ha / UNIT);
+---
+<table class="years" role="table">
+  <caption>{t.yearsCaption}</caption>
+  <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">{t.colYear}</th><td role="presentation"></td><th scope="col" role="columnheader">{t.colLand}</th><th scope="col" role="columnheader">{t.colSand}</th></tr></thead>
+  <tbody role="rowgroup">
+    {rows.map(({ season, river: r }) => {
+      const a = n(r.long_standing_ha), b = n(r.sandbar_ha);
+      return <tr role="row">
+        <th scope="row" role="rowheader">{h.year(season)}</th>
+        <td class="sew" role="presentation"><svg viewBox="0 0 290 24" aria-hidden="true">
+          <path class="land" d={Array.from({ length: a }, (_, i) => `M${i * 10 + 2} 20l5-16`).join("")} />
+          {Array.from({ length: b }, (_, i) => <rect class="sand" x={(a + i) * 10 + 5} y="5" width="4.6" height="14" rx="2.3" transform={`skewX(-17) translate(6 0)`} />)}
+        </svg></td>
+        <td class="num" role="cell">{h.land(r.long_standing_ha)}</td><td class="num" role="cell">{h.land(r.sandbar_ha)}</td>
+      </tr>;
+    })}
+  </tbody>
+</table>

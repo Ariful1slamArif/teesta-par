@@ -1,0 +1,39 @@
+---
+import "../styles/site.css";
+import Logo from "../components/Logo.astro";
+import { helpers, latest, type Lang } from "../lib/data";
+const { lang, title, description, path = "" } = Astro.props as { lang: Lang; title: string; description: string; path?: string };
+const h = helpers(lang), { t } = h, other = helpers(lang === "bn" ? "en" : "bn");
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#1F2F70" />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <link rel="preload" href={`${base}/fonts/${lang === "bn" ? "anek-bn" : "anek-en"}.woff2`} as="font" type="font/woff2" crossorigin />
+    <link rel="alternate" hreflang="bn" href={new URL(helpers("bn").link(path), Astro.site)} />
+    <link rel="alternate" hreflang="en" href={new URL(helpers("en").link(path), Astro.site)} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header class="indigo-top" style="background:var(--neel);color:#fff">
+      <div class="top">
+        <a class="brand" href={h.link()}><Logo size={38} />{t.siteName}</a>
+        <a class="lang" href={other.link(path)} lang={other.t.lang} hreflang={other.t.lang}>{t.otherLang}</a>
+      </div>
+    </header>
+    <div class="stale" id="stale" role="alert" hidden data-last={latest.latest_image} data-days={latest.stale_after_days}><p>{h.fill(t.stale, { date: h.date(latest.latest_image) })}</p></div>
+    <main id="main"><slot /></main>
+    <footer>
+      <p>{h.fill(t.latestImage, { date: h.date(latest.latest_image) })}</p>
+      <p>{t.notOfficial}</p>
+      <p>{t.source}</p>
+    </footer>
+    <script is:inline>(function(){var s=document.getElementById("stale");if(Date.now()-Date.parse(s.dataset.last)>s.dataset.days*864e5)s.hidden=false})()</script>
+  </body>
+</html>

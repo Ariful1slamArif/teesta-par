@@ -1,0 +1,49 @@
+---
+import { helpers, unions, type Lang } from "../lib/data";
+const { lang } = Astro.props as { lang: Lang };
+const h = helpers(lang), { t } = h;
+const list = unions.map((u) => [u.id, h.name(u), h.upazila(u), u.state, u.center[0], u.center[1], [u.name_en, u.name_bn, u.upazila_en, u.upazila_bn].join("|")]);
+const words = { none: h.fill(t.searchNone, { all: h.num(unions.length) }), found: t.searchFound, wait: t.nearWait, near: t.nearFound, far: t.nearFar, fail: t.nearFail, states: t.states };
+---
+<form class="finder" role="search" id="finder">
+  <label for="q">{t.searchLabel}</label>
+  <div class="field">
+    <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="hint" aria-controls="found" />
+    <button type="button" id="near">{t.near}</button>
+  </div>
+  <p id="hint" class="hint">{t.searchHint}</p>
+  <p id="say" class="say" role="status"></p>
+  <ul id="found" class="found"></ul>
+</form>
+<script type="application/json" id="places" set:html={JSON.stringify({ lang, base: h.link("place/"), list, words })} />
+<script>
+  import { rank } from "../lib/search";
+  type Row = [string, string, string, string, number, number, string];
+  const D = JSON.parse(document.getElementById("places")!.textContent!) as { lang: string; base: string; list: Row[]; words: any };
+  const $ = (id: string) => document.getElementById(id)!;
+  const q = $("q") as HTMLInputElement, say = $("say"), found = $("found"), hint = $("hint");
+  const num = (n: number) => new Intl.NumberFormat(D.lang === "bn" ? "bn-BD" : "en-GB").format(n);
+  const show = (rows: Row[]) => found.replaceChildren(...rows.map((r) => {
+    const li = document.createElement("li"), a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span");
+    a.href = `${D.base}${r[0]}/`; b.textContent = r[1]; s.textContent = `${r[2]} · ${D.words.states[r[3]]}`; a.append(b, s); li.append(a); return li;
+  }));
+  const look = () => {
+    const v = q.value.trim(); hint.hidden = !!v;
+    if (!v) { show([]); say.textContent = ""; return; }
+    const hits = rank(v, D.list, (r) => r[6].split("|"));
+    show(hits.slice(0, 6)); say.textContent = hits.length ? D.words.found.replace("{n}", num(hits.length)) : D.words.none;
+  };
+  q.addEventListener("input", look);
+  $("finder").addEventListener("submit", (e) => { e.preventDefault(); look(); (found.querySelector("a") as HTMLElement | null)?.focus(); });
+  $("near").addEventListener("click", () => {
+    q.value = ""; hint.hidden = true; show([]); say.textContent = D.words.wait;
+    const fail = () => { say.textContent = D.words.fail; };
+    if (!navigator.geolocation) return fail();
+    navigator.geolocation.getCurrentPosition(({ coords: c }) => {
+      const km = (r: Row) => Math.hypot((r[4] - c.longitude) * 111.32 * Math.cos((c.latitude * Math.PI) / 180), (r[5] - c.latitude) * 110.77);
+      const near = [...D.list].sort((a, b) => km(a) - km(b)), d = km(near[0]);
+      if (d > 15) { say.textContent = D.words.far.replace("{km}", num(Math.round(d))); return; }
+      show(near.slice(0, 3)); say.textContent = D.words.near;
+    }, fail, { timeout: 15000, maximumAge: 600000 });
+  });
+</script>

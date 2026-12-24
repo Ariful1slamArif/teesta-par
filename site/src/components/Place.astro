@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import { helpers, latest, newest, seasons, type Lang, type Union } from "../lib/data";
+const { lang, u } = Astro.props as { lang: Lang; u: Union };
+const h = helpers(lang), { t } = h, date = h.date(latest.latest_image), c = u.confirmed, d = newest(u.id);
+const past = seasons.filter((s) => s.season !== latest.season).reverse();
+---
+<Base lang={lang} title={`${h.name(u)}: ${t.siteName}`} description={`${h.name(u)}, ${h.upazila(u)}. ${t.states[u.state]}.`} path={`place/${u.id}/`}>
+  <section>
+    <h1>{h.name(u)}</h1>
+    <p>{h.upazila(u)}, {h.district(u)}</p>
+    <h2>{t.states[u.state]}</h2>
+    <p>{h.fill(t.stateLong[u.state], { date })}</p>
+    {c.area_ha > 0 && <ul><li>{h.fill(t.rowLand, { n: h.land(c.long_standing_ha) })}</li><li>{h.fill(t.rowSand, { n: h.land(c.sandbar_ha) })}</li>{d && <li>{h.fill(t.rowDate, { date: h.date(d) })}</li>}</ul>}
+  </section>
+  <section>
+    <h2>{t.placePast}</h2>
+    <ul>{past.map((s) => <li>{h.year(s.season)}: {s.unions[u.id] ? `${h.land(s.unions[u.id].area_ha)} ${t.bigha}` : t.none}</li>)}</ul>
+  </section>
+</Base>

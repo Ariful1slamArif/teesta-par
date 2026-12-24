@@ -1,0 +1,40 @@
+---
+import { lines, lost, labels, thisYear, years, VIEW } from "../lib/river";
+import { helpers, type Lang } from "../lib/data";
+const { lang } = Astro.props as { lang: Lang };
+const h = helpers(lang), { t } = h;
+const from = h.year(Math.min(...years)), to = h.year(thisYear - 1), year = h.year(thisYear);
+const past = lines.filter((l) => !l.now), now = lines.find((l) => l.now)!;
+const crop = { wide: { x: 3240, y: 560 }, tall: { x: 1610, y: 1100 } } as const;
+---
+<figure class="river">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="satin" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 4.500H9" stroke="#FF7A8A" stroke-width="6.2" /></pattern>
+      <mask id="sew" maskUnits="userSpaceOnUse" x="-60" y="-60" width="4120" height="2520">
+        {now.d.map((d) => <path class="needle" pathLength="1" d={d} />)}
+      </mask>
+      <g id="stretch">
+        <g class="past">{past.map((l) => <path d={l.d.join("")} />)}</g>
+        <path class="lost" d={lost} fill-rule="evenodd" />
+        <g mask="url(#sew)"><path class="now" d={now.d.join("")} /></g>
+      </g>
+    </defs>
+  </svg>
+  <div class="cloth" role="img" aria-label={h.fill(t.mapAlt, { from, to, year })}>
+    {(["wide", "tall"] as const).map((v) => (
+      <svg class={v} viewBox={VIEW[v].join(" ")} aria-hidden="true" focusable="false">
+        <use href="#stretch" />
+        {labels.filter((l) => v === "wide" || (l.x > VIEW.tall[0] + 150 && l.x < VIEW.tall[0] + VIEW.tall[2] - 150)).map((l) => <text class="name" x={l.x} y={l.y} text-anchor="middle">{h.name(l.u)}</text>)}
+        <g class="scale" transform={`translate(${crop[v].x} ${crop[v].y})`}><path d="M0 0H500" /><text class="name" x="250" y="-22" text-anchor="middle">{t.scale}</text></g>
+      </svg>
+    ))}
+  </div>
+  <figcaption>
+    <ul class="key">
+      <li><svg width="44" height="12" aria-hidden="true"><path class="k-past" d="M2 6H42" /></svg>{h.fill(t.keyPast, { from, to })}</li>
+      <li><svg width="44" height="12" aria-hidden="true"><path class="k-now" d="M3 6H42" /></svg>{h.fill(t.keyNow, { year })}</li>
+      <li><svg width="44" height="12" aria-hidden="true"><path class="k-lost" d="M4 11l5-10M10 11l5-10M16 11l5-10M22 11l5-10M28 11l5-10M34 11l5-10" /></svg>{h.fill(t.keyLost, { year })}</li>
+    </ul>
+  </figcaption>
+</figure>

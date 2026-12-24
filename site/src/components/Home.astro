@@ -1,0 +1,46 @@
+---
+import Base from "../layouts/Base.astro";
+import River from "./River.astro"; import Finder from "./Finder.astro"; import Row from "./Row.astro"; import Years from "./Years.astro";
+import { accuracy, active, helpers, latest, quiet, unions, type Lang } from "../lib/data";
+const { lang } = Astro.props as { lang: Lang };
+const h = helpers(lang), { t } = h, date = h.date(latest.latest_image), year = h.year(latest.season), FIRST = 6;
+const known = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed) };
+---
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="indigo hero cotton-free">
+    <River lang={lang} />
+    <div class="ask">
+      <h1>{t.h1}</h1>
+      <p>{h.fill(t.summary, { year, all: h.num(unions.length), n: h.num(latest.unions.confirmed) })}</p>
+      <Finder lang={lang} />
+      <p class="latest">{h.fill(t.latestImage, { date })}</p>
+      <p class="small">{t.notOfficial}</p>
+    </div>
+  </div>
+  <section aria-labelledby="active">
+    <h2 id="active">{t.activeTitle}</h2>
+    <p>{t.activeNote}</p>
+    <ul class="places">{active.slice(0, FIRST).map((u) => <Row lang={lang} u={u} />)}</ul>
+    {active.length > FIRST && <details><summary>{h.fill(t.showAll, { n: h.num(active.length) })}</summary><ul class="places">{active.slice(FIRST).map((u) => <Row lang={lang} u={u} />)}</ul></details>}
+  </section>
+  <section aria-labelledby="quiet">
+    <h2 id="quiet">{h.fill(t.quietTitle, { n: h.num(quiet.length) })}</h2>
+    <p>{h.fill(t.quietNote, { date })}</p>
+    <ul class="quiet">{quiet.map((u) => <li><a href={h.link(`place/${u.id}/`)}>{h.name(u)}</a></li>)}</ul>
+  </section>
+  <div class="pair">
+  <section aria-labelledby="years">
+    <h2 id="years">{t.yearsTitle}</h2>
+    <p>{t.yearsNote}</p>
+    <Years lang={lang} />
+    <ul class="key ink">
+      <li><svg width="24" height="22" aria-hidden="true"><path class="land" d="M4 19L9 4M14 19l5-15" /></svg>{t.landMeans}</li>
+      <li><svg width="24" height="22" aria-hidden="true"><rect class="sand" x="8" y="4" width="4.6" height="14" rx="2.3" transform="skewX(-17)" /><rect class="sand" x="18" y="4" width="4.6" height="14" rx="2.3" transform="skewX(-17)" /></svg>{t.sandMeans}</li>
+    </ul>
+  </section>
+  <section aria-labelledby="accuracy">
+    <h2 id="accuracy">{t.accTitle}</h2>
+    <ul class="truth">{t.acc.map((s) => <li>{h.fill(s, known)}</li>)}</ul>
+  </section>
+  </div>
+</Base>

@@ -1,0 +1,10 @@
+{
+  "season": 2026,
+  "method": "river-level-vv-2",
+  "checked_on": "2026-12-24",
+  "checked_against": "Sentinel-2, Nov-Dec 2025 and 2026, reported areas only",
+  "patches_checked": 237,
+  "patches_confirmed": 231,
+  "share_of_new_river_found": 0.51,
+  "how": "python checks/against_sentinel2.py"
+}

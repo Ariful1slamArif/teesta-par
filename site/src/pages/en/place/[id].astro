@@ -1,0 +1,6 @@
+---
+import Place from "../../../components/Place.astro";
+import { unions } from "../../../lib/data";
+export const getStaticPaths = () => unions.map((u) => ({ params: { id: u.id }, props: { u } }));
+---
+<Place lang="en" u={Astro.props.u} />

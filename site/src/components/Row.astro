@@ -1,0 +1,18 @@
+---
+import { helpers, newest, type Lang, type Union } from "../lib/data";
+const { lang, u } = Astro.props as { lang: Lang; u: Union };
+const h = helpers(lang), { t } = h, c = u.confirmed.area_ha ? u.confirmed : u.watch, d = newest(u.id);
+---
+<li>
+  <a href={h.link(`place/${u.id}/`)}>
+    <svg class={`mark ${u.state}`} width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+      {u.state === "watch" ? <path d="M4 4l14 14M18 4L4 18" /> : <path d="M3 19L9 3M8 19l6-16M13 19l6-16" />}
+    </svg>
+    <span class="who"><b>{h.name(u)}</b> <span>{h.upazila(u)}, {h.district(u)}</span></span>
+    <span class="what">
+      {c.long_standing_ha >= 0.5 && <span>{h.fill(t.rowLand, { n: h.land(c.long_standing_ha) })}</span>}
+      {c.sandbar_ha >= 0.5 && <span>{h.fill(t.rowSand, { n: h.land(c.sandbar_ha) })}</span>}
+      {d && <span class="when">{h.fill(t.rowDate, { date: h.date(d) })}</span>}
+    </span>
+  </a>
+</li>
