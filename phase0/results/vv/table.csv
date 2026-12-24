@@ -1,0 +1,9 @@
+area,loss_ha,patches,patches_30m,deepest_m,s2_agree_pct,s2_after_water_pct,orbit150_agree_pct,was_vegetated_pct,sept_loss_ha,strict_loss_ha,both_patches_30m,both_deepest_m,s2_alone_loss_ha,s2_alone_deepest_m,radar_vs_s2_pct,pass
+Kapasia,68.5,23,23,177,83,90,74,62,11.6,56.7,16,177,407.5,452,80.8/83.2,True
+Tepa Kharibari,53.1,21,20,262,83,84,,16,14.9,43.9,16,240,172.3,343,94.2/93.3,True
+Khuniagachh,54.7,17,16,211,78,79,90,8,2.6,42.9,13,193,81.0,212,93.6/90.4,True
+Ulipur,87.2,32,30,243,66,67,92,24,6.5,57.9,22,240,259.1,847,90.4/88.9,True
+Rajarhat,65.8,22,22,241,64,65,94,40,5.1,42.1,16,251,137.1,983,93.5/92.5,True
+Gangachara,253.4,85,84,1098,77,77,83,4,39.5,194.8,59,1098,384.2,1124,94.9/93.3,True
+Kaunia,35.6,9,9,215,83,83,96,57,4.6,29.5,5,206,47.6,339,92.4/92.1,True
+Pirgachha,2.9,2,2,80,0,0,93,10,0.1,0.0,0,0,1.1,1775,92.3/90.2,False
