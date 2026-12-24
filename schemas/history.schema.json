@@ -124,7 +124,7 @@
     "deepest_retreat_m"
    ],
    "additionalProperties": false,
-   "description": "Areas in hectares. long_standing = never water in the record; sandbar = was water in an earlier year; unknown = record too short."
+   "description": "Areas in hectares. long_standing = land in every image of the 3 years before; sandbar = was water in that time; unknown = record too short."
   }
  }
 }

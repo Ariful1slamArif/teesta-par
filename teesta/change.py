@@ -35,14 +35,31 @@ def by_band(f, mask, *arrays, dtype=bool):
     return out
 
 
-def otsu(codes):
-    """Threshold between dark and bright from encoded radar values (0 = no data)."""
-    h = np.bincount(codes.ravel(), minlength=256)[1:].astype("f8")
-    v = np.arange(1, 256); w = np.cumsum(h); m = np.cumsum(h * v)
-    with np.errstate(all="ignore"):
-        s = (m[-1] * w / w[-1] - m) ** 2 / (w * (w[-1] - w))
-    s[(w == 0) | (w == w[-1])] = -1
-    return int(v[np.argmax(s)])
+def cut_from_river(codes, core=None):
+    """Water threshold: the river's own typical brightness plus a fixed offset.
+
+    Otsu splits a scene in two, but this river has three groups: water, bare sand and plants.
+    Against Sentinel-2 it cut between sand and plants, so half of its "water" was sand.
+    Tying the cut to the river also follows the satellite (1D sees water about 1 dB darker
+    than 1A) and the wind.
+
+    core: pixels already known to be river. Without it, the level is found by repetition.
+    """
+    code = lambda db: (db + 30) * 8 + 1
+    if core is not None and core.sum() >= C.CHANNEL_PX:
+        t = np.median(codes[core]) + C.WATER_OFFSET_DB * 8
+    else:
+        h = np.bincount(codes.ravel(), minlength=256).astype("f8"); h[0] = 0; t = code(-17)
+        for _ in range(60):
+            g = np.cumsum(h[:int(round(t)) + 1])
+            if not g[-1]: break
+            new = np.searchsorted(g, g[-1] / 2) + C.WATER_OFFSET_DB * 8
+            if abs(new - t) < .1: break
+            t = new
+    db = (t - 1) / 8 - 30
+    if not C.WATER_RANGE_DB[0] <= db <= C.WATER_RANGE_DB[1]:
+        raise ValueError(f"water threshold {db:.1f} dB is not believable")
+    return int(round(t))
 
 
 def combine(stack):
@@ -58,11 +75,12 @@ def combine(stack):
     return np.round(out).astype("uint8")
 
 
-def water(codes_2d, mask):
+def water(codes_2d, mask, core=None):
     """(water, valid, threshold) for one composite or pass."""
     smooth = by_band(lambda a: ndi.median_filter(a, 3), mask, codes_2d, dtype="uint8")
     valid = mask & (codes_2d > 0)
-    t = otsu(smooth[valid])
+    if core is not None: core = by_band(lambda a: ndi.binary_erosion(a, EIGHT, iterations=2), mask, core) & valid
+    t = cut_from_river(np.where(valid, smooth, 0), core)
     return valid & (smooth <= t), valid, t
 
 

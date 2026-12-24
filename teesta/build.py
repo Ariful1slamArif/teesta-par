@@ -17,11 +17,11 @@ class River:
     def __init__(self, cat):
         self.cat, self.w, self.used, self.threshold = cat, {}, {}, {}
 
-    def _add(self, key, dates):
+    def _add(self, key, dates, core=None):
         f = C.CACHE / "water" / f"{C.METHOD}_{key}_{len(dates)}_{dates[-1]}.npz"
         if not f.exists():
             q = P.load(dates[0]) if len(dates) == 1 else X.combine([P.load(d) for d in dates])
-            w, v, t = X.water(full(q), grid.mask()); m = grid.mask()
+            w, v, t = X.water(full(q), grid.mask(), self.get(core) if core else None); m = grid.mask()
             f.parent.mkdir(parents=True, exist_ok=True)
             np.savez(f, w=np.packbits(w[m]), v=np.packbits(v[m]), t=t)
         z = np.load(f); self.w[key] = z["w"], z["v"]
@@ -32,7 +32,9 @@ class River:
         if key not in self.w:
             d = [x for x in P.choose(self.cat, year, dict(dry=C.DRY, post=C.POST)[kind]) if P.path(x).exists()]
             if len(d) < 2: return None
-            self._add(key, d)
+            # dry-season images: take the river level where the river was already known to be
+            core = None if kind == "post" else self.season("post", max(year - 1, C.FIRST_YEAR))
+            self._add(key, d, core)
         return key
 
     def single(self, date):
@@ -58,13 +60,18 @@ def baseline(r, year):
     return X.stable_land(a, b, c, valid), X.channel(b | c, m), valid
 
 
-def ever_water(r, year):
-    """Was river or sandbar water in any earlier season of the record, before the baseline years."""
+def recent_water(r, year):
+    """Water at any time in the LAND_YEARS before this monsoon, or None if the record is too short.
+
+    The window is the same length for every year. "Never water since 2017" would get stricter
+    each year and make loss of older land look as if it were falling.
+    """
+    if year - C.LAND_YEARS < C.FIRST_YEAR: return None
     out = np.zeros(grid.mask().shape, bool)
-    for y in range(C.FIRST_YEAR, year):
-        for kind in ("dry", "post"):
+    for y in range(year - C.LAND_YEARS, year + 1):
+        for kind in ("dry", "post") if y < year else ("dry",):
             k = r.season(kind, y)
-            if k and not (kind == "post" and y == year - 1): out |= r.get(k)
+            if k: out |= r.get(k)
     return out
 
 
@@ -72,7 +79,6 @@ def patches(change, old, year, status, young):
     """Polygons with union, size, kind and ground type."""
     t, h, w = grid.frame(); U, ids = grid.unions(), grid.union_ids(); out = []
     dist = X.distance(old, grid.mask())
-    record = year - C.FIRST_YEAR
     for g, _ in shapes(change.astype("uint8"), change, connectivity=8, transform=t):
         p = shape(g); n = round(p.area / C.RES ** 2)
         if n < C.MIN_PATCH_PX: continue
@@ -82,8 +88,7 @@ def patches(change, old, year, status, young):
         if not u.any(): continue
         d = dist[k][inside]; row = U.iloc[int(u.argmax()) - 1]
         kind = "bank_retreat" if d.min() <= C.TOUCH_PX * C.RES else "new_channel"
-        young_share = float(young[k][inside].mean())
-        ground = "unknown" if record < C.OLD_LAND_MIN_YEARS else "sandbar" if young_share >= .5 else "long_standing"
+        ground = "unknown" if young is None else "sandbar" if young[k][inside].mean() >= .5 else "long_standing"
         c = p.representative_point()
         out.append(dict(geometry=p, id=f"{year}-{int(c.x // 10)}-{int(c.y // 10)}", union=row.id, season=year, status=status,
                         kind=kind, ground=ground, area_ha=round(n / 100, 1),
@@ -147,7 +152,7 @@ def run(today=None, out=C.OUT, download=True):
     for y in range(C.FIRST_YEAR + 1, now + 1):
         b, post = baseline(r, y), r.season("post", y)
         if b is None or post is None: continue
-        rows = patches(X.confirmed(b[0] & r.get(post, 1), r.get(post), m), b[1], y, "confirmed", ever_water(r, y))
+        rows = patches(X.confirmed(b[0] & r.get(post, 1), r.get(post), m), b[1], y, "confirmed", recent_water(r, y))
         by_year[y] = rows
         history.append(dict(season=y, images=r.used[post], satellites=sorted({cat[d]["satellite"] for d in r.used[post]}),
                             river=totals(rows), unions={u: totals([p for p in rows if p["union"] == u]) for u in sorted({p["union"] for p in rows})}))
@@ -162,7 +167,7 @@ def run(today=None, out=C.OUT, download=True):
     already = np.zeros(m.shape, bool)
     if now in by_year:
         post = r.season("post", now); already = X.confirmed(stable & r.get(post, 1), r.get(post), m)
-    w = patches(X.watch(stable & valid_now, [a, z], m, already), old, now, "watch", ever_water(r, now))
+    w = patches(X.watch(stable & valid_now, [a, z], m, already), old, now, "watch", recent_water(r, now))
     ids, U, unions = grid.union_ids(), grid.unions(), []
     LL = U.to_crs(4326)
     share = np.bincount(ids[stable & z], minlength=len(U) + 1) / np.maximum(1, np.bincount(ids[stable], minlength=len(U) + 1))

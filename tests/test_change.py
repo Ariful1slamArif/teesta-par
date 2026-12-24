@@ -104,3 +104,32 @@ def test_encoding_round_trip():
 def test_partial_pass_is_never_chosen():
     cat = {"2026-11-10": {"coverage": .06}, "2026-11-22": {"coverage": 1.0}, "2026-06-01": {"coverage": 1.0}}
     assert P.choose(cat, 2026, ("11-05", "12-31", 4)) == ["2026-11-22"]
+
+
+def test_land_age_window_is_the_same_length_every_year(monkeypatch):
+    from teesta import build, config as C, grid
+    monkeypatch.setattr(grid, "mask", lambda: MASK)
+
+    class Fake:
+        def __init__(self): self.asked = []
+        def season(self, kind, y): self.asked.append((kind, y)); return "k"
+        def get(self, key): return BANK
+    n = set()
+    for y in (2020, 2023, 2026):
+        r = Fake(); build.recent_water(r, y); n.add(len(r.asked))
+        assert min(a[1] for a in r.asked) == y - 3 and ("post", y) not in r.asked
+    assert n == {7}
+    assert build.recent_water(Fake(), 2019) is None
+
+
+def test_sand_is_not_water():
+    """Three groups with little water: a two-group split would swallow the sand."""
+    w = river(540); db = np.where(w, -20., -8.); db[:, 400:540] = -13.5
+    q = P.encode(10 ** ((db + rng.normal(0, 1.5, SHAPE)) / 10))
+    for core in (None, river(550)):
+        got, _, t = X.water(q, MASK, core)
+        assert got[:, 400:538].mean() < .01 and got[:, 542:].mean() > .97
+
+
+def test_unbelievable_threshold_is_an_error():
+    with pytest.raises(ValueError): X.water(P.encode(10 ** (np.full(SHAPE, -8.) / 10)), MASK, river(400))
