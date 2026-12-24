@@ -51,3 +51,10 @@ def test_test_tiles_use_each_place_once_and_only_test_data():
 def test_flooded_rice_fields_are_not_river():
     wet = np.array([1, 1, 1, 1, 0, 255], "uint8"); before = np.array([1, 0, 0, 255, 1, 0], "uint8"); near = np.array([1, 0, 1, 0, 1, 1], bool)
     assert D.remove_fields(wet, before, near).tolist() == [1, 0, 255, 255, 0, 255]
+
+
+def test_repeated_images_of_one_place_do_not_shrink_the_interval():
+    from teesta.ml import test as T
+    r = np.random.default_rng(1); old = r.integers(50, 200, (12, 3)); new = old + r.integers(-20, 40, (12, 3)); p = np.arange(12)
+    a, b = T.compare(new, old, p), T.compare(np.tile(new, (5, 1)), np.tile(old, (5, 1)), np.tile(p, 5))
+    assert a["interval"] == b["interval"] and a["f1_gain"] == b["f1_gain"] and b["places"] == 12

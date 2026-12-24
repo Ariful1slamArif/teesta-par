@@ -1,0 +1,49 @@
+{
+ "simple": {
+  "validation": {
+   "precision": 0.8658,
+   "recall": 0.6819,
+   "f1": 0.7629
+  }
+ },
+ "teacher": {
+  "weights": 1926721,
+  "cut": 0.5,
+  "epoch": 24,
+  "validation": {
+   "precision": 0.8661,
+   "recall": 0.8467,
+   "f1": 0.8563
+  }
+ },
+ "student_alone": {
+  "weights": 121105,
+  "cut": 1,
+  "epoch": 24,
+  "validation": {
+   "precision": 0.8703,
+   "recall": 0.8383,
+   "f1": 0.854
+  }
+ },
+ "student": {
+  "weights": 121105,
+  "cut": 0.5,
+  "epoch": 26,
+  "validation": {
+   "precision": 0.873,
+   "recall": 0.8397,
+   "f1": 0.856
+  },
+  "onnx_bytes": 548741
+ },
+ "settings": {
+  "epochs": 40,
+  "quick": false,
+  "train_tiles": 9452,
+  "val_tiles": 462,
+  "temperature": 2.0,
+  "soft": 0.7,
+  "torch": "2.14.1+cu130"
+ }
+}
