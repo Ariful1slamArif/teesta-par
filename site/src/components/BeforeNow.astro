@@ -1,9 +1,9 @@
 ---
-import { helpers, latest, type Lang, type Union } from "../lib/data";
+import { helpers, shown, type Lang, type Union } from "../lib/data";
 import { bar, view } from "../lib/view";
 const { lang, u, lost } = Astro.props as { lang: Lang; u: Union; lost: string };
 const h = helpers(lang), { t } = h, v = view(u), [x, y, s] = v.box, [len, km] = bar(s), f = s / 170;
-const years = { before: h.year(latest.season - 1), now: h.year(latest.season) };
+const years = { before: h.year(shown - 1), now: h.year(shown) };
 ---
 <figure class="pairview">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -26,7 +26,7 @@ const years = { before: h.year(latest.season - 1), now: h.year(latest.season) };
   </div>
   <figcaption><ul class="key">
     <li><svg width="44" height="14" aria-hidden="true"><rect x="1" y="1" width="42" height="12" fill="#33489A" /><path class="k-now" d="M3 1H42" /></svg>{t.viewRiver}</li>
-    {u.confirmed.area_ha > 0 && <li><svg width="44" height="12" aria-hidden="true"><path class="k-lost" d="M4 11l5-10M10 11l5-10M16 11l5-10M22 11l5-10M28 11l5-10M34 11l5-10" /></svg>{h.fill(t.viewLost, { year: years.now })}</li>}
+    {v.lost && <li><svg width="44" height="12" aria-hidden="true"><path class="k-lost" d="M4 11l5-10M10 11l5-10M16 11l5-10M22 11l5-10M28 11l5-10M34 11l5-10" /></svg>{h.fill(t.viewLost, { year: years.now })}</li>}
     <li><svg width="44" height="12" aria-hidden="true"><path class="border" d="M2 6H42" /></svg>{t.viewBorder}</li>
   </ul></figcaption>
 </figure>

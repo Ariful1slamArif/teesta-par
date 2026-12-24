@@ -1,34 +1,37 @@
 ---
 import Base from "../layouts/Base.astro";
 import River from "./River.astro"; import Finder from "./Finder.astro"; import Row from "./Row.astro"; import Years from "./Years.astro";
-import { accuracy, active, helpers, latest, quiet, unions, type Lang } from "../lib/data";
+import { accuracy, confirmed, helpers, latest, lostUnions, meaning, quiet, shown, unclear, unions, watched, type Lang } from "../lib/data";
 const { lang } = Astro.props as { lang: Lang };
-const h = helpers(lang), { t } = h, date = h.date(latest.latest_image), year = h.year(latest.season), FIRST = 6;
+const h = helpers(lang), { t } = h, date = h.date(latest.latest_image), year = h.year(shown), FIRST = 6;
 const known = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed), share: h.num(Math.round(accuracy.share_of_new_river_found * 100)) };
+const lists = [{ id: "lost", title: t.activeTitle, note: t.activeNote, places: confirmed }, { id: "water", title: t.waterTitle, note: t.stateLong.watch, places: watched }];
+const names = [{ id: "unclear", title: h.fill(t.unclearTitle, { n: h.num(unclear.length) }), note: meaning(t, "cannot_tell"), places: unclear },
+  { id: "quiet", title: h.fill(t.quietTitle, { n: h.num(quiet.length) }), note: h.fill(t.quietNote, { date: h.date(latest.compared_image) }), places: quiet }];
 ---
 <Base lang={lang} title={t.title} description={t.description}>
   <div class="indigo hero cotton-free">
     <River lang={lang} />
     <div class="ask">
       <h1>{t.h1}</h1>
-      <p>{h.fill(t.summary, { year, all: h.num(unions.length), n: h.num(latest.unions.confirmed) })}</p>
+      <p>{h.fill(t.summary, { year, all: h.num(unions.length), n: h.num(lostUnions) })}</p>
       <Finder lang={lang} />
       <p><a href={h.link("map/")}>{t.navMap}</a></p>
       <p class="latest">{h.fill(t.latestImage, { date })}</p>
       <p class="small">{t.notOfficial}</p>
     </div>
   </div>
-  <section aria-labelledby="active">
-    <h2 id="active">{t.activeTitle}</h2>
-    <p>{t.activeNote}</p>
-    <ul class="places">{active.slice(0, FIRST).map((u) => <Row lang={lang} u={u} />)}</ul>
-    {active.length > FIRST && <details><summary>{h.fill(t.showAll, { n: h.num(active.length) })}</summary><ul class="places">{active.slice(FIRST).map((u) => <Row lang={lang} u={u} />)}</ul></details>}
-  </section>
-  <section aria-labelledby="quiet">
-    <h2 id="quiet">{h.fill(t.quietTitle, { n: h.num(quiet.length) })}</h2>
-    <p>{h.fill(t.quietNote, { date })}</p>
-    <ul class="quiet">{quiet.map((u) => <li><a href={h.link(`place/${u.id}/`)}>{h.name(u)}</a></li>)}</ul>
-  </section>
+  {lists.filter((l) => l.places.length).map(({ id, title, note, places }) => <section aria-labelledby={id}>
+    <h2 id={id}>{title}</h2>
+    <p>{note}</p>
+    <ul class="places">{places.slice(0, FIRST).map((u) => <Row lang={lang} u={u} />)}</ul>
+    {places.length > FIRST && <details><summary>{h.fill(t.showAll, { n: h.num(places.length) })}</summary><ul class="places">{places.slice(FIRST).map((u) => <Row lang={lang} u={u} />)}</ul></details>}
+  </section>)}
+  {names.filter((l) => l.places.length).map(({ id, title, note, places }) => <section aria-labelledby={id}>
+    <h2 id={id}>{title}</h2>
+    <p>{note}</p>
+    <ul class="quiet">{places.map((u) => <li><a href={h.link(`place/${u.id}/`)}>{h.name(u)}</a></li>)}</ul>
+  </section>)}
   <div class="pair">
   <section aria-labelledby="years">
     <h2 id="years">{t.yearsTitle}</h2>

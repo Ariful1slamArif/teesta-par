@@ -1,18 +1,19 @@
 ---
 import Base from "../layouts/Base.astro";
 import BeforeNow from "./BeforeNow.astro";
-import { helpers, latest, newest, seasons, unions, type Lang, type Union } from "../lib/data";
+import { helpers, latest, meaning, newest, seasons, shown, unions, type Lang, type Union } from "../lib/data";
 const { lang, u } = Astro.props as { lang: Lang; u: Union };
-const h = helpers(lang), { t } = h, date = h.date(latest.latest_image), year = h.year(latest.season), c = u.confirmed, d = newest(u.id);
+const h = helpers(lang), { t } = h, date = h.date(latest.compared_image), year = h.year(latest.season), c = u.confirmed, d = newest(u.id);
 const past = seasons.filter((s) => s.season !== latest.season).reverse(), most = Math.max(1, ...past.map((s) => s.unions[u.id]?.area_ha ?? 0));
 const per = [1, 2, 5, 10, 20, 50, 100].find((n) => most / n <= 20) ?? 200;
 const rows = past.map((s) => {
   const ha = s.unions[u.id]?.area_ha ?? 0, n = ha ? Math.max(1, Math.round(ha / per)) : 0;
   return { year: h.year(s.season), text: ha ? `${h.land(ha)} ${t.unitWord}` : t.none, stitches: Array.from({ length: n }, (_, i) => `M${i * 10 + 3} 20l5-16`).join("") };
 });
-const lost = c.area_ha > 0 ? h.fill(t.lostTotal, { year, n: h.land(c.area_ha), unit: t.unitWord }) : h.fill(t.stateLong[u.state], { date });
+const lost = c.area_ha > 0 ? h.fill(t.lostTotal, { year, n: h.land(c.area_ha), unit: t.unitWord }) : h.fill(meaning(t, u.state), { date });
+const ended = seasons.at(-1)!.unions[u.id]?.area_ha ?? 0, drawn = ended ? h.fill(t.lostTotal, { year: h.year(shown), n: h.land(ended), unit: t.unitWord }) : "";
 const page = new URL(h.link(`place/${u.id}/`), Astro.site).href;
-const say = h.fill(t.shareText, { name: h.name(u), upazila: h.upazila(u), state: t.states[u.state], date });
+const say = h.fill(t.shareText, { name: h.name(u), upazila: h.upazila(u), state: t.states[u.state], date: h.date(latest.latest_image) });
 const near = unions.filter((x) => x.upazila_en === u.upazila_en && x.id !== u.id);
 ---
 <Base lang={lang} title={`${h.name(u)}: ${t.siteName}`} description={say} path={`place/${u.id}/`} image={`share/${lang}/${u.id}.png`}>
@@ -23,12 +24,12 @@ const near = unions.filter((x) => x.upazila_en === u.upazila_en && x.id !== u.id
       <p class="state"><svg width="22" height="22" viewBox="0 0 22 22" class={`mark ${u.state}`} aria-hidden="true">
         {u.state === "watch" ? <path d="M4 4l14 14M18 4L4 18" /> : u.state === "confirmed" ? <path d="M3 19L9 3M8 19l6-16M13 19l6-16" /> : u.state === "cannot_tell" ? <path d="M5 5v.1M16 7v.1M9 13v.1M18 16v.1M4 18v.1" /> : <path d="M3 11h4M11 11h8" />}
       </svg><b>{t.states[u.state]}</b></p>
-      <p>{c.area_ha > 0 ? `${lost} ${h.fill(t.stateLong[u.state], { date })}` : lost}</p>
-      <p>{h.fill(t.latestImage, { date })}</p>
+      <p>{c.area_ha > 0 ? `${lost} ${h.fill(meaning(t, u.state), { date })}` : lost}</p>
+      <p>{h.fill(t.latestImage, { date: h.date(latest.latest_image) })}</p>
       <p class="small">{t.notOfficial}</p>
       <p><a href={`${h.link("map/")}?u=${u.id}`}>{t.mapLink}</a></p>
     </div>
-    <section aria-labelledby="view"><h2 id="view">{t.viewTitle}</h2><BeforeNow lang={lang} u={u} lost={lost} /></section>
+    <section aria-labelledby="view"><h2 id="view">{h.fill(t.viewTitle, { year: h.year(shown) })}</h2><BeforeNow lang={lang} u={u} lost={drawn} /></section>
   </div>
   {c.area_ha > 0 && <section aria-labelledby="lost">
     <h2 id="lost">{h.fill(t.placeLost, { year })}</h2>

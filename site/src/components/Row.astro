@@ -1,7 +1,7 @@
 ---
 import { helpers, newest, type Lang, type Union } from "../lib/data";
 const { lang, u } = Astro.props as { lang: Lang; u: Union };
-const h = helpers(lang), { t } = h, c = u.confirmed.area_ha ? u.confirmed : u.watch, d = newest(u.id);
+const h = helpers(lang), { t } = h, c = u.confirmed, d = newest(u.id);
 ---
 <li>
   <a href={h.link(`place/${u.id}/`)}>

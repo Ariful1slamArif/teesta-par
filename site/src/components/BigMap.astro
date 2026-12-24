@@ -1,10 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
-import { helpers, latest, seasons, unions, type Lang } from "../lib/data";
+import { helpers, latest, seasons, shown, unions, type Lang } from "../lib/data";
 const { lang } = Astro.props as { lang: Lang };
 const h = helpers(lang), { t } = h, all = [...seasons].reverse(), first = seasons[0].season;
 const flooded = unions.some((u) => u.state === "cannot_tell"), watched = unions.some((u) => u.watch.area_ha > 0);
-const data = { base: import.meta.env.BASE_URL.replace(/\/?$/, "/"), place: h.link("place/"), now: latest.season, years: Object.fromEntries(seasons.map((s) => [s.season, h.year(s.season)])),
+const data = { base: import.meta.env.BASE_URL.replace(/\/?$/, "/"), place: h.link("place/"), now: shown, years: Object.fromEntries(seasons.map((s) => [s.season, h.year(s.season)])),
   t: { open: t.mapOpen, fail: t.mapFail, zoomIn: t.zoomIn, zoomOut: t.zoomOut, credit: t.mapCredit, km: t.km },
   unions: Object.fromEntries(unions.map((u) => [u.id, [h.name(u), h.upazila(u), ...u.center, u.state]])) };
 ---
@@ -14,16 +14,16 @@ const data = { base: import.meta.env.BASE_URL.replace(/\/?$/, "/"), place: h.lin
     <div class="tools">
     <div class="slider" id="slider" hidden>
       <button type="button" id="prev" aria-label={t.mapPrev}><svg width="22" height="22" aria-hidden="true"><path d="M14 4L7 11l7 7" /></svg></button>
-      <label for="year">{t.mapYear} <output id="shown" for="year">{h.year(latest.season)}</output></label>
-      <input type="range" id="year" min={first} max={latest.season} value={latest.season} step="1" aria-valuetext={h.year(latest.season)} />
+      <label for="year">{t.mapYear} <output id="shown" for="year">{h.year(shown)}</output></label>
+      <input type="range" id="year" min={first} max={shown} value={shown} step="1" aria-valuetext={h.year(shown)} />
       <button type="button" id="next" aria-label={t.mapNext}><svg width="22" height="22" aria-hidden="true"><path d="M8 4l7 7-7 7" /></svg></button>
     </div>
     <ul class="key mapkey">
       <li><svg width="44" height="12" aria-hidden="true"><path class="k-past" d="M2 6H42" /></svg>{t.mapPrevEdge}</li>
       <li><svg width="44" height="12" aria-hidden="true"><path class="k-now" d="M3 6H42" /></svg>{t.mapThisEdge}</li>
       <li><svg width="44" height="12" aria-hidden="true"><path class="k-lost" d="M4 11l5-10M10 11l5-10M16 11l5-10M22 11l5-10M28 11l5-10M34 11l5-10" /></svg>{t.mapLost}</li>
-      {watched && <li><svg width="44" height="12" aria-hidden="true"><path class="k-watch" d="M4 2l8 8M12 2l-8 8M18 2l8 8M26 2l-8 8M32 2l8 8M40 2l-8 8" /></svg>{t.mapWatch}</li>}
-      {flooded && <li><svg width="44" height="12" aria-hidden="true"><path class="k-now" d="M5 3v.1M16 9v.1M27 4v.1M38 8v.1" /></svg>{t.mapCannot}</li>}
+      {watched && <li><svg width="44" height="12" aria-hidden="true"><path class="k-watch" d="M4 2l8 8M12 2l-8 8M18 2l8 8M26 2l-8 8M32 2l8 8M40 2l-8 8" /></svg>{t.mapWatch} ({h.date(latest.latest_image)})</li>}
+      {flooded && <li><svg width="44" height="12" aria-hidden="true"><path class="k-now" d="M5 3v.1M16 9v.1M27 4v.1M38 8v.1" /></svg>{t.mapCannot} ({h.date(latest.latest_image)})</li>}
     </ul>
     <p class="small mapdate">{h.fill(t.latestImage, { date: h.date(latest.latest_image) })}<br />{t.notOfficial}</p>
     </div>

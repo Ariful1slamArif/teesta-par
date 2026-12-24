@@ -17,11 +17,18 @@ export interface Union {
 }
 interface Area { geometry: any; properties: { union: string; status: string; ground: string; area_ha: number; under_water_since: string | null } }
 
-export const latest = read("out/latest.json");
-export const unions: Union[] = read("out/unions.json").unions;
-export const seasons: { season: number; river: Totals; unions: Record<string, Totals> }[] = read("out/history.json").seasons;
-export const areas: Area[] = read("out/areas.geojson").features;
-export const edges: { properties: { year: number }; geometry: { coordinates: number[][][] } }[] = read("out/edges.geojson").features;
+/** Another results folder can be given, to test the site with data from another season. */
+const OUT = process.env.TEESTA_OUT ?? "out";
+export const latest = read(`${OUT}/latest.json`);
+export const unions: Union[] = read(`${OUT}/unions.json`).unions;
+export const seasons: { season: number; river: Totals; unions: Record<string, Totals> }[] = read(`${OUT}/history.json`).seasons;
+const areas: Area[] = read(`${OUT}/areas.geojson`).features;
+/** The last monsoon with a final result. From April until November this is last year. */
+export const shown: number = seasons.at(-1)!.season;
+export const lostIn = (year: number): Area[] => year === latest.season ? areas.filter((a) => a.properties.status === "confirmed") : read(`${OUT}/areas/${year}.geojson`).features;
+export const lostAreas = lostIn(shown), underWater = areas.filter((a) => a.properties.status === "watch");
+export const lostUnions = Object.keys(seasons.at(-1)!.unions).length;
+export const edges: { properties: { year: number }; geometry: { coordinates: number[][][] } }[] = read(`${OUT}/edges.geojson`).features;
 export const accuracy = read("accuracy.json");
 interface Reported { unions: string[]; lost_on: string; days_after_loss: number; published: string; outlet: string; url: string; first_marked: string; days_after_news: number; state_on_news_day: keyof Text["states"] }
 /** The replay of last season against dated news reports. */
@@ -59,9 +66,11 @@ export function newest(id: string): string {
   return areas.filter((a) => a.properties.union === id && a.properties.status === "confirmed")
     .map((a) => a.properties.under_water_since ?? "").sort().at(-1) ?? "";
 }
-export const active = unions.filter((u) => u.state === "confirmed" || u.state === "watch")
+export const confirmed = unions.filter((u) => u.state === "confirmed")
   .sort((a, b) => newest(b.id).localeCompare(newest(a.id)) || b.confirmed.area_ha - a.confirmed.area_ha);
-export const quiet = unions.filter((u) => u.state === "no_change_seen" || u.state === "cannot_tell");
+export const watched = unions.filter((u) => u.state === "watch"), unclear = unions.filter((u) => u.state === "cannot_tell"), quiet = unions.filter((u) => u.state === "no_change_seen");
+/** What the state of a union means, in one or two sentences. */
+export const meaning = (t: Text, s: Union["state"]) => s === "cannot_tell" && latest.image_problem ? t.unclearImage : t.stateLong[s];
 
 export function helpers(lang: Lang) {
   const loc = lang === "bn" ? "bn-BD" : "en-GB";

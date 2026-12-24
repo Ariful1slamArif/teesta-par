@@ -24,7 +24,7 @@
   "nearFail": "Your location could not be found. Search by union name instead.",
   "mapAlt": "Map of the Teesta river from Kolkanda to Kaunia. Pale stitches are the river edge from {from} to {to}. The thick white stitch is the edge in {year}. Land inside the red areas went into the river in {year}. The same facts are in the list below.",
   "keyPast": "Past edges, {from}–{to}",
-  "keyNow": "Edge now, {year}",
+  "keyNow": "Edge at the end of {year}",
   "keyLost": "Land lost to the river in {year}",
   "scale": "5 km",
   "activeTitle": "Unions where land went into the river",
@@ -48,17 +48,17 @@
     "Most of what is shown is right. We compared all {checked} places from {year} with images from a different satellite. {ok} matched.",
     "But a lot is missed. We catch about {share} percent of the river's new area.",
     "A collapse smaller than about half a hectare does not show in the images. A place can be losing land even if it is not on the list.",
-    "In the monsoon, “Watch” is not proof of erosion. In {year} most unions had it at some time, and most of that land did not become river."
+    "In the monsoon, “Under water” is not proof of erosion. In {year} most unions had it at some time, and most of that land did not become river."
   ],
   "states": {
     "confirmed": "Confirmed erosion",
-    "watch": "Watch",
+    "watch": "Under water: flood or erosion",
     "cannot_tell": "Cannot tell",
     "no_change_seen": "No change seen"
   },
   "stateLong": {
     "confirmed": "Some land here is still under the river after the monsoon water went down.",
-    "watch": "Some land beside the river was under water in two images in a row. This may still be flood.",
+    "watch": "Some land beside the river was under water in the last two images. It may be flood or erosion. This becomes clear after the water goes down.",
     "cannot_tell": "There is water all around now. The image cannot show whether land has been lost.",
     "no_change_seen": "No change seen in the image of {date}."
   },
@@ -79,7 +79,7 @@
   "buildings": "An estimated {n} buildings stand within 200 metres of the new erosion.",
   "buildingsNone": "The building map shows none within 200 metres of the new erosion. Some buildings may be missing from it.",
   "buildingsNote": "The count comes from older satellite building maps. Some of these buildings may be gone now.",
-  "viewTitle": "Before and now",
+  "viewTitle": "Before and after the {year} monsoon",
   "viewBefore": "End of {year}",
   "viewNow": "End of {year}",
   "viewAlt": "Two drawings of the river at {name}. The first is from the end of {before}, the second from the end of {now}. {lost}",
@@ -105,7 +105,7 @@
   "mapPrevEdge": "Edge the year before",
   "mapThisEdge": "Edge this year",
   "mapLost": "Land lost this year",
-  "mapWatch": "Watch",
+  "mapWatch": "Under water: flood or erosion",
   "mapCannot": "Cannot tell, flood water",
   "mapListTitle": "Where land was lost in {year}",
   "mapListNote": "About {n} {unit} along the whole river. Figures are estimates.",
@@ -148,7 +148,7 @@
     },
     {
       "h": "Flood or erosion",
-      "p": "Flood water goes down, but lost land does not come back. We say confirmed only if the river is still there in the November and December images, after the water has dropped."
+      "p": "Flood water goes down, but lost land does not come back. We say confirmed only if the river is still there in the November and December images, after the water has dropped. From January to March, wet rice fields look like water too. We do not look for new loss in those months, so the results stay as they were in December."
     },
     {
       "h": "Older land and sandbars",
@@ -173,8 +173,8 @@
       "p": "We do not show anything smaller than about half a hectare. One house falling into the river may not appear here."
     },
     {
-      "h": "“Watch” is not proof",
-      "p": "We went through {year} again, image by image, using only what was known on each day. In the monsoon, up to {most} of {all} unions had “Watch” at the same time. Only about {became} percent of that area became river. Much of the rest was probably flood."
+      "h": "“Under water” is not proof",
+      "p": "We went through {year} again, image by image, using only what was known on each day. In the monsoon, up to {most} of {all} unions had “Under water” at the same time. Only about {became} percent of that area became river. Much of the rest was probably flood."
     },
     {
       "h": "Compared with the news",
@@ -200,10 +200,13 @@
   "newsBefore": "Marked since {date}, {n} days before the news.",
   "newsAfter": "First marked on {date}, {n} days after the news.",
   "newsDay": {
-    "watch": "On the day of the news: “Watch”.",
+    "watch": "On the day of the news: under water, flood or erosion.",
     "confirmed": "On the day of the news: confirmed.",
     "cannot_tell": "On the day of the news the image could not show it.",
     "no_change_seen": "On the day of the news: no change seen."
   },
-  "newsLate": "The first loss was on {date}. The mark came {n} days after it."
+  "newsLate": "The first loss was on {date}. The mark came {n} days after it.",
+  "unclearImage": "The latest images are not clear, perhaps because of wind on the river. They cannot show whether land has been lost.",
+  "waterTitle": "Unions with land under water",
+  "unclearTitle": "Cannot tell for {n} unions"
 }

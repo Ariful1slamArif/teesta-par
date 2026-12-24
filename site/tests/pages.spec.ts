@@ -2,15 +2,17 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import fs from "node:fs";
 
-const read = (f: string) => JSON.parse(fs.readFileSync(`../data/out/${f}`, "utf8"));
+const read = (f: string) => JSON.parse(fs.readFileSync(`../data/${process.env.TEESTA_OUT ?? "out"}/${f}`, "utf8"));
 const unions = read("unions.json").unions as any[], latest = read("latest.json");
-const lost = unions.find((u) => u.state === "confirmed"), calm = unions.find((u) => u.state === "no_change_seen");
+const seasons = read("history.json").seasons as any[], shown = seasons.at(-1).season;
+const lost = unions.find((u) => u.state === "confirmed") ?? unions.find((u) => u.state === "watch") ?? unions[0], calm = unions.find((u) => u.state === "no_change_seen") ?? unions.at(-1);
+const SAY: Record<string, string> = { confirmed: "Confirmed erosion", watch: "Under water: flood or erosion", cannot_tell: "Cannot tell", no_change_seen: "No change seen" };
 
 test("a union page shows its state, date, drawing, years and share links", async ({ page, request }) => {
   await page.goto(`en/place/${lost.id}/`);
-  await expect(page.locator("h1")).toHaveText(lost.name_en); await expect(page.locator(".state")).toContainText("Confirmed erosion");
+  await expect(page.locator("h1")).toHaveText(lost.name_en); await expect(page.locator(".state")).toContainText(SAY[lost.state]);
   await expect(page.locator(".about")).toContainText("Latest image:"); await expect(page.locator(".two svg")).toHaveCount(2);
-  await expect(page.locator(".past-years tbody tr")).toHaveCount(read("history.json").seasons.length - 1);
+  await expect(page.locator(".past-years tbody tr")).toHaveCount(seasons.filter((s) => s.season !== latest.season).length);
   if (lost.buildings_nearby !== null) await expect(page.locator("main")).toContainText("within 200 metres");
   const wa = await page.getByRole("link", { name: "Send on WhatsApp" }).getAttribute("href");
   expect(decodeURIComponent(wa!)).toContain(`/en/place/${lost.id}/`); expect(decodeURIComponent(wa!)).toContain("Latest image");
@@ -26,23 +28,31 @@ test("the accuracy page publishes the replay, misses and weak spots included", a
 });
 
 test("a place with no change says so with the date, and claims nothing more", async ({ page }) => {
+  test.skip(calm.state !== "no_change_seen", "no such place in this image");
   await page.goto(`place/${calm.id}/`);
   await expect(page.locator(".about")).toContainText("তারিখের ছবিতে কোনো বদল দেখা যায়নি"); await expect(page.locator("main")).not.toContainText("২০০ মিটারের");
+});
+
+test("home lists each union once, under its own state", async ({ page }) => {
+  await page.goto("en/"); const count = (s: string) => unions.filter((u) => u.state === s).length;
+  for (const [id, state] of [["lost", "confirmed"], ["water", "watch"], ["unclear", "cannot_tell"], ["quiet", "no_change_seen"]])
+    await expect(page.locator(`section[aria-labelledby="${id}"] li`)).toHaveCount(count(state));
+  await expect(page.locator(".ask")).toContainText(`In the ${shown} monsoon, land went into the river in ${Object.keys(seasons.at(-1).unions).length} of`);
 });
 
 test("map: slider changes the year, the lists and the drawing", async ({ page }) => {
   test.slow();
   const bad: string[] = []; page.on("pageerror", (e) => bad.push(e.message)); page.on("response", (r) => r.status() >= 400 && bad.push(r.url()));
-  await page.goto("en/map/"); await expect(page.locator("#map")).toHaveAttribute("data-year", String(latest.season), { timeout: 30_000 });
-  await page.click("#prev"); await expect(page.locator("#shown")).toHaveText(String(latest.season - 1));
-  await expect(page.locator("#map")).toHaveAttribute("data-year", String(latest.season - 1), { timeout: 15_000 });
-  await expect(page.locator("#lists section:visible")).toHaveCount(1); await expect(page.locator("#lists section:visible h2")).toContainText(String(latest.season - 1));
-  await page.focus("#year"); await page.keyboard.press("ArrowRight"); await expect(page.locator("#shown")).toHaveText(String(latest.season)); expect(bad).toEqual([]);
+  await page.goto("en/map/"); await expect(page.locator("#map")).toHaveAttribute("data-year", String(shown), { timeout: 30_000 });
+  await page.click("#prev"); await expect(page.locator("#shown")).toHaveText(String(shown - 1));
+  await expect(page.locator("#map")).toHaveAttribute("data-year", String(shown - 1), { timeout: 15_000 });
+  await expect(page.locator("#lists section:visible")).toHaveCount(1); await expect(page.locator("#lists section:visible h2")).toContainText(String(shown - 1));
+  await page.focus("#year"); await page.keyboard.press("ArrowRight"); await expect(page.locator("#shown")).toHaveText(String(shown)); expect(bad).toEqual([]);
 });
 
 test("map page without scripts still lists every year", async ({ browser, baseURL }) => {
   const c = await browser.newContext({ javaScriptEnabled: false, baseURL }), page = await c.newPage(); await page.goto("en/map/");
-  await expect(page.locator("#lists section")).toHaveCount(read("history.json").seasons.length); await expect(page.locator("#lists section").last()).toBeVisible(); await c.close();
+  await expect(page.locator("#lists section")).toHaveCount(seasons.length); await expect(page.locator("#lists section").last()).toBeVisible(); await c.close();
 });
 
 test("works offline after one visit, and is honest about pages it does not have", async ({ page, context }) => {

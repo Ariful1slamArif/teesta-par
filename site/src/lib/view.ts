@@ -1,7 +1,7 @@
 /** Before/after drawings of one union, from the yearly river edges. One unit = 10 m. */
 import fs from "node:fs";
 import path from "node:path";
-import { areas, edges, latest, openEdge, type Union } from "./data";
+import { edges, lostAreas, openEdge, shown, type Union } from "./data";
 
 type P = [number, number];
 const KY = 11077, KX = 11132 * Math.cos((25.8 * Math.PI) / 180), W = 88.8, N = 26.4;
@@ -52,12 +52,12 @@ const lines = (year: number) => memo.get(year) ?? memo.set(year, outline(year).f
 
 export interface View { box: [number, number, number]; before: string; now: string; beforeWater: string; nowWater: string; lost: string; border: string }
 export function view(u: Union): View {
-  const mine = areas.filter((a) => a.properties.union === u.id && a.properties.status === "confirmed").flatMap((a) => ringsOf(a.geometry).map((r) => r.map(xy)));
+  const mine = lostAreas.filter((a) => a.properties.union === u.id).flatMap((a) => ringsOf(a.geometry).map((r) => r.map(xy)));
   const own = ringsOf(shapes.find((f) => f.properties.id === u.id).geometry).map((r) => r.map(xy));
   // No loss: look at the part of the union closest to the river.
   let close: P[] = [];
   if (!mine.length) {
-    let best = Infinity; const bank = lines(latest.season).flat(), centre = xy(u.center);
+    let best = Infinity; const bank = lines(shown).flat(), centre = xy(u.center);
     for (const p of own.flat()) for (const q of bank) { const d = Math.hypot(p[0] - q[0], p[1] - q[1]) + 0.05 * Math.hypot(p[0] - centre[0], p[1] - centre[1]); if (d < best) [best, close] = [d, [p, q]]; }
     const [a, b] = close[0]; close = [close[0], close[1], [a - 280, b - 280], [a + 280, b + 280]];
   }
@@ -65,8 +65,8 @@ export function view(u: Union): View {
   const [a, b, c, d] = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
   const size = Math.round(Math.max(400, Math.max(c - a, d - b) * 1.25)), box: View["box"] = [Math.round((a + c - size) / 2), Math.round((b + d - size) / 2), size];
   const gap = size / 160;
-  return { box, before: sew(latest.season - 1, box, gap), now: sew(latest.season, box, gap),
-    beforeWater: draw(outline(latest.season - 1).map((r) => r.map(xy)), box, gap), nowWater: draw(outline(latest.season).map((r) => r.map(xy)), box, gap), lost: draw(mine, box, gap / 3), border: draw(own, box, gap) };
+  return { box, before: sew(shown - 1, box, gap), now: sew(shown, box, gap),
+    beforeWater: draw(outline(shown - 1).map((r) => r.map(xy)), box, gap), nowWater: draw(outline(shown).map((r) => r.map(xy)), box, gap), lost: draw(mine, box, gap / 3), border: draw(own, box, gap) };
 }
 /** Round scale bar that fits about a third of the drawing: [length in units, km]. */
 export const bar = (size: number): [number, number] => { const km = size >= 1500 ? 5 : size >= 700 ? 2 : 1; return [km * 100, km]; };
