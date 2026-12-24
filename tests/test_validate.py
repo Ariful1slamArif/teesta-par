@@ -20,6 +20,7 @@ def good():
                                 smallest_area_ha=.5, pixel_m=10, thresholds_db={"dry2026": -13.0}, source="s"),
             "unions.json": dict(schema=1, latest_image="2026-12-16", unions=[u]),
             "history.json": dict(schema=1, method="m", first_season=2023, seasons=[season(y, ONE) for y in (2023, 2024, 2025, 2026)]),
+            "edges.geojson": dict(type="FeatureCollection", features=[dict(type="Feature", properties=dict(year=2026, images=["2026-11-10"]), geometry=dict(type="MultiLineString", coordinates=[[[89, 25], [89.1, 25.1]]]))]),
             "areas.geojson": dict(type="FeatureCollection", features=[f])}))   # no shared objects
 
 

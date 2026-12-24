@@ -4,7 +4,7 @@ import geopandas as gpd, numpy as np
 from rasterio.features import geometry_mask, shapes
 from rasterio.windows import from_bounds
 from shapely.geometry import mapping, shape
-from . import change as X, config as C, grid, passes as P, validate
+from . import change as X, config as C, edges, grid, passes as P, validate
 
 
 def full(vec, dtype=None):
@@ -192,7 +192,7 @@ def run(today=None, out=C.OUT, download=True):
                   confirmed=totals(done), watch=totals(w), smallest_area_ha=C.MIN_PATCH_PX / 100, pixel_m=C.RES,
                   thresholds_db=dict(sorted(r.threshold.items())),
                   source="Copernicus Sentinel-1, RTC by Microsoft Planetary Computer")
-    files = {"latest.json": latest, "areas.geojson": geojson(done + w), "history.json": dict(schema=1, method=C.METHOD, first_season=history[0]["season"], seasons=history),
+    files = {"latest.json": latest, "areas.geojson": geojson(done + w), "edges.geojson": edges.collection(r, now), "history.json": dict(schema=1, method=C.METHOD, first_season=history[0]["season"], seasons=history),
              "unions.json": dict(schema=1, latest_image=last, unions=unions)}
     files |= {f"areas/{y}.geojson": geojson([p | {"under_water_since": None} for p in rows]) for y, rows in by_year.items() if y != now}
     publish(files, out)

@@ -23,7 +23,7 @@ def need(ok, message):
 
 def check(folder, previous=None):
     folder = Path(folder); d = {}
-    files = {n: n.split(".")[0] for n in ("latest.json", "unions.json", "history.json", "areas.geojson")}
+    files = {n: n.split(".")[0] for n in ("latest.json", "unions.json", "history.json", "areas.geojson", "edges.geojson")}
     files |= {f"areas/{f.name}": "areas" for f in sorted((folder / "areas").glob("*.geojson"))}
     for name, schema in files.items():
         need((folder / name).exists(), f"{name} is missing")
