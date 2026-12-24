@@ -22,3 +22,4 @@ data/cache/
 BUILD_PROMPT*.md
 test-results/
 playwright-report/
+labelling/

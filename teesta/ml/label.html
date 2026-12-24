@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Teesta Par: correct the test tiles</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#F6F8FC;color:#141D47}
+main{display:grid;grid-template-columns:auto minmax(280px,1fr);gap:24px;padding:16px 24px;align-items:start}
+.stage{position:relative;width:min(84vh,62vw);aspect-ratio:1;touch-action:none;cursor:none;border:2px dashed #1F2F70}
+canvas{position:absolute;inset:0;width:100%;height:100%} h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;margin:18px 0 6px} p{margin:0 0 8px;max-width:46ch}
+button{font:inherit;padding:8px 12px;border:2px solid #1F2F70;background:#fff;color:#141D47;cursor:pointer;margin:0 6px 6px 0} button[aria-pressed=true],button.go{background:#1F2F70;color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid #FFBF2E;outline-offset:2px} kbd{font:13px ui-monospace,monospace;border:1px solid #9DAEE3;padding:0 4px;background:#fff;color:#141D47}
+#dots{display:flex;flex-wrap:wrap;gap:4px} #dots button{width:34px;height:30px;padding:0;margin:0;font-size:13px} #dots .done{background:#9DAEE3} #dots [aria-current]{outline:3px solid #C2183F}
+@media(max-width:900px){main{grid-template-columns:1fr}.stage{width:100%}}
+</style>
+<main><div><div class="stage" id="stage"><canvas id="pic"></canvas><canvas id="mark"></canvas><canvas id="cur"></canvas></div><p id="info" style="margin-top:8px"></p></div>
+<div><h1>Correct the test tiles</h1>
+<p>The white line is the computer's guess at the water's edge. Fix it where it is wrong, then press Done. Judge from the optical pictures; the radar is only a hint.</p>
+<h2>Picture</h2><div id="views"><button data-v="0">Natural colour <kbd>1</kbd></button><button data-v="1">Water dark <kbd>2</kbd></button><button data-v="2">Radar <kbd>3</kbd></button><button id="line" aria-pressed="true">Show line <kbd>Space</kbd></button></div>
+<h2>Brush</h2><div id="tools"><button data-t="1">Water <kbd>W</kbd></button><button data-t="0">Land <kbd>L</kbd></button><button data-t="255">Cannot tell <kbd>C</kbd></button><button id="undo">Undo <kbd>Z</kbd></button><button id="reset">Start tile again</button></div>
+<label>Size <input id="size" type="range" min="1" max="21" step="2" value="5"> <kbd>[</kbd> <kbd>]</kbd></label>
+<h2>Tile</h2><div><button id="back">Back</button><button id="done" class="go">Done, next <kbd>Enter</kbd></button></div><div id="dots"></div>
+<h2>When finished</h2><p id="left"></p><button id="save" class="go">Save file</button><button id="load">Open a saved file</button><input id="file" type="file" accept=".json" hidden>
+<h2>What counts as water</h2><p>River channels, side channels and ponds with visible water. Wet or pale sand is land. Flooded rice fields are land: they have straight edges and lie away from the river. If a cloud, shadow or doubt hides it, use "Cannot tell".</p><p>Work is kept in this browser as you go. Save the file at the end.</p></div></main>
+<script>
+const TILES=/*TILES*/[],N=/*N*/128,S=6,KEY="teesta-test-tiles-1",$=i=>document.getElementById(i);
+const dec=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),enc=a=>btoa([...a].map(x=>String.fromCharCode(x)).join(""));
+let kept={};try{kept=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const T=TILES.map(t=>({...t,auto:dec(t.label),now:dec(kept[t.id]?.label||t.label),checked:!!kept[t.id]?.checked}));
+let at=Math.max(0,T.findIndex(t=>!t.checked)),view=0,tool=1,line=true,undo=[],img=[],last=null,pos=null;
+for(const c of ["pic","mark","cur"])$(c).width=$(c).height=N*S;
+const keep=()=>{const t=T[at];kept[t.id]={label:enc(t.now),checked:t.checked};try{localStorage.setItem(KEY,JSON.stringify(kept))}catch{$("left").textContent="This browser cannot keep your work. Press Save file often."}};
+function pic(){const g=$("pic").getContext("2d");g.imageSmoothingEnabled=true;g.imageSmoothingQuality="high";if(img[view]?.complete)g.drawImage(img[view],0,0,N*S,N*S)}
+function mark(){const g=$("mark").getContext("2d"),a=T[at].now;g.clearRect(0,0,N*S,N*S);if(!line)return;
+ g.fillStyle="rgba(255,191,46,.45)";for(let i=0;i<a.length;i++)if(a[i]===255)g.fillRect(i%N*S,(i/N|0)*S,S,S);
+ const p=new Path2D();for(let y=0;y<N;y++)for(let x=0;x<N;x++){const v=a[y*N+x]===1;if(x&&v!==(a[y*N+x-1]===1)){p.moveTo(x*S,y*S);p.lineTo(x*S,y*S+S)}if(y&&v!==(a[y*N-N+x]===1)){p.moveTo(x*S,y*S);p.lineTo(x*S+S,y*S)}}
+ g.strokeStyle="#141D47";g.lineWidth=4;g.stroke(p);g.strokeStyle="#fff";g.lineWidth=2;g.stroke(p)}
+function cur(){const g=$("cur").getContext("2d"),r=+$("size").value;g.clearRect(0,0,N*S,N*S);if(!pos)return;g.lineWidth=3;g.strokeStyle=tool===1?"#3FA9FF":tool?"#FFBF2E":"#C2183F";const h=(r-1)/2;g.strokeRect((pos[0]-h)*S,(pos[1]-h)*S,r*S,r*S)}
+function buttons(){document.querySelectorAll("[data-v]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===view));document.querySelectorAll("[data-t]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.t===tool));$("line").setAttribute("aria-pressed",line);
+ const n=T.filter(t=>t.checked).length;$("left").textContent=n<40?`${n} of ${T.length} done. At least 40 are needed.`:`${n} of ${T.length} done. You can save the file now.`;
+ [...$("dots").children].forEach((b,i)=>{b.className=T[i].checked?"done":"";i===at?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current")});$("info").textContent=`Tile ${at+1} of ${T.length}. Optical image ${T[at].date}, radar ${T[at].radar_date}. ${(N/100).toFixed(2)} km across, north is up.`}
+function go(i){at=(i+T.length)%T.length;undo=[];img=T[at].views.map(v=>{const m=new Image;m.onload=pic;m.src="data:image/png;base64,"+v;return m});mark();buttons()}
+const spot=e=>{const r=$("stage").getBoundingClientRect();return[Math.floor((e.clientX-r.left)/r.width*N),Math.floor((e.clientY-r.top)/r.height*N)]};
+function dab(p,q){const h=(+$("size").value-1)/2,a=T[at].now,n=Math.max(1,Math.abs(q[0]-p[0]),Math.abs(q[1]-p[1]));for(let k=0;k<=n;k++){const X=Math.round(p[0]+(q[0]-p[0])*k/n),Y=Math.round(p[1]+(q[1]-p[1])*k/n);for(let y=Math.max(0,Y-h);y<=Math.min(N-1,Y+h);y++)for(let x=Math.max(0,X-h);x<=Math.min(N-1,X+h);x++)a[y*N+x]=tool}}
+$("stage").addEventListener("pointerdown",e=>{if(e.button)return;$("stage").setPointerCapture(e.pointerId);undo.push(T[at].now.slice());if(undo.length>60)undo.shift();last=spot(e);dab(last,last);mark()});
+$("stage").addEventListener("pointermove",e=>{pos=spot(e);if(last){dab(last,pos);last=pos;mark()}cur()});
+for(const n of ["pointerup","pointercancel"])$("stage").addEventListener(n,()=>{if(last){last=null;keep()}});$("stage").addEventListener("pointerleave",()=>{pos=null;cur()});
+const act={v:b=>{view=+b.dataset.v;pic()},t:b=>{tool=+b.dataset.t}};
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{act.v(b);buttons()});document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{act.t(b);buttons()});
+$("line").onclick=()=>{line=!line;mark();buttons()};$("undo").onclick=()=>{if(undo.length){T[at].now=undo.pop();mark();keep()}};
+$("reset").onclick=()=>{undo.push(T[at].now.slice());T[at].now=T[at].auto.slice();T[at].checked=false;mark();keep();buttons()};
+$("back").onclick=()=>go(at-1);$("done").onclick=()=>{T[at].checked=true;keep();go(at+1)};
+T.forEach((t,i)=>{const b=document.createElement("button");b.textContent=i+1;b.setAttribute("aria-label",`Tile ${i+1}`);b.onclick=()=>go(i);$("dots").append(b)});
+$("save").onclick=()=>{const o={version:1,tiles:T.map(t=>({id:t.id,checked:t.checked,changed:t.now.reduce((n,v,i)=>n+(v!==t.auto[i]),0),label:enc(t.now)}))},a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(o)],{type:"application/json"}));a.download="teesta-test-tiles.json";a.click()};
+$("load").onclick=()=>$("file").click();$("file").onchange=async e=>{try{for(const g of JSON.parse(await e.target.files[0].text()).tiles){const i=T.findIndex(t=>t.id===g.id);if(i<0)continue;at=i;T[i].now=dec(g.label);T[i].checked=g.checked;keep()}go(0)}catch{alert("That file could not be read.")}};
+addEventListener("keydown",e=>{if(e.target.tagName==="INPUT"&&e.key.startsWith("Arrow"))return;const k=e.key.toLowerCase(),c={1:'[data-v="0"]',2:'[data-v="1"]',3:'[data-v="2"]'," ":"#line",w:'[data-t="1"]',l:'[data-t="0"]',c:'[data-t="255"]',z:"#undo",enter:"#done"}[k];
+ if(k==="["||k==="]"){$("size").value=+$("size").value+(k==="]"?2:-2);cur();return}if(c&&!e.repeat){e.preventDefault();document.activeElement?.blur();document.querySelector(c).click();cur()}});
+go(at);
+</script></html>
