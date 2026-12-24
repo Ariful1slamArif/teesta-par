@@ -1,0 +1,46 @@
+# Teesta Par (তিস্তা পাড়)
+
+**Live site: https://ariful1slamarif.github.io/teesta-par/**
+
+Every monsoon the Teesta river in northern Bangladesh takes farmland and homes. This free, Bangla-first site shows where, union by union, from Sentinel-1 satellite radar. It is a student project and a monitor, not an official warning.
+
+## What works today
+
+- 52 unions, monsoons 2018 to 2026, latest image 16 December 2026
+- A simple method: river water is dark to radar, and land that is still river after the flood has gone is counted as lost
+- Search in Bangla or English, before/after drawings, a map with a year slider, share pictures, offline use
+
+## How well it does
+
+Checked against Sentinel-2 optical images for 2026:
+
+| | |
+|---|---|
+| Erosion patches that Sentinel-2 also shows | 231 of 237 (97.5%) |
+| Share of the river's new area that is found | about 51% |
+| Known miss | houses reported lost in Pirgachha, September 2026 |
+
+Losses under 0.5 ha are not shown. Nothing has been checked on the ground. Building counts are estimates from maps made before the erosion. More in [docs/PHASE1.md](docs/PHASE1.md).
+
+Not done yet: a trained model, a backtest against news reports, and automatic updates. The data is refreshed by hand for now.
+
+## Run it
+
+```
+pip install -r requirements.txt -r requirements-dev.txt
+python -m teesta.build          # radar images to data/out (first run downloads a lot)
+cd site && npm ci && npx playwright install chromium
+npm run build && npm run preview
+```
+
+Tests: `python -m pytest`, and `npm test` inside `site/`.
+
+## Data credits
+
+- Contains modified Copernicus Sentinel data 2017-2026, through Microsoft Planetary Computer
+- Union boundaries: BBS and OCHA, through geoBoundaries (CC BY 3.0 IGO). Bangla names: Nuhil Mehdy
+- Roads and water: © OpenStreetMap contributors (ODbL), through Protomaps
+- Buildings: Overture Maps Foundation (ODbL), including OpenStreetMap, Google Open Buildings and Microsoft
+- Fonts: Anek Bangla and Hind Siliguri (SIL Open Font License)
+
+Code is under the [MIT licence](LICENSE). The data keeps its own licences.

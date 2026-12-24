@@ -3,7 +3,7 @@
 Free, Bangla-first static site showing where the Teesta is eating into land, from Sentinel-1 radar.
 First user: a family near the river, on a cheap phone with slow internet. When needs conflict, they win.
 
-**Current phase: 2. Home page built and waiting for design approval. Not public, not pushed.
+**Current phase: 2. Design approved by Ariful on 24 Dec 2026. Site public at https://ariful1slamarif.github.io/teesta-par/.
 
 ## Rules that never bend
 - No fake data: no invented sites, counts, accuracy, users or quotes. Missing data gets an honest empty state. Synthetic data only inside tests.
@@ -36,11 +36,17 @@ First user: a family near the river, on a cheap phone with slow internet. When n
 - Windows: keep the virtual environment in a short path, or pip fails on the 260-character limit
 
 Website, from `site/` (run the pipeline first, the site reads `data/out`):
-- `npm ci`, `npx astro build`, `npx astro preview`; `npx playwright test` needs a build first
+- `npm ci`, `npm run build` (also draws the share pictures with a browser), `npm run preview`; `npm test` needs a build first
+- Pushing to `main` runs `.github/workflows/site.yml`: tests, then deploy
 - `node tools/shots.mjs` takes screenshots at 360 and 1280 px (`MOTION=1` for the opening animation)
 - `python tools/fonts.py` rebuilds the fonts. Never drop "unused" glyphs: it breaks Bangla conjuncts.
 - All text is in `site/src/text/bn.json` and `en.json`. Astro stays on 6: version 7 needs a newer Node than this PC has.
 - `npm run check` (astro check) crashes in the language server; not solved yet.
+
+- `python -m teesta.basemap YYYYMMDD` and `python -m teesta.buildings RELEASE` refresh the base map and building points (rarely needed)
+- Never stitch the border of our study area as a river edge: use `openEdge()` in `site/src/lib/data.ts`.
+- Contacts are in `data/contacts.json`. Only 999 and 333 were confirmed on official pages; 1090 was not.
+- Waiting for Ariful: public email for "Report a mistake", and whether 1 bigha = 33 decimals is right locally.
 
 ## Facts checked (24 Dec 2026)
 - Phase 0 reads Sentinel-1 RTC and Sentinel-2 L2A from Microsoft Planetary Computer, which needs no account. Earth Engine is not set up yet.
