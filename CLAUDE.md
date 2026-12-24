@@ -3,7 +3,7 @@
 Free, Bangla-first static site showing where the Teesta is eating into land, from Sentinel-1 radar.
 First user: a family near the river, on a cheap phone with slow internet. When needs conflict, they win.
 
-**Current phase: 2. Design approved by Ariful on 24 Dec 2026. Site public at https://ariful1slamarif.github.io/teesta-par/.
+**Current phase: 5 (automatic updates).** Design approved by Ariful on 24 Dec 2026. Site public at https://ariful1slamarif.github.io/teesta-par/.
 
 ## Rules that never bend
 - No fake data: no invented sites, counts, accuracy, users or quotes. Missing data gets an honest empty state. Synthetic data only inside tests.
@@ -74,3 +74,10 @@ Do not go back to plain Otsu: this river has three groups (water, sand, plants) 
 ## Phase 4 outcome
 Results and limits: `docs/PHASE4.md`. Tuning kept every setting. "Watch" marks most unions in the monsoon and is close to chance: never present it as detection or prediction.
 Public accuracy numbers come from `data/accuracy.json` and `data/backtest.json`; do not go back to 231 of 237. 2026 is no longer blind: any new "watch" rule must be tuned on 2024-2025 and tested on 2027.
+
+## Phase 5 outcome
+`.github/workflows/update.yml` runs `python -m teesta.update` daily, commits `data/out` and starts `site.yml`. Guide: `docs/UPDATES.md`.
+- The site must work in every season. To test another one: `TEESTA_OUT=cache/junk/out-2026-07-13 npm run build` (a folder under `data/`, made with `build.run("2026-07-13", folder, download=False)`), then `npx playwright test` with the same variable.
+- From April to mid November there is no final result for the current year: the site shows last year (`shown`) plus "Under water: flood or erosion" (state name in the data: `watch`).
+- January to March: rice fields look like water, so new loss is not looked for (`compared_image` stays in December).
+- Finished years are cached in `data/cache/years`. Change `METHOD` in `config.py` whenever the method changes, or old results are reused.
