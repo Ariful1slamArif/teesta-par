@@ -13,7 +13,11 @@ for (const [name, w, h, p] of [["bn-360", 360, 740, "/"], ["bn-1280", 1280, 800,
   const c = await b.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: w < 500 ? 2 : 1, reducedMotion: process.env.MOTION ? "no-preference" : "reduce" }), pg = await c.newPage();
   const bad = []; pg.on("console", (m) => m.type() === "error" && bad.push(m.text())); pg.on("requestfailed", (r) => bad.push(r.url())); pg.on("response", (r) => r.status() >= 400 && bad.push(r.status() + r.url()));
   await pg.goto(url + p, { waitUntil: "networkidle" }); await pg.evaluate(() => document.fonts.ready);
-  if (process.env.MOTION) { await pg.reload(); for (const ms of [900, 3500]) { await pg.waitForTimeout(ms); await pg.screenshot({ path: `${out}/${name}-motion-${ms}.png` }); } await c.close(); continue; }
+  if (process.env.MOTION) { // hold the opening animation at fixed moments, so slow computers show the same picture
+    for (const ms of [0, 1200, 3200]) {
+      const n = await pg.evaluate((t) => { const a = document.getAnimations(); a.forEach((x) => { x.pause(); x.currentTime = t; }); return a.length; }, ms);
+      await pg.screenshot({ path: `${out}/${name}-motion-${ms}.png` }); console.log(name, ms, "animations", n);
+    } await c.close(); continue; }
   const over = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   await pg.screenshot({ path: `${out}/${name}.png` }); await pg.screenshot({ path: `${out}/${name}-full.png`, fullPage: true });
   console.log(name, "overflow px", over, "problems", bad); await c.close();

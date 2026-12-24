@@ -12,7 +12,7 @@ const crop = { wide: { x: 3240, y: 560 }, tall: { x: 1610, y: 1100 } } as const;
     <defs>
       <pattern id="satin" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 4.500H9" stroke="#FF7A8A" stroke-width="6.2" /></pattern>
       <mask id="sew" maskUnits="userSpaceOnUse" x="-60" y="-60" width="4120" height="2520">
-        {now.d.map((d) => <path class="needle" pathLength="1" d={d} />)}
+        <path class="needle" pathLength="1" d="M-60-60L700 450L1700 420L2250 950L2750 1380L3250 1600L3800 2400" />
       </mask>
       <g id="stretch">
         <g class="past">{past.map((l) => <path d={l.d.join("")} />)}</g>

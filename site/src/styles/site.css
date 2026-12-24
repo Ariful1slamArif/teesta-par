@@ -43,9 +43,9 @@ main :focus-visible { outline-color: var(--deep); }
 .lost { fill: url(#satin); stroke: var(--alta); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
 .name { fill: #fff; font: 400 48px var(--text); paint-order: stroke; stroke: var(--neel); stroke-width: 14px; stroke-linejoin: round; }
 .scale path { stroke: #fff; stroke-width: 2; fill: none; vector-effect: non-scaling-stroke; }
-.needle { stroke: #fff; stroke-width: 130; stroke-dasharray: 1 1; stroke-dashoffset: 0; }
+.needle { stroke: #fff; stroke-width: 1000; stroke-linecap: butt; stroke-dasharray: 1 1; stroke-dashoffset: 0; }
 @media (prefers-reduced-motion: no-preference) {
-  .needle { animation: sew 3.2s cubic-bezier(.35, 0, .3, 1) both; }
+  .needle { animation: sew 3.2s cubic-bezier(.3, .3, .5, 1) both; }
   @keyframes sew { from { stroke-dashoffset: 1; } }
 }
 figcaption { padding: .5rem var(--edge) 0; font-size: .95rem; line-height: 1.45; }
