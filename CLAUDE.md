@@ -70,3 +70,7 @@ GO, approved. Details and limits: `phase0/REPORT.md`. Carry into Phase 1:
 ## Phase 1 outcome
 Results and limits: `docs/PHASE1.md`. The pipeline reads Planetary Computer, not Earth Engine.
 Do not go back to plain Otsu: this river has three groups (water, sand, plants) and Otsu counts sand as water.
+
+## Phase 4 outcome
+Results and limits: `docs/PHASE4.md`. Tuning kept every setting. "Watch" marks most unions in the monsoon and is close to chance: never present it as detection or prediction.
+Public accuracy numbers come from `data/accuracy.json` and `data/backtest.json`; do not go back to 231 of 237. 2026 is no longer blind: any new "watch" rule must be tuned on 2024-2025 and tested on 2027.

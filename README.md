@@ -16,15 +16,20 @@ Checked against Sentinel-2 optical images for 2026:
 
 | | |
 |---|---|
-| Erosion patches that Sentinel-2 also shows | 231 of 237 (97.5%) |
-| Share of the river's new area that is found | about 51% |
+| Erosion patches where Sentinel-2 shows river now | 329 of 329 |
+| ... and also land there a year before | 282 of 329 (86%) |
+| Unions in the news that were confirmed after the monsoon | 11 of 11, but so were 37 of all 52 |
+| "Watch" area in the monsoon that became river | 18% |
+| Share of the river's new area that is found | about 54% |
 | Known miss | houses reported lost in Pirgachha, September 2026 |
 
 Losses under 0.5 ha are not shown. Nothing has been checked on the ground. Building counts are estimates from maps made before the erosion. More in [docs/PHASE1.md](docs/PHASE1.md).
 
 **Trained model: not live.** A small U-Net finds more water in a single radar image than the simple method (F1 0.86 against 0.71 on 1,511 test tiles). Those tiles were labelled automatically from Sentinel-2 and not checked by hand, and on Sentinel-1D, the satellite in use now, the model marks more false water (precision 0.90 against 0.95). So the simple method stays. Details in [docs/PHASE3.md](docs/PHASE3.md).
 
-Not done yet: test tiles corrected by hand, a backtest against news reports, and automatic updates. The data is refreshed by hand for now.
+**Replay of 2026.** Run image by image with only what was known each day, the site had a mark in 9 of 11 unions on the day the news reported losses. That is close to the 7.5 expected by chance, because up to 41 of 52 unions were on "watch" at once. "Watch" is weak evidence. Details in [docs/PHASE4.md](docs/PHASE4.md).
+
+Not done yet: test tiles corrected by hand, and automatic updates. The data is refreshed by hand for now.
 
 ## Run it
 

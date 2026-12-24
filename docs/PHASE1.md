@@ -14,7 +14,7 @@ Watch = the same in the last two passes before that. Cannot tell = over 20% of a
 | Radar water that is water | 53% | 93% |
 | Water that radar finds | 97% | 82% |
 
-- 231 of 237 confirmed patches (97.5%) are at least half confirmed by Sentinel-2 as land a year ago and water now.
+- (Replaced by a whole-river check in PHASE4.md.) 231 of 237 confirmed patches (97.5%) are at least half confirmed by Sentinel-2 as land a year ago and water now.
 - Radar patches cover 51% of the new river Sentinel-2 sees. Part of this is by design (land that was water in a recent dry season is left out); the split is not measured.
 - The offset was fitted on 2025 only. The 2026 figures were visible while methods were being compared, so this is not a blind test. Phase 4 is.
 - Seasons before 2025 are not checked against Sentinel-2.
