@@ -1,0 +1,70 @@
+name: Daily update
+# Looks for a new satellite image once a day. If there is one: rebuild, check, commit the data, then start the Site workflow.
+# If anything fails, nothing is committed, so the site keeps its last good data, and an issue is opened.
+on:
+  schedule: [{ cron: "23 3 * * *" }]     # 09:23 in Bangladesh; an odd minute avoids the busy start of the hour
+  workflow_dispatch:
+    inputs:
+      force: { description: "Rebuild even if there is no new image", type: boolean, default: false }
+permissions: { contents: read }
+concurrency: { group: daily-update, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions: { contents: write, actions: write }
+    outputs: { old: "${{ steps.run.outputs.old }}", image: "${{ steps.run.outputs.image }}", age: "${{ steps.run.outputs.age }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: "requirements*.txt" }
+      - run: pip install -r requirements.txt
+      - id: cache
+        uses: actions/cache/restore@v6
+        with:
+          path: |
+            data/cache/passes
+            data/cache/water
+            data/cache/years
+          key: river-${{ github.run_id }}
+          restore-keys: river-
+      - id: run
+        env: { FORCE: "${{ inputs.force }}" }
+        run: python -m teesta.update $([ "$FORCE" = "true" ] && echo --force)
+      - if: steps.run.outputs.changed == 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            data/cache/passes
+            data/cache/water
+            data/cache/years
+          key: river-${{ github.run_id }}
+      - name: Publish the new data
+        if: steps.run.outputs.changed == 'true'
+        env: { GH_TOKEN: "${{ github.token }}", IMAGE: "${{ steps.run.outputs.image }}" }
+        run: |
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add data/out
+          git diff --cached --quiet && exit 0
+          git commit -m "Add the satellite image of $IMAGE"
+          git push
+          gh workflow run site.yml --ref main      # a push made with this token does not start other workflows
+  alert:
+    needs: update
+    if: always() && (needs.update.result != 'success' || needs.update.outputs.old == 'true')
+    runs-on: ubuntu-latest
+    permissions: { contents: read, issues: write }
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ needs.update.result }}
+          IMAGE: ${{ needs.update.outputs.image }}
+          AGE: ${{ needs.update.outputs.age }}
+        run: |
+          if [ "$RESULT" = "success" ]; then
+            bash .github/alert.sh "No new satellite image" "The newest image is from $IMAGE, $AGE days ago. The site now tells visitors that its data is old. Usually this means the satellite or Planetary Computer is late. Nothing to do unless it lasts."
+          else
+            bash .github/alert.sh "The daily update failed" "The site still shows its last good data. The log below says which step failed."
+          fi

@@ -40,3 +40,12 @@ jobs:
     steps:
       - id: pages
         uses: actions/deploy-pages@v5
+  alert:      # after an automatic update nobody is watching, so a failed deploy must be reported
+    needs: [pipeline, site, deploy]
+    if: failure() && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: read, issues: write }
+    steps:
+      - uses: actions/checkout@v7
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash .github/alert.sh "The site could not be published" "The new data is saved, but the site was not published. Visitors still see the last good version."
