@@ -18,6 +18,13 @@ test("a union page shows its state, date, drawing, years and share links", async
   const r = await request.get(`http://localhost:4321${image}`); expect(r.ok()).toBe(true); expect(r.headers()["content-type"]).toBe("image/png"); expect((await r.body()).length).toBeLessThan(300_000);
 });
 
+test("the accuracy page publishes the replay, misses and weak spots included", async ({ page }) => {
+  const b = JSON.parse(fs.readFileSync("../data/backtest.json", "utf8"));
+  await page.goto("en/accuracy/"); await expect(page.locator(".news li")).toHaveCount(b.of);
+  for (const s of ["Pirgachha", `up to 41 of ${b.unions} unions`, "right by chance", "not a prediction", "45 days after it", "Nobody has checked"]) await expect(page.locator("main")).toContainText(s);
+  await expect(page.locator(".news li").first()).toContainText(/after the news/); await expect(page.locator("footer")).toContainText("Made by Ariful Islam");
+});
+
 test("a place with no change says so with the date, and claims nothing more", async ({ page }) => {
   await page.goto(`place/${calm.id}/`);
   await expect(page.locator(".about")).toContainText("তারিখের ছবিতে কোনো বদল দেখা যায়নি"); await expect(page.locator("main")).not.toContainText("২০০ মিটারের");

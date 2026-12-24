@@ -8,6 +8,9 @@
   "h1": "Where is the bank breaking now?",
   "summary": "In the {year} monsoon, land went into the river in {n} of the {all} unions along the Teesta.",
   "latestImage": "Latest image: {date}",
+  "maker": "Made by Ariful Islam, a student in Bangladesh.",
+  "makerGit": "Ariful on GitHub",
+  "makerCode": "Code of this site",
   "notOfficial": "This is a student project, not an official warning. Follow the Water Development Board and local authorities.",
   "stale": "This data is old. The last image is from {date}. We do not know what has happened since.",
   "searchLabel": "Type a union or upazila name",
@@ -42,10 +45,10 @@
   "sandMeans": "Sandbar: under water at some time in those 3 years.",
   "accTitle": "How accurate is this?",
   "acc": [
-    "Most of what is shown is right. We compared {checked} places from {year} with images from a different satellite. {ok} matched.",
-    "But a lot is missed. We catch only about half of the river's new area.",
+    "Most of what is shown is right. We compared all {checked} places from {year} with images from a different satellite. {ok} matched.",
+    "But a lot is missed. We catch about {share} percent of the river's new area.",
     "A collapse smaller than about half a hectare does not show in the images. A place can be losing land even if it is not on the list.",
-    "In September the news reported houses lost in Pirgachha. Our images did not catch that."
+    "In the monsoon, “Watch” is not proof of erosion. In {year} most unions had it at some time, and most of that land did not become river."
   ],
   "states": {
     "confirmed": "Confirmed erosion",
@@ -159,7 +162,7 @@
   "accPage": [
     {
       "h": "What matched",
-      "p": "We compared {checked} erosion places from {year} with ordinary pictures from the Sentinel-2 satellite. In {ok} of them the loss was really there."
+      "p": "We compared all {checked} erosion places from {year} with ordinary pictures from the Sentinel-2 satellite. The river is there now in {water} of them. In {ok}, the pictures also show land a year before. In the other {rest} we cannot be sure the loss is new."
     },
     {
       "h": "What we miss",
@@ -170,13 +173,37 @@
       "p": "We do not show anything smaller than about half a hectare. One house falling into the river may not appear here."
     },
     {
+      "h": "“Watch” is not proof",
+      "p": "We went through {year} again, image by image, using only what was known on each day. In the monsoon, up to {most} of {all} unions had “Watch” at the same time. Only about {became} percent of that area became river. Much of the rest was probably flood."
+    },
+    {
+      "h": "Compared with the news",
+      "p": "We found news of land or homes lost to the Teesta in {of} unions in {year}. On the day of the news, {onday} of them had a mark. But so many unions were marked that about {chance} would be right by chance. After the water went down, all {of} were confirmed, and so were {conf} of all {all} unions."
+    },
+    {
       "h": "A known miss",
-      "p": "In September the news reported houses lost in Pirgachha. Our images did not catch that."
+      "p": "In September the news reported houses lost in Pirgachha. After the monsoon our images did not confirm erosion in its two unions by the river."
+    },
+    {
+      "h": "Erosion without news",
+      "p": "{quiet} unions have confirmed erosion, but we found no news about them. Sentinel-2 agrees in {backed} of them. News we did not find may still exist."
     },
     {
       "h": "Not checked yet",
-      "p": "Nobody has checked these results on the ground. We have also not yet compared the dates with news reports. When we do, the results will go here, misses included."
+      "p": "Nobody has checked these results on the ground. The Sentinel-2 comparison is done by computer, not by hand."
     }
   ],
-  "km": "km"
+  "km": "km",
+  "newsTitle": "The {of} unions in the news",
+  "newsNote": "A mark anywhere in the union counts, even far from the place in the news. Days are counted from the date of the satellite image. A mark before the news is not a prediction, because most unions were marked at that time.",
+  "newsLost": "In the news on {date}:",
+  "newsBefore": "Marked since {date}, {n} days before the news.",
+  "newsAfter": "First marked on {date}, {n} days after the news.",
+  "newsDay": {
+    "watch": "On the day of the news: “Watch”.",
+    "confirmed": "On the day of the news: confirmed.",
+    "cannot_tell": "On the day of the news the image could not show it.",
+    "no_change_seen": "On the day of the news: no change seen."
+  },
+  "newsLate": "The first loss was on {date}. The mark came {n} days after it."
 }

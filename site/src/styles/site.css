@@ -117,6 +117,8 @@ main p a, main .links a, footer a { text-underline-offset: .3em; text-decoration
 .read h2 { font-size: 1.3rem; margin-top: 1.8rem; }
 .links { margin: .5rem 0 1rem; }
 footer nav ul { display: flex; flex-wrap: wrap; gap: 0 1.8rem; border-top: 2px dashed var(--thread); padding: .8rem 0; }
+.news { list-style: none; padding: 0; } .news li { border-top: 2px dashed var(--thread); padding: .8rem 0; } .news h3 { margin: 0; font-size: 1.15rem; } .news h3 span { font-weight: 400; font-size: 1rem; }
+.maker a { margin-inline-start: 1rem; }
 footer [aria-current] { text-decoration: none; }
 
 .place { padding-bottom: 2.4rem; }

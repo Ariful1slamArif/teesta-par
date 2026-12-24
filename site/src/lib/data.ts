@@ -23,6 +23,9 @@ export const seasons: { season: number; river: Totals; unions: Record<string, To
 export const areas: Area[] = read("out/areas.geojson").features;
 export const edges: { properties: { year: number }; geometry: { coordinates: number[][][] } }[] = read("out/edges.geojson").features;
 export const accuracy = read("accuracy.json");
+interface Reported { unions: string[]; lost_on: string; days_after_loss: number; published: string; outlet: string; url: string; first_marked: string; days_after_news: number; state_on_news_day: keyof Text["states"] }
+/** The replay of last season against dated news reports. */
+export const backtest: { reported: Reported[]; [k: string]: any } = read("backtest.json");
 
 /** The area we look at. Outside it we know nothing, so its border must never be drawn as a river edge. */
 export const corridor: number[][][] = JSON.parse(fs.readFileSync(path.join(root, "..", "config", "corridor.geojson"), "utf8")).features[0].geometry.coordinates;

@@ -4,7 +4,7 @@ import River from "./River.astro"; import Finder from "./Finder.astro"; import R
 import { accuracy, active, helpers, latest, quiet, unions, type Lang } from "../lib/data";
 const { lang } = Astro.props as { lang: Lang };
 const h = helpers(lang), { t } = h, date = h.date(latest.latest_image), year = h.year(latest.season), FIRST = 6;
-const known = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed) };
+const known = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed), share: h.num(Math.round(accuracy.share_of_new_river_found * 100)) };
 ---
 <Base lang={lang} title={t.title} description={t.description}>
   <div class="indigo hero cotton-free">

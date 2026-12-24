@@ -1,14 +1,21 @@
 ---
 import Base from "../layouts/Base.astro";
-import { accuracy, helpers, latest, type Lang } from "../lib/data";
+import { accuracy, backtest as b, helpers, unions, type Lang } from "../lib/data";
 const { lang, kind } = Astro.props as { lang: Lang; kind: "how" | "accuracy" };
 const h = helpers(lang), { t } = h, title = kind === "how" ? t.howTitle : t.accTitle;
-const v = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed), share: h.num(Math.round(accuracy.share_of_new_river_found * 100)) };
+const share = (n: number) => h.num(Math.round(n * 100));
+const v = { year: h.year(accuracy.season), checked: h.num(accuracy.patches_checked), ok: h.num(accuracy.patches_confirmed), water: h.num(accuracy.patches_water_now), rest: h.num(accuracy.patches_checked - accuracy.patches_confirmed), share: share(accuracy.share_of_new_river_found),
+  of: h.num(b.of), onday: h.num(b.marked_on_news_day), chance: h.num(Math.round(b.expected_by_chance)), all: h.num(b.unions), conf: h.num(b.confirmed_unions), became: share(b.watch_area_that_became_river), quiet: h.num(b.confirmed_without_news), backed: h.num(b.of_these_backed_by_sentinel2),
+  most: h.num(Math.max(...b.marked_each_pass.filter((d: any) => d.date < `${b.season}-11-20`).map((d: any) => d.marked))) };
 ---
 <Base lang={lang} title={`${title}: ${t.siteName}`} description={t.description} path={`${kind}/`}>
   <section class="read">
     <h1>{title}</h1>
     {(kind === "how" ? t.how : t.accPage).map((s) => <><h2>{s.h}</h2><p>{h.fill(s.p, v)}</p></>)}
+    {kind === "accuracy" && <><h2>{h.fill(t.newsTitle, v)}</h2><p>{t.newsNote}</p>
+    <ul class="news">{b.reported.map((r) => { const u = unions.find((x) => x.id === r.unions[0])!, n = r.days_after_news;
+      return <li><h3><a href={h.link(`place/${u.id}/`)}>{h.name(u)}</a> <span>{h.upazila(u)}</span></h3>
+        <p>{h.fill(t.newsLost, { date: h.date(r.published) })} <a href={r.url} lang="en">{r.outlet}</a><br />{h.fill(n > 0 ? t.newsAfter : t.newsBefore, { date: h.date(r.first_marked), n: h.num(Math.abs(n)) })}{r.days_after_loss > 0 && n < 0 && <><br />{h.fill(t.newsLate, { date: h.date(r.lost_on), n: h.num(r.days_after_loss) })}</>}<br />{t.newsDay[r.state_on_news_day]}</p></li>; })}</ul></>}
     <p><a href={h.link(kind === "how" ? "accuracy/" : "how/")}>{kind === "how" ? t.accTitle : t.howTitle}</a></p>
   </section>
 </Base>
