@@ -20,7 +20,7 @@ Watch = the same in the last two passes before that. Cannot tell = over 20% of a
 - Seasons before 2025 are not checked against Sentinel-2.
 
 ## Known limits
-- Dry-season cuts vary from -12.6 to -16.4 dB and are not checked against Sentinel-2. An error there hides change; it does not invent it.
+- Dry-season cuts vary from -12.6 to -16.4 dB and are not checked against Sentinel-2. A cut that is too high hides change. One that is too low can call wet ground land, but the Nov-Dec image must also show land.
 - "Long-standing" means land in every image of the previous 3 years. It does not mean farmed, built on or lived on.
 - 2018 and 2019 cannot be split into sandbar and long-standing land (record too short). Dry 2017 has 2 images and Nov-Dec 2023 has 3.
 - "Under water since" is the first pass after which a patch stays under water. During high water that is flood, not proof of the erosion date.
