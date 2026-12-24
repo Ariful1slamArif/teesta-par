@@ -20,7 +20,7 @@ COLL = "sentinel-1-rtc"
 READERS = 12
 GDAL = dict(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR", GDAL_HTTP_TIMEOUT="60", GDAL_HTTP_MULTIRANGE="YES",
             CPL_VSIL_CURL_CACHE_SIZE="67108864", GDAL_CACHEMAX=64)
-_tok, _lock = [None, 0.0], threading.Lock()
+_tok, _lock = {}, threading.Lock()
 
 
 def encode(power):
@@ -33,12 +33,12 @@ def decode(q):
     return np.where(q == 0, np.nan, (q.astype("f4") - 1) / 8 - 30)
 
 
-def token():
+def token(collection=COLL):
     with _lock:
-        if time.time() - _tok[1] > 1200:
-            r = requests.get(f"{API}/sas/v1/token/{COLL}", timeout=60); r.raise_for_status()
-            _tok[:] = r.json()["token"], time.time()
-        return _tok[0]
+        if time.time() - _tok.get(collection, ("", 0))[1] > 1200:
+            r = requests.get(f"{API}/sas/v1/token/{collection}", timeout=60); r.raise_for_status()
+            _tok[collection] = r.json()["token"], time.time()
+        return _tok[collection][0]
 
 
 def catalogue(start, end):
@@ -76,15 +76,15 @@ def path(date):
     return C.PASSES / f"{date}.npy"
 
 
-def read_river(s):
-    """Read each source block that touches the river exactly once, then align to our grid."""
-    t, h, w = grid.frame(); m = grid.mask(); bs = s.block_shapes[0][0]
+def read_blocks(s, convert, dtype):
+    """Read each source block that touches the river exactly once. Returns (pixels, transform) or None."""
+    bs = s.block_shapes[0][0]
     shape_ = transform_geom(C.CRS, s.crs, grid.corridor().__geo_interface__)
     hit = rasterize([shape_], ((s.height + bs - 1) // bs, (s.width + bs - 1) // bs),
                     transform=s.transform * Affine.scale(bs), all_touched=True, dtype="uint8")
-    if not hit.any(): return np.zeros((h, w), "uint8")
+    if not hit.any(): return None
     rows, cols = np.flatnonzero(hit.any(1)), np.flatnonzero(hit.any(0)); r0, c0 = rows[0] * bs, cols[0] * bs
-    src = np.zeros(((rows[-1] + 1) * bs - r0, (cols[-1] + 1) * bs - c0), "uint8")
+    src = np.zeros(((rows[-1] + 1) * bs - r0, (cols[-1] + 1) * bs - c0), dtype)
     todo, lock = [tuple(b) for b in np.argwhere(hit)], threading.Lock()
 
     def reader(first):  # each thread needs its own file handle
@@ -95,11 +95,19 @@ def read_river(s):
                     r, c = todo.pop()
                 y, x = int(r) * bs, int(c) * bs
                 win = Window(x, y, min(s.width - x, bs), min(s.height - y, bs))
-                q = encode(f.read(1, window=win, masked=True).astype("f4").filled(np.nan))
+                q = convert(f.read(1, window=win, masked=True))
                 src[y - r0:y - r0 + q.shape[0], x - c0:x - c0 + q.shape[1]] = q
     with ThreadPoolExecutor(READERS) as ex:
         for f in [ex.submit(reader, i == 0) for i in range(READERS)]: f.result()
-    st = s.transform * Affine.translation(c0, r0)
+    return src, s.transform * Affine.translation(c0, r0)
+
+
+def read_river(s):
+    """One radar frame on our grid."""
+    t, h, w = grid.frame(); m = grid.mask()
+    got = read_blocks(s, lambda a: encode(a.astype("f4").filled(np.nan)), "uint8")
+    if got is None: return np.zeros((h, w), "uint8")
+    src, st = got
     dx, dy = (t.c - st.c) / C.RES, (st.f - t.f) / C.RES
     out = np.zeros((h, w), "uint8")
     if s.crs == C.CRS and dx == int(dx) and dy == int(dy):
