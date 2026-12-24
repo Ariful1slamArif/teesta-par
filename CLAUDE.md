@@ -48,6 +48,11 @@ Website, from `site/` (run the pipeline first, the site reads `data/out`):
 - Contacts are in `data/contacts.json`. Only 999 and 333 were confirmed on official pages; 1090 was not.
 - Waiting for Ariful: public email for "Report a mistake", and whether 1 bigha = 33 decimals is right locally.
 
+Water model (Phase 3), `pip install -r requirements-ml.txt`:
+- `python -m teesta.ml.data` builds the tiles; `python -m teesta.ml.label make` writes the correction page; `label take FILE` stores Ariful's corrections
+- `python -m teesta.ml.pack` makes the zip for `notebooks/train_water_model.ipynb` (this PC has no GPU); put the returned files in `data/cache/ml/models/`
+- `python -m teesta.ml.test` compares with the simple method. The go-live rule is in `teesta/ml/score.py`, fixed before training: do not change it after seeing results. Never tune on test tiles.
+
 ## Facts checked (24 Dec 2026)
 - Phase 0 reads Sentinel-1 RTC and Sentinel-2 L2A from Microsoft Planetary Computer, which needs no account. Earth Engine is not set up yet.
 - At 89.55E 25.62N, every catalogued pass since July 2026 is Sentinel-1D: one per 12 days on each of tracks 114 and 150. No 1C pass found there.
