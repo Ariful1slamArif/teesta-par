@@ -1,0 +1,47 @@
+# Teesta Par (তিস্তা পাড়)
+
+Free, Bangla-first static site showing where the Teesta is eating into land, from Sentinel-1 radar.
+First user: a family near the river, on a cheap phone with slow internet. When needs conflict, they win.
+
+**Current phase: 1 (pipeline and simple baseline). Phase 0 GO approved by Ariful on 24 Dec 2026. Phase 2 stops for design approval.
+
+## Rules that never bend
+- No fake data: no invented sites, counts, accuracy, users or quotes. Missing data gets an honest empty state. Synthetic data only inside tests.
+- A monitor, not a warning system. Never write "safe", "no danger" or "নিরাপদ" about a place. Say "No change seen in the image of [date]" in both languages.
+- Every page shows the latest image date and: student project, not an official warning; follow the Water Development Board and local authorities.
+- Free only. Ask before adding anything that needs a card or could bill.
+- Secrets never go in code, logs, commits or the browser.
+- Look up current official docs before using Earth Engine, GitHub Pages, Actions or any library.
+- Report failures plainly, with the number.
+- Flood is not erosion: "confirmed" needs water after the level drops, or in the next dry season.
+
+## Git
+- Ariful is the only author. No co-author line, no "Generated with" line, no session link in commits or PRs.
+- Two GitHub accounts are logged in on this PC. This repo belongs to `Ariful1slamArif`; check `git config user.name` and `user.email` in this repo before the first commit.
+- Read `git log` before every push. Small commits. Never force-push. Do not commit the build prompt.
+- The public repo is created in Phase 2, only after the home page design is approved.
+
+## STOP points
+1. End of Phase 0: show pictures, table, GO/NO-GO.
+2. Phase 2: show the home page at 360 px and 1280 px before creating the repo.
+3. Before pushing any change to the profile README.
+
+## Commands
+- `python phase0/fetch.py` downloads and caches satellite windows (reruns fetch only what is missing)
+- `python phase0/analyse.py sum` (original rule) and `... vv` (revised rule) write `phase0/results/`
+- `python -m pytest tests`
+- Libraries: numpy scipy rasterio geopandas shapely matplotlib requests
+- Windows: keep the virtual environment in a short path, or pip fails on the 260-character limit
+
+## Facts checked (24 Dec 2026)
+- Phase 0 reads Sentinel-1 RTC and Sentinel-2 L2A from Microsoft Planetary Computer, which needs no account. Earth Engine is not set up yet.
+- At 89.55E 25.62N, every catalogued pass since July 2026 is Sentinel-1D: one per 12 days on each of tracks 114 and 150. No 1C pass found there.
+- "Khuliagachh" in the article is Khuniagachh, Lalmonirhat Sadar. Char Kharibari is in Tepa Kharibari union, Dimla.
+- HDX boundaries stop at upazila and have no Bangla names. Unions come from geoBoundaries ADM4 (BBS/OCHA, CC BY 3.0 IGO, 2020). A source for Bangla names is still needed.
+
+## Phase 0 outcome
+GO, approved. Details and limits: `phase0/REPORT.md`. Carry into Phase 1:
+- Use VV for water; dry sand looks like water in VH.
+- Set thresholds per period; Sentinel-1D water is about 1-1.5 dB darker than 1A.
+- Separate sandbar change from loss of farmed or built land, and new channels from bank retreat.
+- Compare the same season (Nov-Dec with Nov-Dec), not February with December.
