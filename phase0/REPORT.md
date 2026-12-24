@@ -41,3 +41,6 @@ Patches under 0.5 ha are discarded, so smaller false patches would not show in t
 - Only 1 radar pass per 12 days on each of two tracks since July 2026.
 
 Data: Sentinel-1 RTC and Sentinel-2 L2A (Copernicus, via Microsoft Planetary Computer). Unions: geoBoundaries / BBS / OCHA, CC BY 3.0 IGO.
+
+**Added in Phase 1:** both Phase 0 rules used Otsu, which was later found to count much bare sand as water.
+The GO still stands, because the "seen by both satellites" columns do not depend on it, but use the Phase 1 numbers, not these radar areas.

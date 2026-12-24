@@ -3,7 +3,7 @@
 Free, Bangla-first static site showing where the Teesta is eating into land, from Sentinel-1 radar.
 First user: a family near the river, on a cheap phone with slow internet. When needs conflict, they win.
 
-**Current phase: 1 (pipeline and simple baseline). Phase 0 GO approved by Ariful on 24 Dec 2026. Phase 2 stops for design approval.
+**Current phase: 1 done, 2 (website) next. Phase 0 GO approved by Ariful on 24 Dec 2026. Phase 2 stops for design approval.
 
 ## Rules that never bend
 - No fake data: no invented sites, counts, accuracy, users or quotes. Missing data gets an honest empty state. Synthetic data only inside tests.
@@ -27,10 +27,12 @@ First user: a family near the river, on a cheap phone with slow internet. When n
 3. Before pushing any change to the profile README.
 
 ## Commands
-- `python phase0/fetch.py` downloads and caches satellite windows (reruns fetch only what is missing)
-- `python phase0/analyse.py sum` (original rule) and `... vv` (revised rule) write `phase0/results/`
-- `python -m pytest tests`
-- Libraries: numpy scipy rasterio geopandas shapely matplotlib requests
+- `python -m teesta.build` finds new passes, downloads, rebuilds and validates `data/out` (`--offline` skips the network, `--today YYYY-MM-DD` replays a date)
+- `python -m teesta.validate` checks `data/out`; bad output never replaces good output
+- `python checks/against_sentinel2.py` compares with Sentinel-2 (needs the Phase 0 cache)
+- `python -m pytest`
+- `python -m teesta.regions` rebuilds `config/` (rarely needed)
+- `pip install -r requirements.txt -r requirements-dev.txt`
 - Windows: keep the virtual environment in a short path, or pip fails on the 260-character limit
 
 ## Facts checked (24 Dec 2026)
@@ -45,3 +47,7 @@ GO, approved. Details and limits: `phase0/REPORT.md`. Carry into Phase 1:
 - Set thresholds per period; Sentinel-1D water is about 1-1.5 dB darker than 1A.
 - Separate sandbar change from loss of farmed or built land, and new channels from bank retreat.
 - Compare the same season (Nov-Dec with Nov-Dec), not February with December.
+
+## Phase 1 outcome
+Results and limits: `docs/PHASE1.md`. The pipeline reads Planetary Computer, not Earth Engine.
+Do not go back to plain Otsu: this river has three groups (water, sand, plants) and Otsu counts sand as water.
