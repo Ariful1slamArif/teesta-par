@@ -1,0 +1,21 @@
+name: API
+on:
+  push: { branches: [main], paths: ["api/**", "compose.yaml", ".dockerignore", "site/src/text/**", ".github/workflows/api.yml"] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose up --build --detach --wait --wait-timeout 90
+      - name: Compare answers with the files
+        run: |
+          curl -fsS localhost:8000/health
+          test "$(curl -fsS localhost:8000/unions | jq .count)" = "$(jq '.unions | length' data/out/unions.json)"
+          test "$(curl -fsS localhost:8000/unions | jq -r .latest_image)" = "$(jq -r .latest_image data/out/latest.json)"
+          curl -fsS localhost:8000/seasons localhost:8000/accuracy > /dev/null
+      - if: failure()
+        run: docker compose logs

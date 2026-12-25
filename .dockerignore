@@ -1,0 +1,7 @@
+*
+!api
+!site/src/text
+!data/out
+!data/accuracy.json
+!data/backtest.json
+**/__pycache__

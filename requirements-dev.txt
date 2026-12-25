@@ -3,3 +3,5 @@ matplotlib
 psutil
 duckdb
 pmtiles
+-r api/requirements.txt
+httpx
