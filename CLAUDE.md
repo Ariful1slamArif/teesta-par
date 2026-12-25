@@ -3,7 +3,7 @@
 Free, Bangla-first static site showing where the Teesta is eating into land, from Sentinel-1 radar.
 First user: a family near the river, on a cheap phone with slow internet. When needs conflict, they win.
 
-**Current phase: 5 (automatic updates).** Design approved by Ariful on 24 Dec 2026. Site public at https://ariful1slamarif.github.io/teesta-par/.
+**Current phase: 6 (release).** Design approved by Ariful on 24 Dec 2026. Site public at https://ariful1slamarif.github.io/teesta-par/.
 
 ## Rules that never bend
 - No fake data: no invented sites, counts, accuracy, users or quotes. Missing data gets an honest empty state. Synthetic data only inside tests.
@@ -81,3 +81,7 @@ Public accuracy numbers come from `data/accuracy.json` and `data/backtest.json`;
 - From April to mid November there is no final result for the current year: the site shows last year (`shown`) plus "Under water: flood or erosion" (state name in the data: `watch`).
 - January to March: rice fields look like water, so new loss is not looked for (`compared_image` stays in December).
 - Finished years are cached in `data/cache/years`. Change `METHOD` in `config.py` whenever the method changes, or old results are reused.
+
+## Phase 6
+- `api/` is a read-only FastAPI over `data/`, run with `docker compose up` (tested in `.github/workflows/api.yml`; Docker is not on this PC). The site must never depend on it.
+- For a release, update the version in `CITATION.cff` and `api/main.py` together.

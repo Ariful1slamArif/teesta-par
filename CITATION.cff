@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+type: software
+title: "Teesta Par: village-level river erosion monitor for the Teesta in Bangladesh"
+authors:
+  - family-names: "Islam"
+    given-names: "Ariful"
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+url: "https://ariful1slamarif.github.io/teesta-par/"
+repository-code: "https://github.com/Ariful1slamArif/teesta-par"
+keywords: [river erosion, Sentinel-1, remote sensing, Bangladesh, Teesta]
