@@ -1,0 +1,24 @@
+name: ভুল জানান / Report a mistake
+description: একটি জায়গার তথ্য ভুল মনে হলে / A place on the site looks wrong
+title: "ভুল তথ্য / Mistake: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        জীবনের ঝুঁকি থাকলে এখানে লিখবেন না, **999** নম্বরে ফোন করুন। এই লেখা সবাই দেখতে পাবে, তাই ফোন নম্বর বা বাড়ির ঠিকানা দেবেন না।
+
+        If life is in danger, do not write here: call **999**. Everyone can read this, so leave out phone numbers and home addresses.
+  - type: input
+    id: place
+    attributes: { label: "ইউনিয়ন ও উপজেলা / Union and upazila" }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: "সাইটে কী ভুল আছে? আসলে কী হয়েছে? / What is wrong on the site? What really happened?" }
+    validations: { required: true }
+  - type: input
+    id: when
+    attributes: { label: "কবে? / When?", description: "আনুমানিক হলেও চলবে / A rough date is fine" }
+  - type: input
+    id: source
+    attributes: { label: "কীভাবে জানেন? / How do you know?", description: "নিজে দেখেছেন, খবর, বা ছবির লিংক / Seen it yourself, news, or a link to a photo" }

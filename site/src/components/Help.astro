@@ -16,5 +16,6 @@ const districts = [...new Map(unions.map((u) => [u.district_en, h.district(u)]))
     <ul class="links">{districts.map(([en, name]) => { const c = (contacts.districts as any)[en]; return <><li><a href={c.bwdb}>{h.fill(t.helpBwdb, { district: name })}</a></li><li><a href={c.portal}>{h.fill(t.helpPortal, { district: name })}</a></li></>; })}
       <li><a href={contacts.ffwc}>{t.helpFfwc}</a></li></ul>
     <p class="small">{t.helpMissing} {h.fill(t.helpChecked, { date: h.date(contacts.checked) })}</p>
+    <h2 id="report">{t.reportTitle}</h2><p>{t.reportBody}</p><p><a href="https://github.com/Ariful1slamArif/teesta-par/issues/new?template=mistake.yml">{t.reportLink}</a></p>
   </section>
 </Base>

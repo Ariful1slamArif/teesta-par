@@ -208,5 +208,8 @@
   "newsLate": "The first loss was on {date}. The mark came {n} days after it.",
   "unclearImage": "The latest images are not clear, perhaps because of wind on the river. They cannot show whether land has been lost.",
   "waterTitle": "Unions with land under water",
-  "unclearTitle": "Cannot tell for {n} unions"
+  "unclearTitle": "Cannot tell for {n} unions",
+  "reportTitle": "Is something wrong here?",
+  "reportBody": "If a place on this site is wrong, or erosion is missing, you can report it. You need a GitHub account, and everyone can read what you write.",
+  "reportLink": "Report a mistake"
 }
